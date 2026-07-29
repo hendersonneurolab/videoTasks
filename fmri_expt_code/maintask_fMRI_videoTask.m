@@ -282,7 +282,7 @@ try
         % macbook for testing
         p.refresh_rate = 60;
 %         p.vdist_cm = 40;
-        p.vdist_cm = 65;
+        p.vdist_cm = 80;
 %         p.screen_height_cm = 29;
         p.screen_height_cm = 40;
     end
@@ -308,7 +308,8 @@ try
     p.fix_color_outer = [0.2,0.2,0.2]*255;
     p.fix_color_inner = [0.8,0.8,0.8]*255;
 
-    p.stim_height_deg = 10; % video display height (clips are square, so width==height)
+%     p.stim_height_deg = 10; % video display height (clips are square, so width==height)
+    p.stim_height_deg = 5; % video display height (clips are square, so width==height)
 
     p.text_color = p.white;
     p.instr_text_height_deg = 1.0;
@@ -322,7 +323,8 @@ try
     % online task's "split" question format (video-tasks-behav3/
     % experiment.js + experiment-styles.css .centered-question) -- the
     % fixation dot is drawn first, then the question text on top of it.
-    p.question_text_width_deg = p.stim_height_deg;
+%     p.question_text_width_deg = p.stim_height_deg;
+    p.question_text_width_deg = p.stim_height_deg * 1.2;
     p.question_text_height_deg = 5.0;   % just needs to comfortably contain the wrapped text; no overlap constraint
     p.question_text_y_offset_deg = 0;
 
@@ -332,7 +334,8 @@ try
     % exactly split the video's width (with a small central gap), so
     % together they never extend past the image region either.
     p.answer_gap_deg = 0.5;
-    p.answer_text_width_deg = (p.stim_height_deg - p.answer_gap_deg)/2;
+%     p.answer_text_width_deg = (p.stim_height_deg - p.answer_gap_deg)/2;
+    p.answer_text_width_deg = (p.question_text_width_deg - p.answer_gap_deg)/2;
     p.answer_text_height_deg = 5.0;   % just needs to comfortably contain the wrapped text
     p.answer_text_x_offset_deg = (p.answer_gap_deg + p.answer_text_width_deg)/2;
     p.answer_text_y_offset_deg = 0;
@@ -350,7 +353,8 @@ try
     p.answer_key_y_offset_deg = 1.7;
 
     % approx size of text (used to set font size)
-    p.text_height_deg = 0.50;
+%     p.text_height_deg = 0.50;
+    p.text_height_deg = 0.45;
 
     % convert from degrees to pixel units (adds "_pix" fields to p)
     p = deg2pix(p);
@@ -873,10 +877,10 @@ try
             DrawFormattedText(w, p.answer_right_text{tt}, 'center', 'center', ...
                 p.text_color, p.answer_wrapat, [], [], [], [], p.answer_text_rect_r);
 
-            DrawFormattedText(w, '1', 'center', 'center', ...
-                p.text_color, [], [], [], [], [], p.answer_key_rect_l);
-            DrawFormattedText(w, '2', 'center', 'center', ...
-                p.text_color, [], [], [], [], [], p.answer_key_rect_r);
+%             DrawFormattedText(w, '1', 'center', 'center', ...
+%                 p.text_color, [], [], [], [], [], p.answer_key_rect_l);
+%             DrawFormattedText(w, '2', 'center', 'center', ...
+%                 p.text_color, [], [], [], [], [], p.answer_key_rect_r);
 
             Screen('DrawingFinished', w);
             answers_onset = Screen('Flip', w);
