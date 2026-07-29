@@ -1,0 +1,1849 @@
+trial_num,run_type,run_num,session_num,run_num_in_session,video_filename,pool,is_question,question_text,answer_left_text,answer_right_text,correct_resp
+1,setting,1,1,1,1047.mp4,test,1,What physical environment surrounds the child?,Open sandy beach with ocean waves.,Sandy riverbank with a forest background.,1
+2,setting,1,1,1,0876.mp4,train,1,What structure supports the birds?,A metal pole.,A tree branch.,1
+3,setting,1,1,1,0434.mp4,train,1,What is mounted on the wall behind the dancers?,A whiteboard,A mirror,2
+4,setting,1,1,1,0519.mp4,train,0,,,,0
+5,setting,1,1,1,0998.mp4,train,0,,,,0
+6,setting,1,1,1,1038.mp4,test,0,,,,0
+7,setting,1,1,1,0552.mp4,train,0,,,,0
+8,setting,1,1,1,1095.mp4,test,0,,,,0
+9,setting,1,1,1,0132.mp4,train,0,,,,0
+10,setting,1,1,1,0066.mp4,train,0,,,,0
+11,setting,1,1,1,0929.mp4,train,0,,,,0
+12,setting,1,1,1,0746.mp4,train,0,,,,0
+13,setting,1,1,1,0350.mp4,train,0,,,,0
+14,setting,1,1,1,0703.mp4,train,0,,,,0
+15,setting,1,1,1,0184.mp4,train,0,,,,0
+16,setting,1,1,1,1042.mp4,test,0,,,,0
+17,setting,1,1,1,0576.mp4,train,1,Is the pan on a metal stove grate or a wooden table?,Wooden table.,Metal stove grate.,2
+18,setting,1,1,1,0529.mp4,train,0,,,,0
+19,setting,1,1,1,1093.mp4,test,0,,,,0
+20,setting,1,1,1,0532.mp4,train,0,,,,0
+21,setting,1,1,1,1102.mp4,test,0,,,,0
+22,setting,1,1,1,0709.mp4,train,1,What large metallic appliance is behind the dog?,Oven,Refrigerator,2
+23,setting,1,1,1,0093.mp4,train,1,What large object is behind the boy?,Wooden chair.,Glass window.,1
+24,setting,1,1,1,0078.mp4,train,0,,,,0
+25,setting,1,1,1,0403.mp4,train,0,,,,0
+26,setting,1,1,1,0701.mp4,train,0,,,,0
+27,setting,1,1,1,1069.mp4,test,0,,,,0
+28,setting,1,1,1,0626.mp4,train,0,,,,0
+29,setting,1,1,1,1101.mp4,test,0,,,,0
+30,setting,1,1,1,0039.mp4,train,1,What is the physical environment surrounding the boats?,Open ocean.,Narrow river.,1
+31,setting,1,1,1,1064.mp4,test,0,,,,0
+32,setting,1,1,1,0981.mp4,train,1,What borders the open field?,A rocky cliff.,A grassy hill.,2
+33,setting,1,1,1,0967.mp4,train,0,,,,0
+34,setting,1,1,1,0834.mp4,train,0,,,,0
+35,setting,1,1,1,0229.mp4,train,0,,,,0
+36,setting,1,1,1,0343.mp4,train,0,,,,0
+37,setting,1,1,1,0389.mp4,train,1,What material covers the wall behind the table?,Wood panels,Tiles,2
+38,setting,1,1,1,1037.mp4,test,0,,,,0
+39,setting,1,1,1,0991.mp4,train,0,,,,0
+40,setting,1,1,1,0758.mp4,train,1,What physical landmark is visible on the distant horizon?,Mountains,An ocean,1
+41,setting,1,1,1,0518.mp4,train,0,,,,0
+42,setting,1,1,1,0461.mp4,train,1,What material is the background wall constructed from?,Cinder blocks,Wooden panels,1
+43,setting,1,1,1,1033.mp4,test,0,,,,0
+44,setting,1,1,1,0148.mp4,train,0,,,,0
+1,setting,2,1,2,1021.mp4,test,0,,,,0
+2,setting,2,1,2,0046.mp4,train,0,,,,0
+3,setting,2,1,2,0060.mp4,train,0,,,,0
+4,setting,2,1,2,1001.mp4,test,0,,,,0
+5,setting,2,1,2,0136.mp4,train,0,,,,0
+6,setting,2,1,2,0100.mp4,train,0,,,,0
+7,setting,2,1,2,0627.mp4,train,0,,,,0
+8,setting,2,1,2,0679.mp4,train,0,,,,0
+9,setting,2,1,2,1081.mp4,test,0,,,,0
+10,setting,2,1,2,0399.mp4,train,0,,,,0
+11,setting,2,1,2,0254.mp4,train,1,What object dominates the physical environment in this close-up scene?,A computer keyboard.,A smartphone keypad.,1
+12,setting,2,1,2,0375.mp4,train,1,What separates the camera from the track?,Chain-link fence,Blue railing,2
+13,setting,2,1,2,0971.mp4,train,0,,,,0
+14,setting,2,1,2,0187.mp4,train,0,,,,0
+15,setting,2,1,2,1000.mp4,train,0,,,,0
+16,setting,2,1,2,0616.mp4,train,0,,,,0
+17,setting,2,1,2,0555.mp4,train,0,,,,0
+18,setting,2,1,2,0578.mp4,train,1,What surface is the tray resting on?,A stove.,A counter.,2
+19,setting,2,1,2,0868.mp4,train,0,,,,0
+20,setting,2,1,2,0753.mp4,train,0,,,,0
+21,setting,2,1,2,1100.mp4,test,0,,,,0
+22,setting,2,1,2,0302.mp4,train,1,What is the physical environment visible in the scene?,A close-up of a flat white surface.,A wide view of an outdoor park.,1
+23,setting,2,1,2,0907.mp4,train,0,,,,0
+24,setting,2,1,2,0530.mp4,train,1,What stands in the foreground to partition the room?,Wooden fence posts,Black stanchion poles,2
+25,setting,2,1,2,1098.mp4,test,0,,,,0
+26,setting,2,1,2,1092.mp4,test,1,What is the physical structure of the play area?,Inflatable bounce house.,Wooden playhouse.,1
+27,setting,2,1,2,0318.mp4,train,0,,,,0
+28,setting,2,1,2,0999.mp4,train,0,,,,0
+29,setting,2,1,2,0068.mp4,train,0,,,,0
+30,setting,2,1,2,0235.mp4,train,0,,,,0
+31,setting,2,1,2,1067.mp4,test,0,,,,0
+32,setting,2,1,2,1056.mp4,test,0,,,,0
+33,setting,2,1,2,1059.mp4,test,0,,,,0
+34,setting,2,1,2,0733.mp4,train,0,,,,0
+35,setting,2,1,2,0272.mp4,train,1,What is sitting on the floor in the background behind the dog?,Dog food bowls,Pairs of shoes,2
+36,setting,2,1,2,1046.mp4,test,1,What physical environment is the scene set in?,Enclosed wave pool,Open ocean,2
+37,setting,2,1,2,0373.mp4,train,1,What material are the background buildings made of?,Brick,Glass,1
+38,setting,2,1,2,0617.mp4,train,0,,,,0
+39,setting,2,1,2,0197.mp4,train,1,What large rectangular item is mounted on the bright green wall?,A whiteboard.,A mirror.,1
+40,setting,2,1,2,0225.mp4,train,0,,,,0
+41,setting,2,1,2,0476.mp4,train,0,,,,0
+42,setting,2,1,2,0186.mp4,train,0,,,,0
+43,setting,2,1,2,0848.mp4,train,1,What primarily covers the ground in this outdoor scene?,Thick snow.,Thick mud.,1
+44,setting,2,1,2,1054.mp4,test,0,,,,0
+1,setting,3,1,3,0209.mp4,train,0,,,,0
+2,setting,3,1,3,0362.mp4,train,0,,,,0
+3,setting,3,1,3,0735.mp4,train,1,What best describes the physical environment of the scene?,Industrial indoor setting.,Outdoor natural setting.,1
+4,setting,3,1,3,0520.mp4,train,0,,,,0
+5,setting,3,1,3,1055.mp4,test,0,,,,0
+6,setting,3,1,3,0097.mp4,train,0,,,,0
+7,setting,3,1,3,1052.mp4,test,0,,,,0
+8,setting,3,1,3,1013.mp4,test,0,,,,0
+9,setting,3,1,3,0193.mp4,train,0,,,,0
+10,setting,3,1,3,0166.mp4,train,0,,,,0
+11,setting,3,1,3,1002.mp4,test,0,,,,0
+12,setting,3,1,3,0786.mp4,train,0,,,,0
+13,setting,3,1,3,0692.mp4,train,1,What is the path's surface primarily made of?,Smooth concrete.,Rocks and dirt.,2
+14,setting,3,1,3,1049.mp4,test,0,,,,0
+15,setting,3,1,3,1063.mp4,test,0,,,,0
+16,setting,3,1,3,0263.mp4,train,0,,,,0
+17,setting,3,1,3,0063.mp4,train,0,,,,0
+18,setting,3,1,3,0251.mp4,train,0,,,,0
+19,setting,3,1,3,0534.mp4,train,1,What object is partially visible behind the wooden table leg?,A wooden cabinet,A wire dog cage,2
+20,setting,3,1,3,0239.mp4,train,0,,,,0
+21,setting,3,1,3,0841.mp4,train,0,,,,0
+22,setting,3,1,3,1019.mp4,test,0,,,,0
+23,setting,3,1,3,1035.mp4,test,0,,,,0
+24,setting,3,1,3,0913.mp4,train,1,What type of flooring is visible under the child?,Tile,Carpet,2
+25,setting,3,1,3,0499.mp4,train,1,What large object is the baby sitting in?,Car seat,High chair,1
+26,setting,3,1,3,0119.mp4,train,0,,,,0
+27,setting,3,1,3,0091.mp4,train,1,What covers the competition floor?,Blue and yellow mats,Polished wood floorboards,1
+28,setting,3,1,3,0411.mp4,train,0,,,,0
+29,setting,3,1,3,0781.mp4,train,0,,,,0
+30,setting,3,1,3,0390.mp4,train,0,,,,0
+31,setting,3,1,3,0084.mp4,train,0,,,,0
+32,setting,3,1,3,1009.mp4,test,0,,,,0
+33,setting,3,1,3,0383.mp4,train,1,What large object is visible behind the baby?,Refrigerator.,Wooden cabinet.,2
+34,setting,3,1,3,0874.mp4,train,0,,,,0
+35,setting,3,1,3,0947.mp4,train,0,,,,0
+36,setting,3,1,3,0213.mp4,train,1,What is the physical structure of the cooking surface?,A slatted metal grate over fire.,"A solid, flat metal griddle.",2
+37,setting,3,1,3,1003.mp4,test,0,,,,0
+38,setting,3,1,3,1070.mp4,test,1,What natural feature lines the sides of the snowy hill?,Large rocky cliffs,Tall evergreen trees,2
+39,setting,3,1,3,0106.mp4,train,0,,,,0
+40,setting,3,1,3,0593.mp4,train,0,,,,0
+41,setting,3,1,3,0319.mp4,train,0,,,,0
+42,setting,3,1,3,0395.mp4,train,1,What surrounds the ice rink?,Glass and boards.,A chain-link fence.,1
+43,setting,3,1,3,0037.mp4,train,1,What structure is visible above the customers?,Wooden roof beams,A concrete ceiling,1
+44,setting,3,1,3,0333.mp4,train,0,,,,0
+1,setting,4,1,4,0457.mp4,train,1,What large structure is directly behind the dancers?,Stone monument,Brick building,1
+2,setting,4,1,4,0352.mp4,train,1,What is mounted on the wall behind the students?,A bulletin board.,A whiteboard.,1
+3,setting,4,1,4,1011.mp4,test,0,,,,0
+4,setting,4,1,4,1078.mp4,test,0,,,,0
+5,setting,4,1,4,0927.mp4,train,0,,,,0
+6,setting,4,1,4,0510.mp4,train,1,What large appliance is between the dark cabinets?,A white refrigerator,A white stove,2
+7,setting,4,1,4,0889.mp4,train,0,,,,0
+8,setting,4,1,4,0070.mp4,train,0,,,,0
+9,setting,4,1,4,0674.mp4,train,1,What ground cover surrounds the bird?,Sand and small rocks.,Green grass and twigs.,2
+10,setting,4,1,4,0685.mp4,train,0,,,,0
+11,setting,4,1,4,0424.mp4,train,0,,,,0
+12,setting,4,1,4,1074.mp4,test,0,,,,0
+13,setting,4,1,4,0069.mp4,train,0,,,,0
+14,setting,4,1,4,1016.mp4,test,0,,,,0
+15,setting,4,1,4,0301.mp4,train,0,,,,0
+16,setting,4,1,4,0108.mp4,train,1,What is the shoreline composed of?,Large grey rocks.,Smooth white sand.,1
+17,setting,4,1,4,0354.mp4,train,0,,,,0
+18,setting,4,1,4,0127.mp4,train,1,What is pictured on the banner behind the singer?,A surfboard,A palm tree,2
+19,setting,4,1,4,0687.mp4,train,0,,,,0
+20,setting,4,1,4,0553.mp4,train,0,,,,0
+21,setting,4,1,4,0885.mp4,train,0,,,,0
+22,setting,4,1,4,0608.mp4,train,1,What characterizes the physical environment surrounding the creature?,"An open, featureless blue expanse.","A rocky, textured ocean floor.",1
+23,setting,4,1,4,0987.mp4,train,0,,,,0
+24,setting,4,1,4,0785.mp4,train,0,,,,0
+25,setting,4,1,4,0114.mp4,train,1,What type of stovetop is the pan resting on?,Electric stove with a glass top,Gas stove with black grates,2
+26,setting,4,1,4,1060.mp4,test,0,,,,0
+27,setting,4,1,4,1061.mp4,test,0,,,,0
+28,setting,4,1,4,1017.mp4,test,0,,,,0
+29,setting,4,1,4,0572.mp4,train,1,What is the background behind the spinning cake?,A plain white wall,A tiled kitchen backsplash,1
+30,setting,4,1,4,0849.mp4,train,0,,,,0
+31,setting,4,1,4,0181.mp4,train,0,,,,0
+32,setting,4,1,4,0463.mp4,train,0,,,,0
+33,setting,4,1,4,1065.mp4,test,1,"What large, stable objects are visible in the turbulent water?","Dark, smooth boulders.",Sandy riverbanks.,1
+34,setting,4,1,4,0680.mp4,train,0,,,,0
+35,setting,4,1,4,0622.mp4,train,1,How is the climbing environment structured?,"An open, wide cliff face.",Narrow rock walls enclosing a tight space.,2
+36,setting,4,1,4,0398.mp4,train,0,,,,0
+37,setting,4,1,4,1082.mp4,test,0,,,,0
+38,setting,4,1,4,1031.mp4,test,0,,,,0
+39,setting,4,1,4,0064.mp4,train,0,,,,0
+40,setting,4,1,4,1073.mp4,test,0,,,,0
+41,setting,4,1,4,0453.mp4,train,0,,,,0
+42,setting,4,1,4,1079.mp4,test,0,,,,0
+43,setting,4,1,4,0185.mp4,train,0,,,,0
+44,setting,4,1,4,0884.mp4,train,0,,,,0
+1,setting,5,1,5,0602.mp4,train,1,What structure is visible behind the baby?,A white window.,A white railing.,2
+2,setting,5,1,5,1087.mp4,test,0,,,,0
+3,setting,5,1,5,1083.mp4,test,0,,,,0
+4,setting,5,1,5,1036.mp4,test,0,,,,0
+5,setting,5,1,5,0364.mp4,train,0,,,,0
+6,setting,5,1,5,1020.mp4,test,0,,,,0
+7,setting,5,1,5,0887.mp4,train,0,,,,0
+8,setting,5,1,5,0522.mp4,train,1,Is the stadium open-air or enclosed indoors?,Enclosed indoors.,Open-air.,2
+9,setting,5,1,5,0494.mp4,train,0,,,,0
+10,setting,5,1,5,0717.mp4,train,0,,,,0
+11,setting,5,1,5,0820.mp4,train,1,What material is the floor in this large hall?,Wood,Tile,1
+12,setting,5,1,5,0477.mp4,train,0,,,,0
+13,setting,5,1,5,0799.mp4,train,1,What is the background behind the boy?,A chalkboard.,A plain wall.,2
+14,setting,5,1,5,1075.mp4,test,0,,,,0
+15,setting,5,1,5,0470.mp4,train,0,,,,0
+16,setting,5,1,5,0211.mp4,train,0,,,,0
+17,setting,5,1,5,0515.mp4,train,0,,,,0
+18,setting,5,1,5,0061.mp4,train,0,,,,0
+19,setting,5,1,5,0332.mp4,train,0,,,,0
+20,setting,5,1,5,1048.mp4,test,1,What large furniture is directly behind the children?,A couch.,A bed.,1
+21,setting,5,1,5,1084.mp4,test,0,,,,0
+22,setting,5,1,5,1008.mp4,test,0,,,,0
+23,setting,5,1,5,0610.mp4,train,0,,,,0
+24,setting,5,1,5,0330.mp4,train,1,What surrounds the wooden circular surface?,"A dark, rough, circular rim.","A smooth, square metal frame.",1
+25,setting,5,1,5,1030.mp4,test,0,,,,0
+26,setting,5,1,5,0079.mp4,train,1,What type of environment surrounds the winding road?,A flat urban city.,Hilly terrain with vegetation.,2
+27,setting,5,1,5,0177.mp4,train,0,,,,0
+28,setting,5,1,5,0367.mp4,train,0,,,,0
+29,setting,5,1,5,0502.mp4,train,1,What are the water conditions at the beach?,Calm and flat,Wavy and rough,2
+30,setting,5,1,5,0005.mp4,train,0,,,,0
+31,setting,5,1,5,0497.mp4,train,0,,,,0
+32,setting,5,1,5,0609.mp4,train,0,,,,0
+33,setting,5,1,5,0872.mp4,train,0,,,,0
+34,setting,5,1,5,0819.mp4,train,1,Where are the spectators watching the race?,On a grassy hill.,In a concrete grandstand.,1
+35,setting,5,1,5,1072.mp4,test,0,,,,0
+36,setting,5,1,5,0344.mp4,train,0,,,,0
+37,setting,5,1,5,1044.mp4,test,1,What is the physical environment shown?,Outdoor garden,Indoor living room,1
+38,setting,5,1,5,0867.mp4,train,0,,,,0
+39,setting,5,1,5,0544.mp4,train,0,,,,0
+40,setting,5,1,5,0966.mp4,train,0,,,,0
+41,setting,5,1,5,0561.mp4,train,0,,,,0
+42,setting,5,1,5,0512.mp4,train,0,,,,0
+43,setting,5,1,5,1099.mp4,test,0,,,,0
+44,setting,5,1,5,0303.mp4,train,1,What is the setting of this machine?,An outdoor facility,An indoor workshop,2
+1,setting,6,1,6,1015.mp4,test,0,,,,0
+2,setting,6,1,6,0122.mp4,train,0,,,,0
+3,setting,6,1,6,0716.mp4,train,1,What marks the edge of the platform in the foreground?,A red line.,A yellow line.,2
+4,setting,6,1,6,0958.mp4,train,0,,,,0
+5,setting,6,1,6,0533.mp4,train,0,,,,0
+6,setting,6,1,6,0130.mp4,train,0,,,,0
+7,setting,6,1,6,0912.mp4,train,1,What is the state of the trees in the background?,Bare and leafless.,Full of green leaves.,1
+8,setting,6,1,6,1053.mp4,test,0,,,,0
+9,setting,6,1,6,0087.mp4,train,0,,,,0
+10,setting,6,1,6,0523.mp4,train,0,,,,0
+11,setting,6,1,6,1096.mp4,test,0,,,,0
+12,setting,6,1,6,1077.mp4,test,1,What surface are the animals standing on?,Pavement,Dirt,2
+13,setting,6,1,6,0360.mp4,train,1,What is at the base of the cliff?,A patch of snow,A sandy beach,1
+14,setting,6,1,6,0297.mp4,train,0,,,,0
+15,setting,6,1,6,0334.mp4,train,0,,,,0
+16,setting,6,1,6,0741.mp4,train,0,,,,0
+17,setting,6,1,6,0401.mp4,train,0,,,,0
+18,setting,6,1,6,0752.mp4,train,0,,,,0
+19,setting,6,1,6,0445.mp4,train,0,,,,0
+20,setting,6,1,6,0837.mp4,train,0,,,,0
+21,setting,6,1,6,0855.mp4,train,0,,,,0
+22,setting,6,1,6,0442.mp4,train,0,,,,0
+23,setting,6,1,6,1025.mp4,test,0,,,,0
+24,setting,6,1,6,0575.mp4,train,1,What large stable object is the pot resting on?,A metal stovetop.,A wooden picnic table.,1
+25,setting,6,1,6,0537.mp4,train,0,,,,0
+26,setting,6,1,6,1071.mp4,test,0,,,,0
+27,setting,6,1,6,1041.mp4,test,0,,,,0
+28,setting,6,1,6,0243.mp4,train,0,,,,0
+29,setting,6,1,6,0161.mp4,train,0,,,,0
+30,setting,6,1,6,0923.mp4,train,1,What is the physical environment of the setting?,Outdoor park,Indoor house,2
+31,setting,6,1,6,1006.mp4,test,0,,,,0
+32,setting,6,1,6,0596.mp4,train,0,,,,0
+33,setting,6,1,6,0650.mp4,train,0,,,,0
+34,setting,6,1,6,0460.mp4,train,0,,,,0
+35,setting,6,1,6,1012.mp4,test,1,What architectural feature is directly behind the cats?,A window.,A mirror.,1
+36,setting,6,1,6,0732.mp4,train,0,,,,0
+37,setting,6,1,6,1090.mp4,test,0,,,,0
+38,setting,6,1,6,0473.mp4,train,0,,,,0
+39,setting,6,1,6,0896.mp4,train,1,What material covers the ground beneath the calf?,Fresh green grass,Dry straw or hay,2
+40,setting,6,1,6,0816.mp4,train,0,,,,0
+41,setting,6,1,6,0201.mp4,train,1,Whose name is on the glass behind the speakers?,Francis and David Cohen,Frances and Norman Cohen,2
+42,setting,6,1,6,0451.mp4,train,1,What cooking surface is the pot resting on initially?,A gas stove with metal grates.,A flat glass electric stove.,1
+43,setting,6,1,6,0481.mp4,train,1,What covers the floor in the open background area?,Blue carpet,Blue rubber tiles,1
+44,setting,6,1,6,1057.mp4,test,0,,,,0
+1,setting,7,1,7,1005.mp4,test,0,,,,0
+2,setting,7,1,7,1085.mp4,test,0,,,,0
+3,setting,7,1,7,0960.mp4,train,1,What pattern is visible on the green work surface?,Polka dots,Grid lines,2
+4,setting,7,1,7,0465.mp4,train,0,,,,0
+5,setting,7,1,7,0916.mp4,train,0,,,,0
+6,setting,7,1,7,0950.mp4,train,0,,,,0
+7,setting,7,1,7,0833.mp4,train,1,What shape are the decorations hanging on the backdrop curtain?,Stars,Hearts,1
+8,setting,7,1,7,0474.mp4,train,0,,,,0
+9,setting,7,1,7,0116.mp4,train,0,,,,0
+10,setting,7,1,7,1066.mp4,test,1,What color is the large area directly bordering the green field?,Red,Blue,2
+11,setting,7,1,7,0053.mp4,train,1,What surface borders the green playing field?,A red running track.,A gray concrete path.,1
+12,setting,7,1,7,0856.mp4,train,0,,,,0
+13,setting,7,1,7,0852.mp4,train,0,,,,0
+14,setting,7,1,7,0632.mp4,train,0,,,,0
+15,setting,7,1,7,0430.mp4,train,0,,,,0
+16,setting,7,1,7,0765.mp4,train,0,,,,0
+17,setting,7,1,7,0421.mp4,train,0,,,,0
+18,setting,7,1,7,1024.mp4,test,0,,,,0
+19,setting,7,1,7,0592.mp4,train,0,,,,0
+20,setting,7,1,7,0880.mp4,train,0,,,,0
+21,setting,7,1,7,0312.mp4,train,0,,,,0
+22,setting,7,1,7,0643.mp4,train,1,What characterizes the physical environment?,Rocky coastal waters,Sandy beach coastline,1
+23,setting,7,1,7,1045.mp4,test,1,What surrounds the narrow path?,Open meadow.,Dense woods.,2
+24,setting,7,1,7,1022.mp4,test,0,,,,0
+25,setting,7,1,7,1076.mp4,test,0,,,,0
+26,setting,7,1,7,0986.mp4,train,0,,,,0
+27,setting,7,1,7,0562.mp4,train,1,What containers are visible in the background setting?,Small boxes.,Large crates.,1
+28,setting,7,1,7,1027.mp4,test,0,,,,0
+29,setting,7,1,7,0309.mp4,train,0,,,,0
+30,setting,7,1,7,0721.mp4,train,0,,,,0
+31,setting,7,1,7,0194.mp4,train,0,,,,0
+32,setting,7,1,7,0565.mp4,train,0,,,,0
+33,setting,7,1,7,0159.mp4,train,1,What is visible behind the wall in the upper right background?,A tall brick building,Green trees and foliage,2
+34,setting,7,1,7,0284.mp4,train,0,,,,0
+35,setting,7,1,7,1026.mp4,test,0,,,,0
+36,setting,7,1,7,0847.mp4,train,0,,,,0
+37,setting,7,1,7,0491.mp4,train,1,What is the physical setting behind the child?,An open outdoor body of water,An indoor swimming pool,1
+38,setting,7,1,7,0410.mp4,train,0,,,,0
+39,setting,7,1,7,1068.mp4,test,0,,,,0
+40,setting,7,1,7,0217.mp4,train,1,What is the physical environment of the pool?,Indoors with a ceiling.,Outdoors with visible trees.,2
+41,setting,7,1,7,1058.mp4,test,0,,,,0
+42,setting,7,1,7,0715.mp4,train,0,,,,0
+43,setting,7,1,7,0924.mp4,train,1,What is the primary ground surface in the campsite?,Green grass and pavement.,Bare dirt and sand.,2
+44,setting,7,1,7,1034.mp4,test,0,,,,0
+1,setting,8,2,1,0480.mp4,train,1,Where is the event taking place?,Inside an indoor gymnasium.,On an outdoor blue sports court.,2
+2,setting,8,2,1,1061.mp4,test,0,,,,0
+3,setting,8,2,1,0329.mp4,train,1,What large structure is centered on the back wall of the room?,Fireplace,Window,1
+4,setting,8,2,1,0656.mp4,train,0,,,,0
+5,setting,8,2,1,0488.mp4,train,0,,,,0
+6,setting,8,2,1,0895.mp4,train,0,,,,0
+7,setting,8,2,1,0631.mp4,train,0,,,,0
+8,setting,8,2,1,0942.mp4,train,0,,,,0
+9,setting,8,2,1,0790.mp4,train,1,What surface is the panda sitting on?,Grey rocks,Green grass,1
+10,setting,8,2,1,0965.mp4,train,0,,,,0
+11,setting,8,2,1,0584.mp4,train,0,,,,0
+12,setting,8,2,1,0348.mp4,train,0,,,,0
+13,setting,8,2,1,1079.mp4,test,0,,,,0
+14,setting,8,2,1,1012.mp4,test,0,,,,0
+15,setting,8,2,1,1070.mp4,test,0,,,,0
+16,setting,8,2,1,0103.mp4,train,0,,,,0
+17,setting,8,2,1,1059.mp4,test,1,What material is the cabinet behind the girl made of?,Wood,Metal,1
+18,setting,8,2,1,0426.mp4,train,1,What is the material of the backdrop behind the hand?,Wooden wall panel,White fabric sheet,2
+19,setting,8,2,1,0906.mp4,train,1,What is visible in the background above the snow?,A dense pine forest,Rocky mountain slopes,2
+20,setting,8,2,1,1071.mp4,test,0,,,,0
+21,setting,8,2,1,0110.mp4,train,1,What is the primary background behind the anchored sailboat?,A grassy shore with trees.,A busy city skyline.,1
+22,setting,8,2,1,0300.mp4,train,0,,,,0
+23,setting,8,2,1,0205.mp4,train,0,,,,0
+24,setting,8,2,1,0648.mp4,train,1,What borders the left side of the tracks?,A tall concrete wall.,"A grassy, wooded slope.",2
+25,setting,8,2,1,0505.mp4,train,0,,,,0
+26,setting,8,2,1,0740.mp4,train,0,,,,0
+27,setting,8,2,1,0054.mp4,train,0,,,,0
+28,setting,8,2,1,0931.mp4,train,0,,,,0
+29,setting,8,2,1,1102.mp4,test,0,,,,0
+30,setting,8,2,1,0417.mp4,train,0,,,,0
+31,setting,8,2,1,0900.mp4,train,1,What is the path's surface?,Paved asphalt.,Unpaved dirt.,2
+32,setting,8,2,1,1008.mp4,test,1,What best describes the ground surface in the foreground?,Sandy and rocky.,Grassy and muddy.,1
+33,setting,8,2,1,0957.mp4,train,0,,,,0
+34,setting,8,2,1,0605.mp4,train,0,,,,0
+35,setting,8,2,1,0677.mp4,train,0,,,,0
+36,setting,8,2,1,0221.mp4,train,0,,,,0
+37,setting,8,2,1,1025.mp4,test,0,,,,0
+38,setting,8,2,1,0468.mp4,train,0,,,,0
+39,setting,8,2,1,0094.mp4,train,0,,,,0
+40,setting,8,2,1,1065.mp4,test,0,,,,0
+41,setting,8,2,1,0102.mp4,train,0,,,,0
+42,setting,8,2,1,0232.mp4,train,1,What type of ground surrounds the water slide?,Concrete pavement.,Green grass.,2
+43,setting,8,2,1,1069.mp4,test,0,,,,0
+44,setting,8,2,1,0888.mp4,train,0,,,,0
+1,setting,9,2,2,0939.mp4,train,0,,,,0
+2,setting,9,2,2,0139.mp4,train,0,,,,0
+3,setting,9,2,2,0075.mp4,train,1,What covers the window behind the seated people?,White curtains.,White blinds.,1
+4,setting,9,2,2,1096.mp4,test,1,What background is visible behind the grating action?,A plain white wall.,A tiled kitchen backsplash.,1
+5,setting,9,2,2,1034.mp4,test,1,What is located directly to the left of the beige couch?,A baby play yard,A wooden cabinet,1
+6,setting,9,2,2,0490.mp4,train,1,What is the primary physical setting?,Natural ocean,Artificial wave pool,1
+7,setting,9,2,2,1041.mp4,test,0,,,,0
+8,setting,9,2,2,0524.mp4,train,0,,,,0
+9,setting,9,2,2,1024.mp4,test,0,,,,0
+10,setting,9,2,2,0431.mp4,train,1,What type of terrain covers most of the seabed here?,Fine white sand,Coarse dark gravel,1
+11,setting,9,2,2,0137.mp4,train,0,,,,0
+12,setting,9,2,2,0317.mp4,train,0,,,,0
+13,setting,9,2,2,0231.mp4,train,1,What is adjacent to the snowy sledding slope?,A grassy green field,"A dark, rocky bank",2
+14,setting,9,2,2,0725.mp4,train,0,,,,0
+15,setting,9,2,2,0979.mp4,train,0,,,,0
+16,setting,9,2,2,1076.mp4,test,0,,,,0
+17,setting,9,2,2,0730.mp4,train,0,,,,0
+18,setting,9,2,2,0262.mp4,train,0,,,,0
+19,setting,9,2,2,0339.mp4,train,0,,,,0
+20,setting,9,2,2,0351.mp4,train,0,,,,0
+21,setting,9,2,2,1060.mp4,test,0,,,,0
+22,setting,9,2,2,1035.mp4,test,0,,,,0
+23,setting,9,2,2,1054.mp4,test,0,,,,0
+24,setting,9,2,2,0829.mp4,train,0,,,,0
+25,setting,9,2,2,0531.mp4,train,1,What large structure is visible in the background?,A tall building,Playground equipment,2
+26,setting,9,2,2,0506.mp4,train,0,,,,0
+27,setting,9,2,2,0994.mp4,train,1,What material are the handrails?,Metal,Wood,2
+28,setting,9,2,2,0749.mp4,train,0,,,,0
+29,setting,9,2,2,1075.mp4,test,0,,,,0
+30,setting,9,2,2,0940.mp4,train,0,,,,0
+31,setting,9,2,2,0928.mp4,train,0,,,,0
+32,setting,9,2,2,1067.mp4,test,0,,,,0
+33,setting,9,2,2,0761.mp4,train,1,What type of terrain is visible in the background?,Steep rocky cliffs.,Rolling grassy hills.,2
+34,setting,9,2,2,0917.mp4,train,0,,,,0
+35,setting,9,2,2,0134.mp4,train,0,,,,0
+36,setting,9,2,2,0036.mp4,train,0,,,,0
+37,setting,9,2,2,0406.mp4,train,0,,,,0
+38,setting,9,2,2,0249.mp4,train,1,What structure is located in the middle distance of the field?,A fence.,A stone wall.,1
+39,setting,9,2,2,0936.mp4,train,0,,,,0
+40,setting,9,2,2,0586.mp4,train,0,,,,0
+41,setting,9,2,2,0182.mp4,train,0,,,,0
+42,setting,9,2,2,1030.mp4,test,0,,,,0
+43,setting,9,2,2,1016.mp4,test,0,,,,0
+44,setting,9,2,2,0314.mp4,train,1,What is the ground surface of the indoor arena?,Grass,Sand,2
+1,setting,10,2,3,0718.mp4,train,0,,,,0
+2,setting,10,2,3,0009.mp4,train,0,,,,0
+3,setting,10,2,3,1085.mp4,test,1,What large structure is behind the animals?,A wooden log,A stone wall,1
+4,setting,10,2,3,0699.mp4,train,0,,,,0
+5,setting,10,2,3,0962.mp4,train,1,What is the background surface behind the toy?,A smooth outdoor fence.,A textured indoor wall.,2
+6,setting,10,2,3,0033.mp4,train,0,,,,0
+7,setting,10,2,3,0273.mp4,train,0,,,,0
+8,setting,10,2,3,0288.mp4,train,1,What ground surface surrounds the dog?,Paved concrete.,Grass and dirt.,2
+9,setting,10,2,3,1022.mp4,test,0,,,,0
+10,setting,10,2,3,0550.mp4,train,0,,,,0
+11,setting,10,2,3,0638.mp4,train,0,,,,0
+12,setting,10,2,3,0356.mp4,train,0,,,,0
+13,setting,10,2,3,0338.mp4,train,0,,,,0
+14,setting,10,2,3,0620.mp4,train,0,,,,0
+15,setting,10,2,3,0937.mp4,train,0,,,,0
+16,setting,10,2,3,0601.mp4,train,1,What is the physical environment surrounding the large bonfire?,An enclosed indoor arena with a roof.,An open outdoor area at night.,2
+17,setting,10,2,3,0690.mp4,train,1,What material covers the ground under the swing?,Sand,Mulch,2
+18,setting,10,2,3,0485.mp4,train,1,What terrain borders the left side of the road?,"A steep, rocky embankment.","A flat, grassy meadow.",1
+19,setting,10,2,3,0700.mp4,train,1,What physical environment is visible behind the rabbit?,An outdoor yard.,An indoor room.,2
+20,setting,10,2,3,0826.mp4,train,0,,,,0
+21,setting,10,2,3,0993.mp4,train,0,,,,0
+22,setting,10,2,3,0400.mp4,train,0,,,,0
+23,setting,10,2,3,0207.mp4,train,0,,,,0
+24,setting,10,2,3,1047.mp4,test,0,,,,0
+25,setting,10,2,3,1003.mp4,test,0,,,,0
+26,setting,10,2,3,0478.mp4,train,0,,,,0
+27,setting,10,2,3,0661.mp4,train,0,,,,0
+28,setting,10,2,3,0074.mp4,train,0,,,,0
+29,setting,10,2,3,0995.mp4,train,0,,,,0
+30,setting,10,2,3,1013.mp4,test,0,,,,0
+31,setting,10,2,3,0040.mp4,train,0,,,,0
+32,setting,10,2,3,1045.mp4,test,0,,,,0
+33,setting,10,2,3,1027.mp4,test,0,,,,0
+34,setting,10,2,3,0547.mp4,train,0,,,,0
+35,setting,10,2,3,0951.mp4,train,1,What structure surrounds the trampoline area?,Wooden fence,Chain-link fence,1
+36,setting,10,2,3,1098.mp4,test,0,,,,0
+37,setting,10,2,3,0500.mp4,train,1,What large orange numbers are visible on the stage backdrop?,27,21,1
+38,setting,10,2,3,0295.mp4,train,0,,,,0
+39,setting,10,2,3,1056.mp4,test,0,,,,0
+40,setting,10,2,3,1005.mp4,test,1,What type of flooring is under the toy?,Hardwood,Carpet,2
+41,setting,10,2,3,1072.mp4,test,0,,,,0
+42,setting,10,2,3,1046.mp4,test,0,,,,0
+43,setting,10,2,3,0196.mp4,train,1,What is hanging on the wall directly above the light switch?,A framed picture,A wall clock,1
+44,setting,10,2,3,0812.mp4,train,0,,,,0
+1,setting,11,2,4,1053.mp4,test,0,,,,0
+2,setting,11,2,4,0031.mp4,train,0,,,,0
+3,setting,11,2,4,0258.mp4,train,0,,,,0
+4,setting,11,2,4,0805.mp4,train,0,,,,0
+5,setting,11,2,4,0760.mp4,train,0,,,,0
+6,setting,11,2,4,0802.mp4,train,0,,,,0
+7,setting,11,2,4,0358.mp4,train,0,,,,0
+8,setting,11,2,4,0851.mp4,train,1,What large furniture is visible in the background?,A couch,A bed,1
+9,setting,11,2,4,0853.mp4,train,0,,,,0
+10,setting,11,2,4,0878.mp4,train,1,What barrier lines the side of the snowy slope?,Red mesh fencing.,Wooden guardrails.,1
+11,setting,11,2,4,1015.mp4,test,0,,,,0
+12,setting,11,2,4,1002.mp4,test,0,,,,0
+13,setting,11,2,4,0056.mp4,train,0,,,,0
+14,setting,11,2,4,0905.mp4,train,0,,,,0
+15,setting,11,2,4,0813.mp4,train,1,What large object is the baby seated in?,High chair,Stroller,1
+16,setting,11,2,4,1049.mp4,test,0,,,,0
+17,setting,11,2,4,0089.mp4,train,0,,,,0
+18,setting,11,2,4,0429.mp4,train,1,What is the physical environment shown?,Outdoor paved area,Outdoor grassy lawn,1
+19,setting,11,2,4,1017.mp4,test,0,,,,0
+20,setting,11,2,4,0744.mp4,train,0,,,,0
+21,setting,11,2,4,0045.mp4,train,1,What insect is depicted on the blue backrest behind the child?,A butterfly,A bee,1
+22,setting,11,2,4,0984.mp4,train,1,What large object provides the surface for the activity shown?,A glass counter.,A wooden table.,2
+23,setting,11,2,4,0183.mp4,train,0,,,,0
+24,setting,11,2,4,0536.mp4,train,0,,,,0
+25,setting,11,2,4,0862.mp4,train,0,,,,0
+26,setting,11,2,4,0588.mp4,train,0,,,,0
+27,setting,11,2,4,0099.mp4,train,0,,,,0
+28,setting,11,2,4,0011.mp4,train,0,,,,0
+29,setting,11,2,4,1066.mp4,test,0,,,,0
+30,setting,11,2,4,0073.mp4,train,1,What type of boundary is visible behind the man?,A wall.,A fence.,2
+31,setting,11,2,4,1087.mp4,test,0,,,,0
+32,setting,11,2,4,0756.mp4,train,1,What ground surface is visible beneath the toy?,Grass,Gravel,2
+33,setting,11,2,4,1084.mp4,test,0,,,,0
+34,setting,11,2,4,0866.mp4,train,1,What describes the physical environment?,Enclosed indoor sandy arena,Open outdoor grassy field,2
+35,setting,11,2,4,1019.mp4,test,0,,,,0
+36,setting,11,2,4,0397.mp4,train,0,,,,0
+37,setting,11,2,4,1058.mp4,test,0,,,,0
+38,setting,11,2,4,0959.mp4,train,0,,,,0
+39,setting,11,2,4,1009.mp4,test,1,What large structure is visible in the background?,Wooden bridge,Stone gate,2
+40,setting,11,2,4,0255.mp4,train,1,What color is the solid floor covering the entire scene?,Beige,Yellow,2
+41,setting,11,2,4,0342.mp4,train,0,,,,0
+42,setting,11,2,4,0903.mp4,train,0,,,,0
+43,setting,11,2,4,0675.mp4,train,0,,,,0
+44,setting,11,2,4,0526.mp4,train,0,,,,0
+1,setting,12,2,5,0452.mp4,train,1,What large object is seen in the background?,A white chair.,A white sofa.,1
+2,setting,12,2,5,0795.mp4,train,0,,,,0
+3,setting,12,2,5,0504.mp4,train,1,What is directly beneath the wooden bridge?,Dry ground.,Water.,2
+4,setting,12,2,5,1033.mp4,test,0,,,,0
+5,setting,12,2,5,1077.mp4,test,0,,,,0
+6,setting,12,2,5,1090.mp4,test,0,,,,0
+7,setting,12,2,5,0189.mp4,train,0,,,,0
+8,setting,12,2,5,0791.mp4,train,0,,,,0
+9,setting,12,2,5,0804.mp4,train,0,,,,0
+10,setting,12,2,5,0764.mp4,train,1,What natural feature is visible directly behind the background building?,A dense forest.,A large body of water.,1
+11,setting,12,2,5,1044.mp4,test,0,,,,0
+12,setting,12,2,5,0204.mp4,train,0,,,,0
+13,setting,12,2,5,0772.mp4,train,0,,,,0
+14,setting,12,2,5,0545.mp4,train,0,,,,0
+15,setting,12,2,5,0698.mp4,train,0,,,,0
+16,setting,12,2,5,0590.mp4,train,1,What surrounds the base of the stone fountain?,Grass and leaves.,Sand and pavement.,1
+17,setting,12,2,5,0290.mp4,train,0,,,,0
+18,setting,12,2,5,0711.mp4,train,0,,,,0
+19,setting,12,2,5,0346.mp4,train,0,,,,0
+20,setting,12,2,5,0355.mp4,train,0,,,,0
+21,setting,12,2,5,1038.mp4,test,0,,,,0
+22,setting,12,2,5,1074.mp4,test,0,,,,0
+23,setting,12,2,5,0773.mp4,train,0,,,,0
+24,setting,12,2,5,0374.mp4,train,0,,,,0
+25,setting,12,2,5,0325.mp4,train,0,,,,0
+26,setting,12,2,5,0567.mp4,train,0,,,,0
+27,setting,12,2,5,1031.mp4,test,0,,,,0
+28,setting,12,2,5,0298.mp4,train,0,,,,0
+29,setting,12,2,5,0990.mp4,train,0,,,,0
+30,setting,12,2,5,0299.mp4,train,0,,,,0
+31,setting,12,2,5,0989.mp4,train,0,,,,0
+32,setting,12,2,5,0904.mp4,train,0,,,,0
+33,setting,12,2,5,0363.mp4,train,0,,,,0
+34,setting,12,2,5,0269.mp4,train,1,What is seen in the background behind the field?,Trees and buildings.,Mountains and a lake.,1
+35,setting,12,2,5,1073.mp4,test,1,What material is the floor made of?,Carpeted surface,Wooden planks,2
+36,setting,12,2,5,0597.mp4,train,0,,,,0
+37,setting,12,2,5,0107.mp4,train,1,What barrier separates the construction site from the road?,Concrete wall,Green fence,2
+38,setting,12,2,5,0169.mp4,train,1,What is the physical environment?,Enclosed glass tank with visible walls.,Open blue water without visible walls.,2
+39,setting,12,2,5,0202.mp4,train,0,,,,0
+40,setting,12,2,5,1078.mp4,test,1,What borders the water at the top of the scene?,A light-colored bank.,"A rocky, dark cliff.",1
+41,setting,12,2,5,1092.mp4,test,0,,,,0
+42,setting,12,2,5,1055.mp4,test,0,,,,0
+43,setting,12,2,5,0902.mp4,train,1,"What environment is this, based on the shelves of bottles in the background?",An outdoor garden.,An indoor workshop.,2
+44,setting,12,2,5,0914.mp4,train,1,What structure is visible in the background on the shore?,A thatched-roof pavilion,A tall lighthouse,1
+1,setting,13,2,6,0144.mp4,train,0,,,,0
+2,setting,13,2,6,0625.mp4,train,0,,,,0
+3,setting,13,2,6,0489.mp4,train,1,What type of structure contains the eating puppy?,Wire mesh cage.,Open wooden pen.,1
+4,setting,13,2,6,0759.mp4,train,0,,,,0
+5,setting,13,2,6,1082.mp4,test,0,,,,0
+6,setting,13,2,6,0162.mp4,train,1,What best describes the physical environment of the scene?,A sloping dirt hill.,A flat grassy field.,2
+7,setting,13,2,6,0280.mp4,train,0,,,,0
+8,setting,13,2,6,0270.mp4,train,1,What describes the physical environment of the scene?,Open natural water,Enclosed artificial pool,1
+9,setting,13,2,6,0234.mp4,train,0,,,,0
+10,setting,13,2,6,0158.mp4,train,0,,,,0
+11,setting,13,2,6,0817.mp4,train,1,What appliance is visible behind the high chair on the right?,An oven,A refrigerator,1
+12,setting,13,2,6,0542.mp4,train,0,,,,0
+13,setting,13,2,6,0413.mp4,train,0,,,,0
+14,setting,13,2,6,0467.mp4,train,0,,,,0
+15,setting,13,2,6,1052.mp4,test,0,,,,0
+16,setting,13,2,6,0573.mp4,train,0,,,,0
+17,setting,13,2,6,0629.mp4,train,0,,,,0
+18,setting,13,2,6,1083.mp4,test,1,What covers the rocky wall on the right?,Dry leaves,Green moss,2
+19,setting,13,2,6,1037.mp4,test,0,,,,0
+20,setting,13,2,6,0762.mp4,train,0,,,,0
+21,setting,13,2,6,0337.mp4,train,0,,,,0
+22,setting,13,2,6,1001.mp4,test,1,What is visible in the background behind the crowd barrier?,City buildings,A dense forest,1
+23,setting,13,2,6,0002.mp4,train,0,,,,0
+24,setting,13,2,6,1100.mp4,test,0,,,,0
+25,setting,13,2,6,1101.mp4,test,0,,,,0
+26,setting,13,2,6,0899.mp4,train,0,,,,0
+27,setting,13,2,6,0571.mp4,train,0,,,,0
+28,setting,13,2,6,0645.mp4,train,0,,,,0
+29,setting,13,2,6,0806.mp4,train,0,,,,0
+30,setting,13,2,6,0670.mp4,train,1,"What large, stable objects are visible in the background?",Tall buildings,"None, only sky",2
+31,setting,13,2,6,0281.mp4,train,1,How is the rock passage structured?,Narrow and enclosed by tall walls.,Wide and open with low rocks.,1
+32,setting,13,2,6,1093.mp4,test,0,,,,0
+33,setting,13,2,6,1026.mp4,test,0,,,,0
+34,setting,13,2,6,0727.mp4,train,1,What structure is located on the left side of the yard?,A brick garage.,A wooden shed.,2
+35,setting,13,2,6,0180.mp4,train,1,What covers the ground?,Dirt,Grass,2
+36,setting,13,2,6,0083.mp4,train,0,,,,0
+37,setting,13,2,6,1095.mp4,test,0,,,,0
+38,setting,13,2,6,1099.mp4,test,0,,,,0
+39,setting,13,2,6,0216.mp4,train,0,,,,0
+40,setting,13,2,6,0892.mp4,train,0,,,,0
+41,setting,13,2,6,1064.mp4,test,0,,,,0
+42,setting,13,2,6,0466.mp4,train,0,,,,0
+43,setting,13,2,6,0038.mp4,train,1,What kind of trees are visible in the background?,Snow-covered evergreen trees,Bare deciduous trees,1
+44,setting,13,2,6,0970.mp4,train,0,,,,0
+1,setting,14,2,7,0898.mp4,train,0,,,,0
+2,setting,14,2,7,1063.mp4,test,0,,,,0
+3,setting,14,2,7,0861.mp4,train,0,,,,0
+4,setting,14,2,7,0495.mp4,train,0,,,,0
+5,setting,14,2,7,0483.mp4,train,0,,,,0
+6,setting,14,2,7,0768.mp4,train,0,,,,0
+7,setting,14,2,7,0178.mp4,train,0,,,,0
+8,setting,14,2,7,0591.mp4,train,1,What seating structure is in the background?,Bleachers,Individual chairs,1
+9,setting,14,2,7,0259.mp4,train,0,,,,0
+10,setting,14,2,7,0676.mp4,train,0,,,,0
+11,setting,14,2,7,1048.mp4,test,0,,,,0
+12,setting,14,2,7,0047.mp4,train,0,,,,0
+13,setting,14,2,7,0702.mp4,train,0,,,,0
+14,setting,14,2,7,1068.mp4,test,1,What is the physical setting of the video?,An outdoor concert stage,An indoor room with equipment,2
+15,setting,14,2,7,1036.mp4,test,0,,,,0
+16,setting,14,2,7,0751.mp4,train,0,,,,0
+17,setting,14,2,7,0695.mp4,train,1,What is the ground surface outside the fence?,Dirt and gravel,Green grass,2
+18,setting,14,2,7,0946.mp4,train,0,,,,0
+19,setting,14,2,7,0619.mp4,train,1,What is behind the man?,A plant,A window,1
+20,setting,14,2,7,1020.mp4,test,0,,,,0
+21,setting,14,2,7,0743.mp4,train,1,What is the primary feature of the background setting?,Blurred green trees and foliage.,"A clear, open blue sky.",1
+22,setting,14,2,7,1006.mp4,test,0,,,,0
+23,setting,14,2,7,0245.mp4,train,0,,,,0
+24,setting,14,2,7,0535.mp4,train,0,,,,0
+25,setting,14,2,7,1057.mp4,test,0,,,,0
+26,setting,14,2,7,0268.mp4,train,0,,,,0
+27,setting,14,2,7,0691.mp4,train,1,What material is the wall behind the spectators made of?,Concrete,Brick,2
+28,setting,14,2,7,0528.mp4,train,0,,,,0
+29,setting,14,2,7,0386.mp4,train,0,,,,0
+30,setting,14,2,7,0261.mp4,train,0,,,,0
+31,setting,14,2,7,0988.mp4,train,1,What surface is visible in the background?,A wooden table.,A carpeted floor.,2
+32,setting,14,2,7,1021.mp4,test,0,,,,0
+33,setting,14,2,7,1011.mp4,test,0,,,,0
+34,setting,14,2,7,1042.mp4,test,0,,,,0
+35,setting,14,2,7,0029.mp4,train,1,What architectural feature is visible in the background?,Wooden stairs.,A brick wall.,1
+36,setting,14,2,7,0446.mp4,train,1,What best describes the setting shown in the video?,An outdoor construction site.,An indoor workshop with machinery.,2
+37,setting,14,2,7,0323.mp4,train,1,What type of surface forms the background of this scene?,Wrinkled dark blue fabric.,Smooth dark blue wall.,1
+38,setting,14,2,7,0222.mp4,train,0,,,,0
+39,setting,14,2,7,1081.mp4,test,0,,,,0
+40,setting,14,2,7,0117.mp4,train,0,,,,0
+41,setting,14,2,7,0242.mp4,train,0,,,,0
+42,setting,14,2,7,0371.mp4,train,0,,,,0
+43,setting,14,2,7,0557.mp4,train,1,What large structure is visible directly behind the girl?,A green display pillar.,A large brick fireplace.,1
+44,setting,14,2,7,0077.mp4,train,0,,,,0
+1,setting,15,3,1,0532.mp4,train,0,,,,0
+2,setting,15,3,1,0061.mp4,train,1,What type of door is visible in the background?,A dark wooden door.,A sliding glass door.,1
+3,setting,15,3,1,0395.mp4,train,0,,,,0
+4,setting,15,3,1,0561.mp4,train,0,,,,0
+5,setting,15,3,1,0887.mp4,train,0,,,,0
+6,setting,15,3,1,0625.mp4,train,1,What surrounds the skating area?,Open grassy fields,Boards with glass panels,2
+7,setting,15,3,1,1065.mp4,test,0,,,,0
+8,setting,15,3,1,0364.mp4,train,1,How many windows are visible in the background behind the stage?,Two,Three,1
+9,setting,15,3,1,0805.mp4,train,0,,,,0
+10,setting,15,3,1,0816.mp4,train,0,,,,0
+11,setting,15,3,1,1073.mp4,test,0,,,,0
+12,setting,15,3,1,0970.mp4,train,1,What forms the background structure behind the lion?,A wooden fence,A rocky wall,2
+13,setting,15,3,1,0002.mp4,train,0,,,,0
+14,setting,15,3,1,1063.mp4,test,0,,,,0
+15,setting,15,3,1,0386.mp4,train,0,,,,0
+16,setting,15,3,1,0939.mp4,train,0,,,,0
+17,setting,15,3,1,1057.mp4,test,0,,,,0
+18,setting,15,3,1,0178.mp4,train,1,What type of flooring covers the main walking area?,Dark wooden planks,Light-colored polished tiles,2
+19,setting,15,3,1,1027.mp4,test,0,,,,0
+20,setting,15,3,1,0892.mp4,train,1,What lines the shoreline in the background?,Dense green trees,A sandy beach,1
+21,setting,15,3,1,1092.mp4,test,0,,,,0
+22,setting,15,3,1,0756.mp4,train,0,,,,0
+23,setting,15,3,1,0177.mp4,train,0,,,,0
+24,setting,15,3,1,0867.mp4,train,0,,,,0
+25,setting,15,3,1,0060.mp4,train,0,,,,0
+26,setting,15,3,1,0715.mp4,train,0,,,,0
+27,setting,15,3,1,1093.mp4,test,0,,,,0
+28,setting,15,3,1,0609.mp4,train,1,What object is placed at the edge of the driveway?,A trash bin.,A fire hydrant.,1
+29,setting,15,3,1,0442.mp4,train,1,What is the scene's physical environment?,"An open, grassy field.","A dense, wooded forest.",1
+30,setting,15,3,1,0181.mp4,train,0,,,,0
+31,setting,15,3,1,0721.mp4,train,0,,,,0
+32,setting,15,3,1,1070.mp4,test,0,,,,0
+33,setting,15,3,1,0610.mp4,train,0,,,,0
+34,setting,15,3,1,0590.mp4,train,0,,,,0
+35,setting,15,3,1,0202.mp4,train,1,What is visible behind the couch's pillows?,A brick wall,A bright window,2
+36,setting,15,3,1,0225.mp4,train,1,What is the surface directly underneath the birds and the bowl?,A white fabric cloth,A white paper towel,2
+37,setting,15,3,1,0426.mp4,train,0,,,,0
+38,setting,15,3,1,0735.mp4,train,0,,,,0
+39,setting,15,3,1,1098.mp4,test,1,What type of flooring is the art installation placed on?,Wooden flooring,Carpeted flooring,1
+40,setting,15,3,1,0643.mp4,train,0,,,,0
+41,setting,15,3,1,1013.mp4,test,0,,,,0
+42,setting,15,3,1,0680.mp4,train,0,,,,0
+43,setting,15,3,1,1081.mp4,test,0,,,,0
+44,setting,15,3,1,0239.mp4,train,0,,,,0
+1,setting,16,3,2,0463.mp4,train,0,,,,0
+2,setting,16,3,2,0301.mp4,train,0,,,,0
+3,setting,16,3,2,0670.mp4,train,0,,,,0
+4,setting,16,3,2,1058.mp4,test,0,,,,0
+5,setting,16,3,2,0515.mp4,train,1,What describes the scene's terrain?,"A flat, densely wooded valley.","A steep, open snowy slope.",2
+6,setting,16,3,2,1021.mp4,test,0,,,,0
+7,setting,16,3,2,0762.mp4,train,0,,,,0
+8,setting,16,3,2,1033.mp4,test,0,,,,0
+9,setting,16,3,2,0819.mp4,train,0,,,,0
+10,setting,16,3,2,0619.mp4,train,0,,,,0
+11,setting,16,3,2,0401.mp4,train,1,What ground surface is visible in this outdoor scene?,Brown dirt,Green grass,2
+12,setting,16,3,2,0031.mp4,train,0,,,,0
+13,setting,16,3,2,0431.mp4,train,0,,,,0
+14,setting,16,3,2,0470.mp4,train,0,,,,0
+15,setting,16,3,2,0205.mp4,train,1,What large stable object supports the toy?,A white shelf.,A white table.,2
+16,setting,16,3,2,1069.mp4,test,0,,,,0
+17,setting,16,3,2,0457.mp4,train,0,,,,0
+18,setting,16,3,2,0536.mp4,train,0,,,,0
+19,setting,16,3,2,0185.mp4,train,0,,,,0
+20,setting,16,3,2,0374.mp4,train,1,What is visible behind the playing field?,A large stadium with bleachers.,A dark fence and trees.,2
+21,setting,16,3,2,0094.mp4,train,0,,,,0
+22,setting,16,3,2,0752.mp4,train,1,What large structure is visible behind the chain-link fence?,A single-story house.,A multi-story building.,2
+23,setting,16,3,2,1044.mp4,test,0,,,,0
+24,setting,16,3,2,0421.mp4,train,0,,,,0
+25,setting,16,3,2,0991.mp4,train,0,,,,0
+26,setting,16,3,2,1038.mp4,test,1,What large furniture piece is visible in the background?,A dining table.,A sofa.,1
+27,setting,16,3,2,0284.mp4,train,1,What is visible on the distant shoreline?,Rocky cliffs and sand.,Green trees and grass.,2
+28,setting,16,3,2,1074.mp4,test,0,,,,0
+29,setting,16,3,2,0510.mp4,train,0,,,,0
+30,setting,16,3,2,0786.mp4,train,0,,,,0
+31,setting,16,3,2,0799.mp4,train,0,,,,0
+32,setting,16,3,2,0184.mp4,train,0,,,,0
+33,setting,16,3,2,1102.mp4,test,0,,,,0
+34,setting,16,3,2,1066.mp4,test,0,,,,0
+35,setting,16,3,2,0837.mp4,train,0,,,,0
+36,setting,16,3,2,0344.mp4,train,0,,,,0
+37,setting,16,3,2,1060.mp4,test,1,What structure is visible in the background?,A building with garage doors,A multi-story apartment complex,1
+38,setting,16,3,2,0765.mp4,train,1,What structural feature is directly behind the child?,An open doorway,A closed window,1
+39,setting,16,3,2,1076.mp4,test,0,,,,0
+40,setting,16,3,2,0309.mp4,train,1,What type of seating structure is visible behind the dancers?,Tiered bleachers,Individual theater chairs,1
+41,setting,16,3,2,0494.mp4,train,1,What material lines the walls behind the baby?,White tiles.,Painted drywall.,1
+42,setting,16,3,2,1101.mp4,test,0,,,,0
+43,setting,16,3,2,0562.mp4,train,0,,,,0
+44,setting,16,3,2,0965.mp4,train,0,,,,0
+1,setting,17,3,3,0263.mp4,train,0,,,,0
+2,setting,17,3,3,0084.mp4,train,1,What is positioned to the right of the metal rod?,A desktop monitor,A laptop,2
+3,setting,17,3,3,0009.mp4,train,0,,,,0
+4,setting,17,3,3,1079.mp4,test,1,What is visible on the hill in the background?,A sandy beach and ocean,Green grass and trees,2
+5,setting,17,3,3,0903.mp4,train,0,,,,0
+6,setting,17,3,3,0679.mp4,train,0,,,,0
+7,setting,17,3,3,1003.mp4,test,0,,,,0
+8,setting,17,3,3,0826.mp4,train,0,,,,0
+9,setting,17,3,3,0632.mp4,train,0,,,,0
+10,setting,17,3,3,0490.mp4,train,0,,,,0
+11,setting,17,3,3,1085.mp4,test,0,,,,0
+12,setting,17,3,3,0254.mp4,train,0,,,,0
+13,setting,17,3,3,0211.mp4,train,1,What covers the ground in this outdoor setting?,Fallen leaves,Green grass,2
+14,setting,17,3,3,0994.mp4,train,0,,,,0
+15,setting,17,3,3,0505.mp4,train,0,,,,0
+16,setting,17,3,3,0876.mp4,train,0,,,,0
+17,setting,17,3,3,0861.mp4,train,1,What lines the edge of the skating surface?,A blue wall with netting.,A yellow wall with glass.,2
+18,setting,17,3,3,1042.mp4,test,0,,,,0
+19,setting,17,3,3,1005.mp4,test,0,,,,0
+20,setting,17,3,3,1001.mp4,test,0,,,,0
+21,setting,17,3,3,1024.mp4,test,0,,,,0
+22,setting,17,3,3,0986.mp4,train,1,What is the physical environment of the blue mat?,An open outdoor athletic field.,An enclosed indoor gymnasium.,2
+23,setting,17,3,3,0993.mp4,train,1,What structural feature is on the left wall?,A wooden door.,A window.,1
+24,setting,17,3,3,1020.mp4,test,1,What forms the background of this grassy field?,Trees.,Buildings.,1
+25,setting,17,3,3,1075.mp4,test,0,,,,0
+26,setting,17,3,3,0330.mp4,train,0,,,,0
+27,setting,17,3,3,0037.mp4,train,0,,,,0
+28,setting,17,3,3,0758.mp4,train,0,,,,0
+29,setting,17,3,3,0571.mp4,train,1,What is the physical setting?,Enclosed indoor arena.,Open outdoor stadium.,1
+30,setting,17,3,3,0936.mp4,train,1,What surface is the pan resting on?,A kitchen counter.,A stove burner.,2
+31,setting,17,3,3,0989.mp4,train,0,,,,0
+32,setting,17,3,3,0885.mp4,train,1,What covers the ground here?,Grass,Sand,1
+33,setting,17,3,3,0717.mp4,train,0,,,,0
+34,setting,17,3,3,1078.mp4,test,0,,,,0
+35,setting,17,3,3,0005.mp4,train,1,What is the primary flooring material?,Wood,Carpet,1
+36,setting,17,3,3,0906.mp4,train,0,,,,0
+37,setting,17,3,3,0656.mp4,train,0,,,,0
+38,setting,17,3,3,0820.mp4,train,0,,,,0
+39,setting,17,3,3,0107.mp4,train,0,,,,0
+40,setting,17,3,3,0452.mp4,train,0,,,,0
+41,setting,17,3,3,1041.mp4,test,0,,,,0
+42,setting,17,3,3,0159.mp4,train,0,,,,0
+43,setting,17,3,3,0485.mp4,train,0,,,,0
+44,setting,17,3,3,0573.mp4,train,0,,,,0
+1,setting,18,3,4,0855.mp4,train,0,,,,0
+2,setting,18,3,4,0139.mp4,train,0,,,,0
+3,setting,18,3,4,0702.mp4,train,0,,,,0
+4,setting,18,3,4,1054.mp4,test,0,,,,0
+5,setting,18,3,4,0804.mp4,train,0,,,,0
+6,setting,18,3,4,0362.mp4,train,0,,,,0
+7,setting,18,3,4,0760.mp4,train,1,What setting is shown by the black lane ropes?,Natural ocean,Swimming pool,2
+8,setting,18,3,4,0451.mp4,train,0,,,,0
+9,setting,18,3,4,0740.mp4,train,1,What large object is parked behind the wooden fence?,A large building.,A recreational vehicle.,2
+10,setting,18,3,4,1053.mp4,test,0,,,,0
+11,setting,18,3,4,0116.mp4,train,0,,,,0
+12,setting,18,3,4,1090.mp4,test,0,,,,0
+13,setting,18,3,4,0332.mp4,train,1,What large structure is in the background?,A striped tent.,A wooden cabin.,1
+14,setting,18,3,4,1072.mp4,test,0,,,,0
+15,setting,18,3,4,0290.mp4,train,1,What large vessel is anchored in the background?,A sailboat.,A motorboat.,1
+16,setting,18,3,4,0629.mp4,train,1,What is on the shelf behind the baby?,A silver electronic device,A black game console,1
+17,setting,18,3,4,0068.mp4,train,1,What structures hold the products in this indoor setting?,Wooden crates.,Metal shelves.,2
+18,setting,18,3,4,1030.mp4,test,0,,,,0
+19,setting,18,3,4,0270.mp4,train,0,,,,0
+20,setting,18,3,4,0971.mp4,train,0,,,,0
+21,setting,18,3,4,0299.mp4,train,0,,,,0
+22,setting,18,3,4,0137.mp4,train,0,,,,0
+23,setting,18,3,4,1037.mp4,test,0,,,,0
+24,setting,18,3,4,0895.mp4,train,1,What color is the background building?,Blue,Red,1
+25,setting,18,3,4,0856.mp4,train,0,,,,0
+26,setting,18,3,4,0079.mp4,train,0,,,,0
+27,setting,18,3,4,0467.mp4,train,1,What large object are the men sitting behind?,A podium,A table,2
+28,setting,18,3,4,1031.mp4,test,0,,,,0
+29,setting,18,3,4,1061.mp4,test,1,What is visible in the background of the ski slope?,Snow-covered mountain ranges,A ski resort lodge,1
+30,setting,18,3,4,0261.mp4,train,0,,,,0
+31,setting,18,3,4,1056.mp4,test,1,What type of barrier is behind the man?,A metal gate.,A wooden fence.,2
+32,setting,18,3,4,0500.mp4,train,0,,,,0
+33,setting,18,3,4,0988.mp4,train,0,,,,0
+34,setting,18,3,4,0718.mp4,train,1,What type of barrier is directly behind the batter?,Chain-link fence,Solid brick wall,1
+35,setting,18,3,4,0709.mp4,train,0,,,,0
+36,setting,18,3,4,0354.mp4,train,0,,,,0
+37,setting,18,3,4,0337.mp4,train,0,,,,0
+38,setting,18,3,4,1045.mp4,test,0,,,,0
+39,setting,18,3,4,1026.mp4,test,0,,,,0
+40,setting,18,3,4,0761.mp4,train,0,,,,0
+41,setting,18,3,4,0620.mp4,train,0,,,,0
+42,setting,18,3,4,0790.mp4,train,0,,,,0
+43,setting,18,3,4,0914.mp4,train,0,,,,0
+44,setting,18,3,4,0627.mp4,train,0,,,,0
+1,setting,19,3,5,0924.mp4,train,0,,,,0
+2,setting,19,3,5,1036.mp4,test,1,What material is the floor beneath the basket made of?,Carpet,Wood,2
+3,setting,19,3,5,0896.mp4,train,0,,,,0
+4,setting,19,3,5,0905.mp4,train,1,What surrounds the skating surface?,A low railing.,A solid brick wall.,1
+5,setting,19,3,5,0645.mp4,train,1,What musical instrument is in the background?,A piano,A harp,1
+6,setting,19,3,5,0122.mp4,train,0,,,,0
+7,setting,19,3,5,0161.mp4,train,0,,,,0
+8,setting,19,3,5,0342.mp4,train,1,What type of flooring covers the ground in this scene?,Hardwood,Carpet,2
+9,setting,19,3,5,0576.mp4,train,0,,,,0
+10,setting,19,3,5,0406.mp4,train,1,What environment is visible in the background?,City skyline.,Open water.,2
+11,setting,19,3,5,0979.mp4,train,0,,,,0
+12,setting,19,3,5,0363.mp4,train,0,,,,0
+13,setting,19,3,5,1012.mp4,test,0,,,,0
+14,setting,19,3,5,1017.mp4,test,1,What structure is seen in the background?,A stone building.,A striped tent.,2
+15,setting,19,3,5,1087.mp4,test,0,,,,0
+16,setting,19,3,5,0512.mp4,train,0,,,,0
+17,setting,19,3,5,0193.mp4,train,0,,,,0
+18,setting,19,3,5,1047.mp4,test,0,,,,0
+19,setting,19,3,5,0410.mp4,train,0,,,,0
+20,setting,19,3,5,0417.mp4,train,0,,,,0
+21,setting,19,3,5,0601.mp4,train,0,,,,0
+22,setting,19,3,5,0495.mp4,train,1,What structure separates the spectators from the street?,A wire fence.,A concrete wall.,1
+23,setting,19,3,5,1048.mp4,test,0,,,,0
+24,setting,19,3,5,1084.mp4,test,0,,,,0
+25,setting,19,3,5,0100.mp4,train,0,,,,0
+26,setting,19,3,5,0413.mp4,train,0,,,,0
+27,setting,19,3,5,0526.mp4,train,0,,,,0
+28,setting,19,3,5,1006.mp4,test,0,,,,0
+29,setting,19,3,5,0542.mp4,train,1,What barrier is visible behind the dog?,A solid wooden door,A white mesh safety gate,2
+30,setting,19,3,5,0744.mp4,train,0,,,,0
+31,setting,19,3,5,0110.mp4,train,0,,,,0
+32,setting,19,3,5,0073.mp4,train,0,,,,0
+33,setting,19,3,5,0502.mp4,train,0,,,,0
+34,setting,19,3,5,1100.mp4,test,0,,,,0
+35,setting,19,3,5,0070.mp4,train,1,What forms the background of this outdoor scene?,Green bushes,Stone walls,1
+36,setting,19,3,5,0303.mp4,train,0,,,,0
+37,setting,19,3,5,1034.mp4,test,0,,,,0
+38,setting,19,3,5,0272.mp4,train,0,,,,0
+39,setting,19,3,5,0066.mp4,train,0,,,,0
+40,setting,19,3,5,1099.mp4,test,0,,,,0
+41,setting,19,3,5,0759.mp4,train,0,,,,0
+42,setting,19,3,5,0119.mp4,train,1,What structure serves as the performance area?,An elevated indoor stage.,A ground-level outdoor plaza.,1
+43,setting,19,3,5,0373.mp4,train,0,,,,0
+44,setting,19,3,5,0398.mp4,train,1,What is the ground made of?,Cobblestone pavement,Sandy dirt,1
+1,setting,20,3,6,0064.mp4,train,0,,,,0
+2,setting,20,3,6,0314.mp4,train,0,,,,0
+3,setting,20,3,6,0194.mp4,train,1,What word is written on the wall banner in the background?,Success,Progress,2
+4,setting,20,3,6,0716.mp4,train,0,,,,0
+5,setting,20,3,6,0518.mp4,train,0,,,,0
+6,setting,20,3,6,0089.mp4,train,1,What forms the bed of the waterfall?,"Large, smooth rocks.","Fine, loose sand.",1
+7,setting,20,3,6,0478.mp4,train,1,What is visible in the distant background of this outdoor setting?,Mountains,Skyscrapers,1
+8,setting,20,3,6,0117.mp4,train,0,,,,0
+9,setting,20,3,6,1009.mp4,test,0,,,,0
+10,setting,20,3,6,0488.mp4,train,0,,,,0
+11,setting,20,3,6,0288.mp4,train,0,,,,0
+12,setting,20,3,6,0506.mp4,train,0,,,,0
+13,setting,20,3,6,0602.mp4,train,0,,,,0
+14,setting,20,3,6,0069.mp4,train,1,What is visible through the open sides of this pavilion?,City buildings.,Green trees.,2
+15,setting,20,3,6,0499.mp4,train,0,,,,0
+16,setting,20,3,6,1083.mp4,test,0,,,,0
+17,setting,20,3,6,0056.mp4,train,1,What terrain is the camera positioned on?,A rocky cliff.,A sandy beach.,1
+18,setting,20,3,6,1049.mp4,test,1,What material is the building behind the audience made of?,Glass.,Brick.,2
+19,setting,20,3,6,0597.mp4,train,0,,,,0
+20,setting,20,3,6,0578.mp4,train,0,,,,0
+21,setting,20,3,6,1095.mp4,test,0,,,,0
+22,setting,20,3,6,1077.mp4,test,0,,,,0
+23,setting,20,3,6,0852.mp4,train,1,What is the surface of the steep downhill path?,Unpaved dirt and mud.,Rocky gravel and stone.,1
+24,setting,20,3,6,0189.mp4,train,0,,,,0
+25,setting,20,3,6,0329.mp4,train,0,,,,0
+26,setting,20,3,6,1019.mp4,test,0,,,,0
+27,setting,20,3,6,0207.mp4,train,0,,,,0
+28,setting,20,3,6,0245.mp4,train,1,What is the ground cover in this outdoor scene?,Natural grass,Artificial turf,1
+29,setting,20,3,6,1035.mp4,test,0,,,,0
+30,setting,20,3,6,1046.mp4,test,0,,,,0
+31,setting,20,3,6,1025.mp4,test,0,,,,0
+32,setting,20,3,6,0483.mp4,train,0,,,,0
+33,setting,20,3,6,0148.mp4,train,0,,,,0
+34,setting,20,3,6,1067.mp4,test,0,,,,0
+35,setting,20,3,6,0099.mp4,train,1,What structure is visible behind the dancers?,A large stone wall.,A building with windows.,2
+36,setting,20,3,6,1022.mp4,test,0,,,,0
+37,setting,20,3,6,0186.mp4,train,0,,,,0
+38,setting,20,3,6,0446.mp4,train,0,,,,0
+39,setting,20,3,6,0317.mp4,train,0,,,,0
+40,setting,20,3,6,1011.mp4,test,0,,,,0
+41,setting,20,3,6,0872.mp4,train,1,What is the primary material of the playing surface?,Hardwood,Ice,2
+42,setting,20,3,6,0038.mp4,train,0,,,,0
+43,setting,20,3,6,0557.mp4,train,0,,,,0
+44,setting,20,3,6,0399.mp4,train,1,What large object runs along the ceiling?,A glass skylight.,A ventilation duct.,2
+1,setting,21,3,7,0235.mp4,train,1,What decorates the ramp walls?,Paintings,Graffiti,2
+2,setting,21,3,7,0591.mp4,train,0,,,,0
+3,setting,21,3,7,0917.mp4,train,1,What structure separates the walkway from the sea?,A wooden railing.,A concrete wall.,2
+4,setting,21,3,7,0833.mp4,train,0,,,,0
+5,setting,21,3,7,0273.mp4,train,0,,,,0
+6,setting,21,3,7,0087.mp4,train,0,,,,0
+7,setting,21,3,7,1052.mp4,test,0,,,,0
+8,setting,21,3,7,0358.mp4,train,0,,,,0
+9,setting,21,3,7,0946.mp4,train,0,,,,0
+10,setting,21,3,7,0251.mp4,train,0,,,,0
+11,setting,21,3,7,0355.mp4,train,0,,,,0
+12,setting,21,3,7,0334.mp4,train,0,,,,0
+13,setting,21,3,7,0675.mp4,train,0,,,,0
+14,setting,21,3,7,0297.mp4,train,1,What surface covers the ground in this open area?,Sand,Grass,1
+15,setting,21,3,7,1002.mp4,test,0,,,,0
+16,setting,21,3,7,1059.mp4,test,0,,,,0
+17,setting,21,3,7,0343.mp4,train,0,,,,0
+18,setting,21,3,7,0565.mp4,train,0,,,,0
+19,setting,21,3,7,0725.mp4,train,0,,,,0
+20,setting,21,3,7,1055.mp4,test,0,,,,0
+21,setting,21,3,7,1008.mp4,test,0,,,,0
+22,setting,21,3,7,1082.mp4,test,0,,,,0
+23,setting,21,3,7,0144.mp4,train,0,,,,0
+24,setting,21,3,7,0957.mp4,train,0,,,,0
+25,setting,21,3,7,1064.mp4,test,0,,,,0
+26,setting,21,3,7,0537.mp4,train,1,What large structure is directly overhead?,Highway overpass,Tunnel,1
+27,setting,21,3,7,1015.mp4,test,1,What covers the rocky ocean floor in this scene?,Green seaweed and purple growths.,White sand and sunken ships.,1
+28,setting,21,3,7,0040.mp4,train,1,What structure is prominent on the right side of the painting?,A large bridge,A tall tower,2
+29,setting,21,3,7,0550.mp4,train,0,,,,0
+30,setting,21,3,7,1071.mp4,test,0,,,,0
+31,setting,21,3,7,0572.mp4,train,0,,,,0
+32,setting,21,3,7,0661.mp4,train,1,What borders the left side of the road?,A wooden fence,A stone wall,2
+33,setting,21,3,7,1096.mp4,test,0,,,,0
+34,setting,21,3,7,0430.mp4,train,1,What is the physical environment of the scene?,Indoor kitchen,Outdoor campsite,1
+35,setting,21,3,7,1068.mp4,test,0,,,,0
+36,setting,21,3,7,0674.mp4,train,0,,,,0
+37,setting,21,3,7,0947.mp4,train,0,,,,0
+38,setting,21,3,7,0197.mp4,train,0,,,,0
+39,setting,21,3,7,0249.mp4,train,0,,,,0
+40,setting,21,3,7,0375.mp4,train,0,,,,0
+41,setting,21,3,7,0685.mp4,train,1,What material is the wall in the background made of?,Wood,Bricks,2
+42,setting,21,3,7,0547.mp4,train,0,,,,0
+43,setting,21,3,7,0907.mp4,train,1,What is the flooring material of the area where the children are playing?,Wooden planks,Concrete tiles,1
+44,setting,21,3,7,1016.mp4,test,1,What structure borders the left side of the walkway?,A solid brick wall,A black metal fence,2
+1,setting,22,4,1,0638.mp4,train,1,What material covers the floor in this room?,Carpet,Hardwood,1
+2,setting,22,4,1,0480.mp4,train,0,,,,0
+3,setting,22,4,1,1087.mp4,test,0,,,,0
+4,setting,22,4,1,0701.mp4,train,1,What type of stove surface is the pan sitting on?,A raised metal grate.,A flat glass top.,2
+5,setting,22,4,1,1065.mp4,test,0,,,,0
+6,setting,22,4,1,0529.mp4,train,0,,,,0
+7,setting,22,4,1,0999.mp4,train,1,What large object is mounted behind the woman?,A large glass window.,A large electronic screen.,2
+8,setting,22,4,1,1048.mp4,test,0,,,,0
+9,setting,22,4,1,1011.mp4,test,1,What distinct architectural feature lines the walls of this indoor hall?,Red pillars.,White columns.,1
+10,setting,22,4,1,0567.mp4,train,0,,,,0
+11,setting,22,4,1,0764.mp4,train,0,,,,0
+12,setting,22,4,1,0853.mp4,train,0,,,,0
+13,setting,22,4,1,0889.mp4,train,1,What structural feature is visible behind the baby?,A door with blinds.,A window with curtains.,2
+14,setting,22,4,1,0626.mp4,train,0,,,,0
+15,setting,22,4,1,1005.mp4,test,0,,,,0
+16,setting,22,4,1,0962.mp4,train,0,,,,0
+17,setting,22,4,1,0781.mp4,train,0,,,,0
+18,setting,22,4,1,0346.mp4,train,1,What stable feature is visible at the bottom of the scene?,"A dark, solid ice shelf.","A dark, solid rock rim.",2
+19,setting,22,4,1,0318.mp4,train,0,,,,0
+20,setting,22,4,1,0523.mp4,train,1,What type of chair is the child sitting in?,High chair,Stroller,1
+21,setting,22,4,1,0103.mp4,train,0,,,,0
+22,setting,22,4,1,1021.mp4,test,0,,,,0
+23,setting,22,4,1,0465.mp4,train,0,,,,0
+24,setting,22,4,1,0166.mp4,train,0,,,,0
+25,setting,22,4,1,0677.mp4,train,0,,,,0
+26,setting,22,4,1,0036.mp4,train,1,What flooring material surrounds the patterned rug?,Carpet,Hardwood,1
+27,setting,22,4,1,0733.mp4,train,0,,,,0
+28,setting,22,4,1,0531.mp4,train,0,,,,0
+29,setting,22,4,1,0102.mp4,train,1,What large furniture is visible behind the man?,A dark chair.,A wooden table.,1
+30,setting,22,4,1,0201.mp4,train,0,,,,0
+31,setting,22,4,1,1079.mp4,test,0,,,,0
+32,setting,22,4,1,0829.mp4,train,0,,,,0
+33,setting,22,4,1,1075.mp4,test,1,What architectural feature is visible at the top?,An upper floor balcony.,A glass dome roof.,1
+34,setting,22,4,1,0884.mp4,train,1,What is the physical environment's ground cover?,Dry autumn leaves,Patchy green grass,2
+35,setting,22,4,1,1093.mp4,test,0,,,,0
+36,setting,22,4,1,1061.mp4,test,0,,,,0
+37,setting,22,4,1,0130.mp4,train,0,,,,0
+38,setting,22,4,1,0812.mp4,train,0,,,,0
+39,setting,22,4,1,0491.mp4,train,0,,,,0
+40,setting,22,4,1,0773.mp4,train,0,,,,0
+41,setting,22,4,1,1068.mp4,test,0,,,,0
+42,setting,22,4,1,0749.mp4,train,0,,,,0
+43,setting,22,4,1,0692.mp4,train,0,,,,0
+44,setting,22,4,1,0923.mp4,train,0,,,,0
+1,setting,23,4,2,1067.mp4,test,0,,,,0
+2,setting,23,4,2,1076.mp4,test,0,,,,0
+3,setting,23,4,2,0348.mp4,train,0,,,,0
+4,setting,23,4,2,0552.mp4,train,1,What is the riverbank made of?,Rocks,Concrete,1
+5,setting,23,4,2,0847.mp4,train,1,What is directly behind the woman and child?,A large glass window.,A carved wooden screen.,2
+6,setting,23,4,2,0255.mp4,train,0,,,,0
+7,setting,23,4,2,0795.mp4,train,1,What type of flooring is visible in the room?,Carpeted floor,Wooden floor,2
+8,setting,23,4,2,0231.mp4,train,0,,,,0
+9,setting,23,4,2,0196.mp4,train,0,,,,0
+10,setting,23,4,2,0940.mp4,train,0,,,,0
+11,setting,23,4,2,1006.mp4,test,0,,,,0
+12,setting,23,4,2,0114.mp4,train,0,,,,0
+13,setting,23,4,2,0434.mp4,train,0,,,,0
+14,setting,23,4,2,0878.mp4,train,0,,,,0
+15,setting,23,4,2,1060.mp4,test,0,,,,0
+16,setting,23,4,2,1017.mp4,test,0,,,,0
+17,setting,23,4,2,0605.mp4,train,0,,,,0
+18,setting,23,4,2,1070.mp4,test,0,,,,0
+19,setting,23,4,2,1057.mp4,test,0,,,,0
+20,setting,23,4,2,0281.mp4,train,0,,,,0
+21,setting,23,4,2,1099.mp4,test,1,What characterizes the distant shoreline?,Sand and buildings.,Rocks and trees.,2
+22,setting,23,4,2,0323.mp4,train,0,,,,0
+23,setting,23,4,2,0699.mp4,train,0,,,,0
+24,setting,23,4,2,0077.mp4,train,1,What large furniture is behind the child?,Wooden shelves,Metal cabinets,1
+25,setting,23,4,2,0497.mp4,train,0,,,,0
+26,setting,23,4,2,1031.mp4,test,0,,,,0
+27,setting,23,4,2,0350.mp4,train,1,What markings are visible on the road?,Double yellow lines,Dashed white lines,1
+28,setting,23,4,2,0650.mp4,train,1,Where are the buckets positioned?,In an indoor sink,On an outdoor lawn,1
+29,setting,23,4,2,0817.mp4,train,0,,,,0
+30,setting,23,4,2,0588.mp4,train,0,,,,0
+31,setting,23,4,2,0967.mp4,train,0,,,,0
+32,setting,23,4,2,0868.mp4,train,0,,,,0
+33,setting,23,4,2,0445.mp4,train,1,How is the fishing water structured?,"A long, narrow trough.","A large, round pool.",1
+34,setting,23,4,2,0453.mp4,train,0,,,,0
+35,setting,23,4,2,0460.mp4,train,1,What lines the distant shoreline?,Pine trees and houses.,Palm trees and houses.,2
+36,setting,23,4,2,0011.mp4,train,0,,,,0
+37,setting,23,4,2,0586.mp4,train,0,,,,0
+38,setting,23,4,2,0690.mp4,train,0,,,,0
+39,setting,23,4,2,0046.mp4,train,1,On which side of the waterfall is the rocky cliff located?,The left side,The right side,2
+40,setting,23,4,2,1002.mp4,test,0,,,,0
+41,setting,23,4,2,0937.mp4,train,0,,,,0
+42,setting,23,4,2,0592.mp4,train,0,,,,0
+43,setting,23,4,2,0158.mp4,train,1,What structure surrounds the outfield in the background?,A black fence,A brick wall,1
+44,setting,23,4,2,1072.mp4,test,0,,,,0
+1,setting,24,4,3,0888.mp4,train,0,,,,0
+2,setting,24,4,3,0553.mp4,train,0,,,,0
+3,setting,24,4,3,0280.mp4,train,0,,,,0
+4,setting,24,4,3,0489.mp4,train,0,,,,0
+5,setting,24,4,3,1020.mp4,test,0,,,,0
+6,setting,24,4,3,0074.mp4,train,1,What type of indoor venue features the whack-a-mole game?,Amusement arcade,Bowling alley,1
+7,setting,24,4,3,0108.mp4,train,0,,,,0
+8,setting,24,4,3,1027.mp4,test,1,What large object is directly behind the girl?,White cabinets,A brick wall,1
+9,setting,24,4,3,0522.mp4,train,0,,,,0
+10,setting,24,4,3,0519.mp4,train,0,,,,0
+11,setting,24,4,3,0958.mp4,train,0,,,,0
+12,setting,24,4,3,0298.mp4,train,0,,,,0
+13,setting,24,4,3,1081.mp4,test,0,,,,0
+14,setting,24,4,3,0183.mp4,train,1,What color is the prominent wall in the background?,Green,Red,2
+15,setting,24,4,3,0732.mp4,train,0,,,,0
+16,setting,24,4,3,0849.mp4,train,0,,,,0
+17,setting,24,4,3,0874.mp4,train,1,What is the physical setting?,Indoor kitchen.,Outdoor kitchen.,1
+18,setting,24,4,3,0468.mp4,train,0,,,,0
+19,setting,24,4,3,1026.mp4,test,0,,,,0
+20,setting,24,4,3,1003.mp4,test,0,,,,0
+21,setting,24,4,3,0039.mp4,train,0,,,,0
+22,setting,24,4,3,0545.mp4,train,1,What type of ground surface is the parade float on?,Grassy field.,Paved street.,2
+23,setting,24,4,3,0950.mp4,train,0,,,,0
+24,setting,24,4,3,0608.mp4,train,0,,,,0
+25,setting,24,4,3,1100.mp4,test,1,What office appliance is visible in the background?,A copier printer,A microwave oven,1
+26,setting,24,4,3,0083.mp4,train,1,What structure supports the glasses?,A metal grate.,A wooden table.,1
+27,setting,24,4,3,0481.mp4,train,0,,,,0
+28,setting,24,4,3,0229.mp4,train,1,What is the silver pot resting on?,A flat countertop,A portable burner,2
+29,setting,24,4,3,0711.mp4,train,1,What type of flooring is the dog standing on?,Tiled floor,Wooden floor,2
+30,setting,24,4,3,1034.mp4,test,0,,,,0
+31,setting,24,4,3,0691.mp4,train,0,,,,0
+32,setting,24,4,3,0900.mp4,train,0,,,,0
+33,setting,24,4,3,0397.mp4,train,0,,,,0
+34,setting,24,4,3,1084.mp4,test,0,,,,0
+35,setting,24,4,3,0091.mp4,train,0,,,,0
+36,setting,24,4,3,0053.mp4,train,0,,,,0
+37,setting,24,4,3,0360.mp4,train,0,,,,0
+38,setting,24,4,3,1059.mp4,test,0,,,,0
+39,setting,24,4,3,0791.mp4,train,1,What boundary structure is visible in the background?,A stone wall.,A fence.,2
+40,setting,24,4,3,1013.mp4,test,0,,,,0
+41,setting,24,4,3,0338.mp4,train,1,What type of buildings are visible in the background?,High-rise skyscrapers.,Single-story houses.,1
+42,setting,24,4,3,0222.mp4,train,0,,,,0
+43,setting,24,4,3,1046.mp4,test,0,,,,0
+44,setting,24,4,3,0727.mp4,train,0,,,,0
+1,setting,25,4,4,0339.mp4,train,0,,,,0
+2,setting,25,4,4,0695.mp4,train,0,,,,0
+3,setting,25,4,4,0333.mp4,train,1,What covers the ground under the monkey bars?,Green grass.,Brown wood chips.,2
+4,setting,25,4,4,0616.mp4,train,1,What borders the far side of the water?,Dense green trees.,A grassy meadow.,1
+5,setting,25,4,4,1077.mp4,test,0,,,,0
+6,setting,25,4,4,0584.mp4,train,1,Is the physical setting an indoor room or an outdoor area?,Outdoor area,Indoor room,2
+7,setting,25,4,4,0182.mp4,train,0,,,,0
+8,setting,25,4,4,0262.mp4,train,1,What covers the ground around the swing?,Fallen leaves,Green grass,1
+9,setting,25,4,4,0848.mp4,train,0,,,,0
+10,setting,25,4,4,1056.mp4,test,0,,,,0
+11,setting,25,4,4,0213.mp4,train,0,,,,0
+12,setting,25,4,4,0477.mp4,train,0,,,,0
+13,setting,25,4,4,0753.mp4,train,1,What type of flooring is visible in the room?,Wood,Tile,1
+14,setting,25,4,4,0951.mp4,train,0,,,,0
+15,setting,25,4,4,0461.mp4,train,0,,,,0
+16,setting,25,4,4,1024.mp4,test,1,What is visible in the background on the far left?,An open hallway.,A closed wooden door.,1
+17,setting,25,4,4,0806.mp4,train,0,,,,0
+18,setting,25,4,4,0243.mp4,train,0,,,,0
+19,setting,25,4,4,0741.mp4,train,0,,,,0
+20,setting,25,4,4,0929.mp4,train,0,,,,0
+21,setting,25,4,4,0302.mp4,train,0,,,,0
+22,setting,25,4,4,1078.mp4,test,0,,,,0
+23,setting,25,4,4,0411.mp4,train,0,,,,0
+24,setting,25,4,4,0841.mp4,train,0,,,,0
+25,setting,25,4,4,0063.mp4,train,1,Is the cooking environment indoors or outdoors?,Outdoors,Indoors,2
+26,setting,25,4,4,0931.mp4,train,1,What borders the racing track?,Chain-link fence,Concrete wall,2
+27,setting,25,4,4,0234.mp4,train,0,,,,0
+28,setting,25,4,4,0269.mp4,train,0,,,,0
+29,setting,25,4,4,1037.mp4,test,0,,,,0
+30,setting,25,4,4,1044.mp4,test,0,,,,0
+31,setting,25,4,4,1025.mp4,test,0,,,,0
+32,setting,25,4,4,0221.mp4,train,1,What large furniture is behind the child?,A bookshelf.,A wardrobe.,1
+33,setting,25,4,4,1052.mp4,test,0,,,,0
+34,setting,25,4,4,0862.mp4,train,0,,,,0
+35,setting,25,4,4,0352.mp4,train,0,,,,0
+36,setting,25,4,4,0268.mp4,train,1,What is the physical environment?,Enclosed swimming pool.,Open ocean water.,2
+37,setting,25,4,4,1053.mp4,test,0,,,,0
+38,setting,25,4,4,1009.mp4,test,0,,,,0
+39,setting,25,4,4,0232.mp4,train,0,,,,0
+40,setting,25,4,4,0476.mp4,train,0,,,,0
+41,setting,25,4,4,0367.mp4,train,0,,,,0
+42,setting,25,4,4,1082.mp4,test,1,What background structure is behind the girl?,A brick wall.,A solid gray backdrop.,2
+43,setting,25,4,4,0912.mp4,train,0,,,,0
+44,setting,25,4,4,1033.mp4,test,0,,,,0
+1,setting,26,4,5,0768.mp4,train,0,,,,0
+2,setting,26,4,5,0802.mp4,train,0,,,,0
+3,setting,26,4,5,1064.mp4,test,0,,,,0
+4,setting,26,4,5,1098.mp4,test,0,,,,0
+5,setting,26,4,5,0466.mp4,train,0,,,,0
+6,setting,26,4,5,1016.mp4,test,0,,,,0
+7,setting,26,4,5,0813.mp4,train,0,,,,0
+8,setting,26,4,5,0698.mp4,train,0,,,,0
+9,setting,26,4,5,1035.mp4,test,0,,,,0
+10,setting,26,4,5,0535.mp4,train,1,What is mounted on the wall behind the band?,Neon signs,Framed pictures,2
+11,setting,26,4,5,0097.mp4,train,0,,,,0
+12,setting,26,4,5,0834.mp4,train,1,What is visible in the background behind the child?,Kitchen cabinets,A bookshelf,1
+13,setting,26,4,5,0730.mp4,train,1,What is the physical environment surrounding the bird?,Open rocky terrain.,Dense green foliage.,2
+14,setting,26,4,5,1042.mp4,test,0,,,,0
+15,setting,26,4,5,1038.mp4,test,0,,,,0
+16,setting,26,4,5,0169.mp4,train,0,,,,0
+17,setting,26,4,5,0575.mp4,train,0,,,,0
+18,setting,26,4,5,0033.mp4,train,0,,,,0
+19,setting,26,4,5,0356.mp4,train,0,,,,0
+20,setting,26,4,5,1096.mp4,test,0,,,,0
+21,setting,26,4,5,1030.mp4,test,0,,,,0
+22,setting,26,4,5,1041.mp4,test,0,,,,0
+23,setting,26,4,5,0596.mp4,train,1,What is stacked in the background on the left?,Ceramic plates,Metal bowls,2
+24,setting,26,4,5,0127.mp4,train,0,,,,0
+25,setting,26,4,5,1090.mp4,test,1,What forms the background of this stage setting?,A patterned fabric backdrop.,A painted concrete wall.,1
+26,setting,26,4,5,0960.mp4,train,0,,,,0
+27,setting,26,4,5,0533.mp4,train,1,What is visible in the background environment?,Empty blue water,A coral reef,1
+28,setting,26,4,5,0880.mp4,train,0,,,,0
+29,setting,26,4,5,0987.mp4,train,0,,,,0
+30,setting,26,4,5,0902.mp4,train,0,,,,0
+31,setting,26,4,5,0204.mp4,train,1,What forms the boundary of the fighting area?,Ropes,A chain-link fence,1
+32,setting,26,4,5,1102.mp4,test,1,What is the setting of this assembly?,Outdoors on a dirt track.,Indoors on a flat surface.,2
+33,setting,26,4,5,1073.mp4,test,0,,,,0
+34,setting,26,4,5,0045.mp4,train,0,,,,0
+35,setting,26,4,5,0209.mp4,train,1,What is the openness of the visible setting?,An open outdoor space.,A confined indoor space.,2
+36,setting,26,4,5,0700.mp4,train,0,,,,0
+37,setting,26,4,5,0400.mp4,train,0,,,,0
+38,setting,26,4,5,0325.mp4,train,0,,,,0
+39,setting,26,4,5,0242.mp4,train,1,What large objects fill the background of the room?,Wooden bookshelves,Filing cabinets,1
+40,setting,26,4,5,0984.mp4,train,0,,,,0
+41,setting,26,4,5,0927.mp4,train,1,What surface is the device resting on?,Metal countertop.,Wooden table.,2
+42,setting,26,4,5,0703.mp4,train,0,,,,0
+43,setting,26,4,5,0622.mp4,train,0,,,,0
+44,setting,26,4,5,0162.mp4,train,0,,,,0
+1,setting,27,4,6,0916.mp4,train,0,,,,0
+2,setting,27,4,6,1085.mp4,test,0,,,,0
+3,setting,27,4,6,0351.mp4,train,0,,,,0
+4,setting,27,4,6,1019.mp4,test,0,,,,0
+5,setting,27,4,6,0648.mp4,train,0,,,,0
+6,setting,27,4,6,1071.mp4,test,1,What is behind the chain-link fence?,A brick wall,Bleachers,2
+7,setting,27,4,6,0959.mp4,train,0,,,,0
+8,setting,27,4,6,0217.mp4,train,0,,,,0
+9,setting,27,4,6,0187.mp4,train,1,What large objects are behind the woman?,Refrigerators,Bookshelves,2
+10,setting,27,4,6,1000.mp4,train,1,What is in the background?,A white surface with windows.,A white surface with text.,2
+11,setting,27,4,6,1008.mp4,test,0,,,,0
+12,setting,27,4,6,0942.mp4,train,1,What large object is in the foreground?,A ski lift pole.,A large boulder.,1
+13,setting,27,4,6,0544.mp4,train,0,,,,0
+14,setting,27,4,6,1047.mp4,test,0,,,,0
+15,setting,27,4,6,0106.mp4,train,0,,,,0
+16,setting,27,4,6,0300.mp4,train,0,,,,0
+17,setting,27,4,6,1066.mp4,test,0,,,,0
+18,setting,27,4,6,0424.mp4,train,1,What surface supports the bowls?,A flat wooden table.,A tiered metal rack.,1
+19,setting,27,4,6,0258.mp4,train,0,,,,0
+20,setting,27,4,6,1045.mp4,test,0,,,,0
+21,setting,27,4,6,0530.mp4,train,0,,,,0
+22,setting,27,4,6,1015.mp4,test,0,,,,0
+23,setting,27,4,6,0054.mp4,train,0,,,,0
+24,setting,27,4,6,0383.mp4,train,0,,,,0
+25,setting,27,4,6,0687.mp4,train,0,,,,0
+26,setting,27,4,6,0075.mp4,train,0,,,,0
+27,setting,27,4,6,1049.mp4,test,0,,,,0
+28,setting,27,4,6,0390.mp4,train,1,What surface is the device resting on?,A pink mat.,A wooden desk.,1
+29,setting,27,4,6,0746.mp4,train,0,,,,0
+30,setting,27,4,6,0981.mp4,train,0,,,,0
+31,setting,27,4,6,0216.mp4,train,0,,,,0
+32,setting,27,4,6,0389.mp4,train,0,,,,0
+33,setting,27,4,6,0555.mp4,train,0,,,,0
+34,setting,27,4,6,0295.mp4,train,1,What type of ground surface is the roller coaster set up on?,Concrete pavement,A grassy lawn,2
+35,setting,27,4,6,0772.mp4,train,1,What type of physical environment is the scene set in?,An enclosed indoor room.,An open outdoor playground.,1
+36,setting,27,4,6,0403.mp4,train,0,,,,0
+37,setting,27,4,6,0474.mp4,train,1,"What type of retail store is this, indicated by the colorful boxes on the shelves?",Grocery store,Toy store,2
+38,setting,27,4,6,0134.mp4,train,0,,,,0
+39,setting,27,4,6,1001.mp4,test,0,,,,0
+40,setting,27,4,6,0528.mp4,train,1,What is visible in the background on the right?,"A small, tree-covered island",A lighthouse,1
+41,setting,27,4,6,0743.mp4,train,0,,,,0
+42,setting,27,4,6,0259.mp4,train,1,What pattern is on the floor beneath the cat?,Wooden planks,Square tiles,2
+43,setting,27,4,6,0593.mp4,train,0,,,,0
+44,setting,27,4,6,1055.mp4,test,0,,,,0
+1,setting,28,4,7,0078.mp4,train,0,,,,0
+2,setting,28,4,7,1095.mp4,test,0,,,,0
+3,setting,28,4,7,1036.mp4,test,0,,,,0
+4,setting,28,4,7,0928.mp4,train,0,,,,0
+5,setting,28,4,7,0136.mp4,train,1,What material is the large counter surrounding the stove?,Wood,Stainless steel,2
+6,setting,28,4,7,0617.mp4,train,0,,,,0
+7,setting,28,4,7,0029.mp4,train,0,,,,0
+8,setting,28,4,7,0473.mp4,train,0,,,,0
+9,setting,28,4,7,0676.mp4,train,1,What is on the shelf behind the baby?,A black-and-white toy,A blue toy truck,1
+10,setting,28,4,7,1022.mp4,test,0,,,,0
+11,setting,28,4,7,0180.mp4,train,0,,,,0
+12,setting,28,4,7,1063.mp4,test,1,What is located in the background to the left of the active sewing machine?,Another sewing machine,A computer printer,1
+13,setting,28,4,7,1058.mp4,test,0,,,,0
+14,setting,28,4,7,0995.mp4,train,0,,,,0
+15,setting,28,4,7,0429.mp4,train,0,,,,0
+16,setting,28,4,7,0966.mp4,train,1,What large structure spans the water in the background?,A bridge,A dam,1
+17,setting,28,4,7,1012.mp4,test,0,,,,0
+18,setting,28,4,7,0998.mp4,train,1,What large object is behind the man?,A large physical window.,A digital weather map.,2
+19,setting,28,4,7,0319.mp4,train,0,,,,0
+20,setting,28,4,7,0093.mp4,train,0,,,,0
+21,setting,28,4,7,1092.mp4,test,0,,,,0
+22,setting,28,4,7,0851.mp4,train,0,,,,0
+23,setting,28,4,7,0132.mp4,train,0,,,,0
+24,setting,28,4,7,0990.mp4,train,1,What is the setting's upper boundary?,Indoor ceiling.,Open sky.,2
+25,setting,28,4,7,0371.mp4,train,1,What surface is the spoon on?,A textured countertop.,A smooth table.,1
+26,setting,28,4,7,0904.mp4,train,0,,,,0
+27,setting,28,4,7,0504.mp4,train,0,,,,0
+28,setting,28,4,7,1074.mp4,test,0,,,,0
+29,setting,28,4,7,0534.mp4,train,0,,,,0
+30,setting,28,4,7,0899.mp4,train,0,,,,0
+31,setting,28,4,7,0312.mp4,train,1,What is suspended across the street in the background?,A pedestrian bridge,A white banner,2
+32,setting,28,4,7,0520.mp4,train,1,What boundary is visible at the water's edge?,"A curved, man-made container rim.","A natural, muddy riverbank.",1
+33,setting,28,4,7,0913.mp4,train,0,,,,0
+34,setting,28,4,7,1054.mp4,test,0,,,,0
+35,setting,28,4,7,0898.mp4,train,0,,,,0
+36,setting,28,4,7,1101.mp4,test,0,,,,0
+37,setting,28,4,7,1083.mp4,test,0,,,,0
+38,setting,28,4,7,1069.mp4,test,0,,,,0
+39,setting,28,4,7,0047.mp4,train,1,What is parked on the deck sides of the runway?,Helicopters,Fighter jets,2
+40,setting,28,4,7,0866.mp4,train,0,,,,0
+41,setting,28,4,7,0631.mp4,train,1,What borders the dark pavement?,Metal fence,Concrete curb,2
+42,setting,28,4,7,0524.mp4,train,0,,,,0
+43,setting,28,4,7,0785.mp4,train,0,,,,0
+44,setting,28,4,7,0751.mp4,train,0,,,,0
+1,setting,29,5,1,0169.mp4,train,0,,,,0
+2,setting,29,5,1,1100.mp4,test,0,,,,0
+3,setting,29,5,1,0970.mp4,train,0,,,,0
+4,setting,29,5,1,0251.mp4,train,0,,,,0
+5,setting,29,5,1,0284.mp4,train,0,,,,0
+6,setting,29,5,1,1095.mp4,test,0,,,,0
+7,setting,29,5,1,0743.mp4,train,0,,,,0
+8,setting,29,5,1,0638.mp4,train,0,,,,0
+9,setting,29,5,1,0297.mp4,train,0,,,,0
+10,setting,29,5,1,1045.mp4,test,0,,,,0
+11,setting,29,5,1,0339.mp4,train,0,,,,0
+12,setting,29,5,1,0476.mp4,train,1,What large objects are parked in the background?,Cars,Bicycles,1
+13,setting,29,5,1,0334.mp4,train,1,What structure is visible behind the pool?,A brick wall,A white railing,2
+14,setting,29,5,1,0397.mp4,train,0,,,,0
+15,setting,29,5,1,0483.mp4,train,1,What physical environment are the subjects submerged in?,A swimming pool.,The open ocean.,1
+16,setting,29,5,1,0222.mp4,train,1,What type of enclosure surrounds the grassy yard area?,Chain-link fence,Wooden fence,2
+17,setting,29,5,1,0061.mp4,train,0,,,,0
+18,setting,29,5,1,0899.mp4,train,1,What is on the opposite shore?,A sandy beach,Hills and mountains,2
+19,setting,29,5,1,0898.mp4,train,1,What shape do the cabinets form?,L-shape,U-shape,1
+20,setting,29,5,1,0557.mp4,train,0,,,,0
+21,setting,29,5,1,1012.mp4,test,0,,,,0
+22,setting,29,5,1,0914.mp4,train,0,,,,0
+23,setting,29,5,1,0528.mp4,train,0,,,,0
+24,setting,29,5,1,1019.mp4,test,0,,,,0
+25,setting,29,5,1,0473.mp4,train,1,What markings are on the paved ground?,Yellow curbs.,White lines.,2
+26,setting,29,5,1,1017.mp4,test,0,,,,0
+27,setting,29,5,1,0573.mp4,train,0,,,,0
+28,setting,29,5,1,0958.mp4,train,1,What structure is visible to the left of the green banner?,Metal bleachers,Wooden stairs,2
+29,setting,29,5,1,1002.mp4,test,0,,,,0
+30,setting,29,5,1,0519.mp4,train,1,What material is the deck surrounding the pool made of?,Wood,Concrete,1
+31,setting,29,5,1,1024.mp4,test,0,,,,0
+32,setting,29,5,1,0255.mp4,train,0,,,,0
+33,setting,29,5,1,1069.mp4,test,0,,,,0
+34,setting,29,5,1,0134.mp4,train,0,,,,0
+35,setting,29,5,1,0988.mp4,train,0,,,,0
+36,setting,29,5,1,1074.mp4,test,1,What type of vehicle interior is the child in?,Car,Bus,1
+37,setting,29,5,1,0727.mp4,train,0,,,,0
+38,setting,29,5,1,1016.mp4,test,0,,,,0
+39,setting,29,5,1,0317.mp4,train,0,,,,0
+40,setting,29,5,1,0460.mp4,train,0,,,,0
+41,setting,29,5,1,0885.mp4,train,0,,,,0
+42,setting,29,5,1,1046.mp4,test,0,,,,0
+43,setting,29,5,1,0576.mp4,train,0,,,,0
+44,setting,29,5,1,0343.mp4,train,1,What type of water setting is visible?,Natural open water,Tiled swimming pool,1
+1,setting,30,5,2,0075.mp4,train,0,,,,0
+2,setting,30,5,2,0936.mp4,train,0,,,,0
+3,setting,30,5,2,0923.mp4,train,0,,,,0
+4,setting,30,5,2,1035.mp4,test,1,What covers the ground surface?,Loose gravel and rocks.,Paved concrete.,1
+5,setting,30,5,2,0884.mp4,train,0,,,,0
+6,setting,30,5,2,0675.mp4,train,0,,,,0
+7,setting,30,5,2,0998.mp4,train,0,,,,0
+8,setting,30,5,2,0552.mp4,train,0,,,,0
+9,setting,30,5,2,1071.mp4,test,0,,,,0
+10,setting,30,5,2,0834.mp4,train,0,,,,0
+11,setting,30,5,2,0312.mp4,train,0,,,,0
+12,setting,30,5,2,0999.mp4,train,0,,,,0
+13,setting,30,5,2,0960.mp4,train,0,,,,0
+14,setting,30,5,2,0786.mp4,train,0,,,,0
+15,setting,30,5,2,0383.mp4,train,0,,,,0
+16,setting,30,5,2,0400.mp4,train,1,What type of flooring is visible?,Wooden planks with dark seams.,White tiles with dark grout lines.,2
+17,setting,30,5,2,0971.mp4,train,1,What large objects are visible in the background?,Skyscrapers and bridges.,Cargo ships and cranes.,2
+18,setting,30,5,2,0097.mp4,train,1,What is mounted on the left wall of the room?,A large mirror,A large window,1
+19,setting,30,5,2,0989.mp4,train,1,What is the material of the surface the towel is rolled on?,Glass,Wood,2
+20,setting,30,5,2,0530.mp4,train,0,,,,0
+21,setting,30,5,2,0301.mp4,train,0,,,,0
+22,setting,30,5,2,1064.mp4,test,1,What large object dominates the scene's layout?,A couch,A bed,2
+23,setting,30,5,2,1003.mp4,test,0,,,,0
+24,setting,30,5,2,0868.mp4,train,1,Which way does the wooden walkway turn?,To the left,To the right,2
+25,setting,30,5,2,1081.mp4,test,0,,,,0
+26,setting,30,5,2,1060.mp4,test,0,,,,0
+27,setting,30,5,2,0506.mp4,train,1,What is positioned behind the faucet on the counter?,A green soap bottle,A white cup,1
+28,setting,30,5,2,0917.mp4,train,0,,,,0
+29,setting,30,5,2,0429.mp4,train,0,,,,0
+30,setting,30,5,2,1009.mp4,test,0,,,,0
+31,setting,30,5,2,0760.mp4,train,0,,,,0
+32,setting,30,5,2,1102.mp4,test,0,,,,0
+33,setting,30,5,2,0136.mp4,train,0,,,,0
+34,setting,30,5,2,1058.mp4,test,0,,,,0
+35,setting,30,5,2,1079.mp4,test,0,,,,0
+36,setting,30,5,2,0480.mp4,train,0,,,,0
+37,setting,30,5,2,0765.mp4,train,0,,,,0
+38,setting,30,5,2,1061.mp4,test,0,,,,0
+39,setting,30,5,2,0826.mp4,train,1,What separates the pedestrians from the store interior?,A glass window.,An open doorway.,1
+40,setting,30,5,2,0417.mp4,train,0,,,,0
+41,setting,30,5,2,0374.mp4,train,0,,,,0
+42,setting,30,5,2,0687.mp4,train,1,Which country is indicated by the .au domain on the yellow sign?,France,Australia,2
+43,setting,30,5,2,0679.mp4,train,1,What material covers the ground in this wide open space?,Sand,Grass,1
+44,setting,30,5,2,0457.mp4,train,0,,,,0
+1,setting,31,5,3,0751.mp4,train,0,,,,0
+2,setting,31,5,3,1059.mp4,test,0,,,,0
+3,setting,31,5,3,0295.mp4,train,0,,,,0
+4,setting,31,5,3,0319.mp4,train,1,What surface is the squirrel sitting on?,A wooden bench,A moss-covered stone,2
+5,setting,31,5,3,0442.mp4,train,0,,,,0
+6,setting,31,5,3,0817.mp4,train,0,,,,0
+7,setting,31,5,3,0281.mp4,train,0,,,,0
+8,setting,31,5,3,0601.mp4,train,0,,,,0
+9,setting,31,5,3,1077.mp4,test,0,,,,0
+10,setting,31,5,3,0597.mp4,train,1,What physical environment surrounds the water pool?,Lush green forest,Sandy desert dunes,1
+11,setting,31,5,3,0216.mp4,train,1,What lines the shoulders of the road?,Green grassy fields,Patches of white snow,2
+12,setting,31,5,3,0063.mp4,train,0,,,,0
+13,setting,31,5,3,0495.mp4,train,0,,,,0
+14,setting,31,5,3,0046.mp4,train,0,,,,0
+15,setting,31,5,3,0703.mp4,train,1,What large piece of furniture is the baby sitting in?,A highchair.,A stroller.,1
+16,setting,31,5,3,0645.mp4,train,0,,,,0
+17,setting,31,5,3,1098.mp4,test,0,,,,0
+18,setting,31,5,3,0290.mp4,train,0,,,,0
+19,setting,31,5,3,0912.mp4,train,0,,,,0
+20,setting,31,5,3,0461.mp4,train,0,,,,0
+21,setting,31,5,3,0083.mp4,train,0,,,,0
+22,setting,31,5,3,1049.mp4,test,0,,,,0
+23,setting,31,5,3,0524.mp4,train,1,What covers the floor of the training room?,Wooden floor,Red mat,2
+24,setting,31,5,3,0656.mp4,train,1,What is the physical environment of the course?,Narrow dirt trail surrounded by buildings.,Open paved lot with distant trees.,2
+25,setting,31,5,3,0185.mp4,train,0,,,,0
+26,setting,31,5,3,0139.mp4,train,1,What is visible on the horizon?,Open water,A coastline,1
+27,setting,31,5,3,1026.mp4,test,1,What is the primary terrain of the track?,Steep sandy dune,Steep muddy hill,2
+28,setting,31,5,3,0535.mp4,train,0,,,,0
+29,setting,31,5,3,1090.mp4,test,0,,,,0
+30,setting,31,5,3,1070.mp4,test,0,,,,0
+31,setting,31,5,3,1038.mp4,test,0,,,,0
+32,setting,31,5,3,0567.mp4,train,1,What dominates the distant background?,A large mountain peak.,A tall pointed skyscraper.,2
+33,setting,31,5,3,0395.mp4,train,0,,,,0
+34,setting,31,5,3,0346.mp4,train,0,,,,0
+35,setting,31,5,3,0632.mp4,train,0,,,,0
+36,setting,31,5,3,0872.mp4,train,0,,,,0
+37,setting,31,5,3,0939.mp4,train,0,,,,0
+38,setting,31,5,3,1068.mp4,test,0,,,,0
+39,setting,31,5,3,0410.mp4,train,1,What shape are the windows high on the back wall?,Rectangular,Circular,1
+40,setting,31,5,3,0127.mp4,train,0,,,,0
+41,setting,31,5,3,1053.mp4,test,0,,,,0
+42,setting,31,5,3,0103.mp4,train,1,What is the primary terrain in the foreground of the scene?,"Flat, dry grassland","Rocky, steep cliffs",1
+43,setting,31,5,3,1056.mp4,test,0,,,,0
+44,setting,31,5,3,0332.mp4,train,0,,,,0
+1,setting,32,5,4,1030.mp4,test,1,What is the man standing on?,A light square mat.,A dark rubber floor.,1
+2,setting,32,5,4,0616.mp4,train,0,,,,0
+3,setting,32,5,4,0837.mp4,train,1,What best describes the physical environment's ground surface?,Green grass,Sandy soil,1
+4,setting,32,5,4,0446.mp4,train,0,,,,0
+5,setting,32,5,4,1078.mp4,test,0,,,,0
+6,setting,32,5,4,0813.mp4,train,0,,,,0
+7,setting,32,5,4,0413.mp4,train,0,,,,0
+8,setting,32,5,4,0217.mp4,train,0,,,,0
+9,setting,32,5,4,1075.mp4,test,0,,,,0
+10,setting,32,5,4,0924.mp4,train,0,,,,0
+11,setting,32,5,4,0537.mp4,train,0,,,,0
+12,setting,32,5,4,1001.mp4,test,0,,,,0
+13,setting,32,5,4,0907.mp4,train,0,,,,0
+14,setting,32,5,4,1063.mp4,test,0,,,,0
+15,setting,32,5,4,0299.mp4,train,0,,,,0
+16,setting,32,5,4,1020.mp4,test,0,,,,0
+17,setting,32,5,4,0259.mp4,train,0,,,,0
+18,setting,32,5,4,0876.mp4,train,0,,,,0
+19,setting,32,5,4,1031.mp4,test,1,What large natural feature is visible across the water?,Forested hills.,A city skyline.,1
+20,setting,32,5,4,0866.mp4,train,0,,,,0
+21,setting,32,5,4,1005.mp4,test,0,,,,0
+22,setting,32,5,4,0849.mp4,train,1,What best describes the physical setting surrounding the vehicles?,"A narrow, enclosed dirt trench.","An open, flat paved area.",2
+23,setting,32,5,4,0967.mp4,train,1,What type of sink basin is shown in the kitchen?,Single basin,Double basin,1
+24,setting,32,5,4,0197.mp4,train,0,,,,0
+25,setting,32,5,4,0207.mp4,train,0,,,,0
+26,setting,32,5,4,1033.mp4,test,0,,,,0
+27,setting,32,5,4,0182.mp4,train,1,What is the physical ground surface where the people are crouching?,Grassy lawn,Paved concrete,2
+28,setting,32,5,4,0066.mp4,train,1,What large object forms the backdrop behind the singer?,Painted wall,Beige curtain,2
+29,setting,32,5,4,0991.mp4,train,1,What structural feature is visible in the background?,Vertical blinds.,A brick wall.,1
+30,setting,32,5,4,0781.mp4,train,1,What surface surrounds the yellow cutting board?,"A rough, textured brick or mat.","A smooth, white tiled countertop.",1
+31,setting,32,5,4,0130.mp4,train,0,,,,0
+32,setting,32,5,4,0093.mp4,train,0,,,,0
+33,setting,32,5,4,1085.mp4,test,0,,,,0
+34,setting,32,5,4,0629.mp4,train,0,,,,0
+35,setting,32,5,4,0903.mp4,train,0,,,,0
+36,setting,32,5,4,1011.mp4,test,0,,,,0
+37,setting,32,5,4,0467.mp4,train,0,,,,0
+38,setting,32,5,4,0752.mp4,train,0,,,,0
+39,setting,32,5,4,0861.mp4,train,0,,,,0
+40,setting,32,5,4,0994.mp4,train,0,,,,0
+41,setting,32,5,4,0453.mp4,train,1,What barrier is behind the animal?,A chain-link fence.,A slatted fence.,2
+42,setting,32,5,4,0074.mp4,train,0,,,,0
+43,setting,32,5,4,1057.mp4,test,0,,,,0
+44,setting,32,5,4,0536.mp4,train,1,What separates the sidewalk from the main road?,A metal fence.,A grassy median.,2
+1,setting,33,5,5,0626.mp4,train,1,What type of venue is shown?,An outdoor park.,An indoor stage.,2
+2,setting,33,5,5,0411.mp4,train,0,,,,0
+3,setting,33,5,5,0966.mp4,train,0,,,,0
+4,setting,33,5,5,0263.mp4,train,1,What surface are the items placed on?,A tiled counter.,A wooden table.,2
+5,setting,33,5,5,0931.mp4,train,0,,,,0
+6,setting,33,5,5,1025.mp4,test,0,,,,0
+7,setting,33,5,5,0986.mp4,train,0,,,,0
+8,setting,33,5,5,1083.mp4,test,0,,,,0
+9,setting,33,5,5,0360.mp4,train,0,,,,0
+10,setting,33,5,5,0906.mp4,train,0,,,,0
+11,setting,33,5,5,1042.mp4,test,1,What seating structure is visible in the background?,Blue tiered bleachers,Rows of individual chairs,1
+12,setting,33,5,5,0512.mp4,train,1,What flooring material surrounds the striped rug?,Carpet,Hardwood,2
+13,setting,33,5,5,0390.mp4,train,0,,,,0
+14,setting,33,5,5,0367.mp4,train,0,,,,0
+15,setting,33,5,5,1052.mp4,test,0,,,,0
+16,setting,33,5,5,0209.mp4,train,0,,,,0
+17,setting,33,5,5,1082.mp4,test,0,,,,0
+18,setting,33,5,5,0288.mp4,train,0,,,,0
+19,setting,33,5,5,0225.mp4,train,0,,,,0
+20,setting,33,5,5,0084.mp4,train,0,,,,0
+21,setting,33,5,5,0717.mp4,train,0,,,,0
+22,setting,33,5,5,0951.mp4,train,0,,,,0
+23,setting,33,5,5,0715.mp4,train,0,,,,0
+24,setting,33,5,5,1065.mp4,test,0,,,,0
+25,setting,33,5,5,1066.mp4,test,0,,,,0
+26,setting,33,5,5,0314.mp4,train,0,,,,0
+27,setting,33,5,5,0588.mp4,train,1,What terrain is visible on the right?,A rocky slope.,A sandy beach.,1
+28,setting,33,5,5,0987.mp4,train,1,What type of business is advertised on the tall sign?,A gym.,A repair shop.,1
+29,setting,33,5,5,1008.mp4,test,0,,,,0
+30,setting,33,5,5,1093.mp4,test,1,What background feature is visible behind the flaming dessert?,Brick fireplace,Window with blinds,2
+31,setting,33,5,5,0445.mp4,train,0,,,,0
+32,setting,33,5,5,0386.mp4,train,0,,,,0
+33,setting,33,5,5,0309.mp4,train,0,,,,0
+34,setting,33,5,5,0204.mp4,train,0,,,,0
+35,setting,33,5,5,0764.mp4,train,0,,,,0
+36,setting,33,5,5,0518.mp4,train,1,What forms the back wall of the room?,Brick wall.,Glass windows.,2
+37,setting,33,5,5,0333.mp4,train,0,,,,0
+38,setting,33,5,5,0011.mp4,train,1,Where are the performers seated?,On a raised stage.,On the main floor.,1
+39,setting,33,5,5,0878.mp4,train,0,,,,0
+40,setting,33,5,5,0403.mp4,train,1,What large objects are visible on the background shoreline?,Rocks,Buildings,1
+41,setting,33,5,5,1000.mp4,train,0,,,,0
+42,setting,33,5,5,1076.mp4,test,0,,,,0
+43,setting,33,5,5,0258.mp4,train,1,What structure separates the pool area from the background plants?,Glass railing,Wooden fence,1
+44,setting,33,5,5,1027.mp4,test,0,,,,0
+1,setting,34,5,6,0670.mp4,train,0,,,,0
+2,setting,34,5,6,0661.mp4,train,0,,,,0
+3,setting,34,5,6,1048.mp4,test,0,,,,0
+4,setting,34,5,6,0695.mp4,train,0,,,,0
+5,setting,34,5,6,0816.mp4,train,1,What pattern is visible on the pool floor?,Square grid tiles with a dark line,A solid blue painted surface,1
+6,setting,34,5,6,0348.mp4,train,1,What type of flooring is the dog sitting on?,Carpet,Tile,1
+7,setting,34,5,6,0009.mp4,train,0,,,,0
+8,setting,34,5,6,0733.mp4,train,1,What structure spans the river in the background?,Wooden dam,Stone bridge,2
+9,setting,34,5,6,0572.mp4,train,0,,,,0
+10,setting,34,5,6,0161.mp4,train,1,What type of indoor environment is shown?,A retail store with shelves.,A library with bookshelves.,1
+11,setting,34,5,6,0927.mp4,train,0,,,,0
+12,setting,34,5,6,1041.mp4,test,0,,,,0
+13,setting,34,5,6,0773.mp4,train,1,What is the ground made of?,Rectangular paving stones.,Irregular cobblestones.,1
+14,setting,34,5,6,1072.mp4,test,0,,,,0
+15,setting,34,5,6,0478.mp4,train,0,,,,0
+16,setting,34,5,6,0902.mp4,train,0,,,,0
+17,setting,34,5,6,1036.mp4,test,0,,,,0
+18,setting,34,5,6,1099.mp4,test,0,,,,0
+19,setting,34,5,6,1047.mp4,test,0,,,,0
+20,setting,34,5,6,0451.mp4,train,0,,,,0
+21,setting,34,5,6,0242.mp4,train,0,,,,0
+22,setting,34,5,6,0406.mp4,train,0,,,,0
+23,setting,34,5,6,0373.mp4,train,0,,,,0
+24,setting,34,5,6,0740.mp4,train,0,,,,0
+25,setting,34,5,6,0888.mp4,train,0,,,,0
+26,setting,34,5,6,1022.mp4,test,0,,,,0
+27,setting,34,5,6,1015.mp4,test,0,,,,0
+28,setting,34,5,6,0680.mp4,train,0,,,,0
+29,setting,34,5,6,0180.mp4,train,0,,,,0
+30,setting,34,5,6,0159.mp4,train,0,,,,0
+31,setting,34,5,6,0758.mp4,train,0,,,,0
+32,setting,34,5,6,0532.mp4,train,1,What building is in the background?,A multi-story brick building.,A white single-story building.,2
+33,setting,34,5,6,0181.mp4,train,1,What type of storage lines the left side of the aisle?,Open shelving units,Glass-door freezers,2
+34,setting,34,5,6,0430.mp4,train,0,,,,0
+35,setting,34,5,6,0929.mp4,train,0,,,,0
+36,setting,34,5,6,0820.mp4,train,0,,,,0
+37,setting,34,5,6,1034.mp4,test,0,,,,0
+38,setting,34,5,6,1054.mp4,test,0,,,,0
+39,setting,34,5,6,0500.mp4,train,0,,,,0
+40,setting,34,5,6,0132.mp4,train,1,What is the scene scale?,A wide shot of a dining room.,A close-up of a dining table.,2
+41,setting,34,5,6,0243.mp4,train,1,What is the openness of the physical environment where the dough is prepared?,Enclosed indoor space,Open outdoor area,1
+42,setting,34,5,6,1013.mp4,test,1,What forms the background boundary of the golf course?,Large concrete buildings,Tall green trees,2
+43,setting,34,5,6,0619.mp4,train,0,,,,0
+44,setting,34,5,6,0937.mp4,train,1,"What covers the ground in this open, outdoor physical environment?",Dirt,Grass,2
+1,setting,35,5,7,0037.mp4,train,0,,,,0
+2,setting,35,5,7,1084.mp4,test,0,,,,0
+3,setting,35,5,7,0904.mp4,train,1,What material constitutes the slide's surface?,Paved concrete,Smooth rock,2
+4,setting,35,5,7,1092.mp4,test,0,,,,0
+5,setting,35,5,7,1073.mp4,test,0,,,,0
+6,setting,35,5,7,0685.mp4,train,0,,,,0
+7,setting,35,5,7,0847.mp4,train,0,,,,0
+8,setting,35,5,7,0338.mp4,train,0,,,,0
+9,setting,35,5,7,0211.mp4,train,0,,,,0
+10,setting,35,5,7,0401.mp4,train,0,,,,0
+11,setting,35,5,7,0078.mp4,train,0,,,,0
+12,setting,35,5,7,1101.mp4,test,0,,,,0
+13,setting,35,5,7,0106.mp4,train,1,What forms the safety barrier along the track's edge?,Stacked tires.,Concrete blocks.,1
+14,setting,35,5,7,0162.mp4,train,0,,,,0
+15,setting,35,5,7,1021.mp4,test,1,What material is the stove surface made of?,Stainless steel,White ceramic,1
+16,setting,35,5,7,0178.mp4,train,0,,,,0
+17,setting,35,5,7,1067.mp4,test,0,,,,0
+18,setting,35,5,7,0806.mp4,train,1,What surrounds the trail the biker is riding down?,"Open, grassy fields.","Dense, leafless trees.",2
+19,setting,35,5,7,0434.mp4,train,0,,,,0
+20,setting,35,5,7,0716.mp4,train,0,,,,0
+21,setting,35,5,7,0905.mp4,train,0,,,,0
+22,setting,35,5,7,1006.mp4,test,1,What lines the upper edge of the snowy slope?,Trees,Fences,1
+23,setting,35,5,7,0984.mp4,train,0,,,,0
+24,setting,35,5,7,1055.mp4,test,0,,,,0
+25,setting,35,5,7,0158.mp4,train,0,,,,0
+26,setting,35,5,7,1096.mp4,test,0,,,,0
+27,setting,35,5,7,0544.mp4,train,1,What structure is visible behind the main pool?,A large water slide.,Another pool with metal ladders.,2
+28,setting,35,5,7,0940.mp4,train,1,What natural feature is visible in the background of the field?,A dense line of trees.,A large mountain range.,1
+29,setting,35,5,7,0995.mp4,train,1,What is directly behind the rock?,A dense cluster of bushes,A thick tree trunk,2
+30,setting,35,5,7,1037.mp4,test,0,,,,0
+31,setting,35,5,7,0330.mp4,train,0,,,,0
+32,setting,35,5,7,0510.mp4,train,0,,,,0
+33,setting,35,5,7,0759.mp4,train,1,What pattern is on the rug?,Floral,Geometric,1
+34,setting,35,5,7,1044.mp4,test,0,,,,0
+35,setting,35,5,7,0756.mp4,train,0,,,,0
+36,setting,35,5,7,0799.mp4,train,0,,,,0
+37,setting,35,5,7,0575.mp4,train,0,,,,0
+38,setting,35,5,7,0981.mp4,train,0,,,,0
+39,setting,35,5,7,0249.mp4,train,0,,,,0
+40,setting,35,5,7,1087.mp4,test,0,,,,0
+41,setting,35,5,7,0356.mp4,train,1,What is visible in the background of this close-up shot?,Yellow metal bars,A brick wall,1
+42,setting,35,5,7,0064.mp4,train,0,,,,0
+43,setting,35,5,7,0033.mp4,train,1,What lines the background of the landing field?,A row of buildings.,A line of trees.,2
+44,setting,35,5,7,0533.mp4,train,0,,,,0
+1,setting,36,6,1,0691.mp4,train,0,,,,0
+2,setting,36,6,1,1045.mp4,test,0,,,,0
+3,setting,36,6,1,0889.mp4,train,0,,,,0
+4,setting,36,6,1,0465.mp4,train,1,What borders the back of the open grassy area?,A dense line of trees.,A steep rocky mountain ridge.,1
+5,setting,36,6,1,1087.mp4,test,1,What slatted structure encloses the children?,A metal playpen.,A wooden crib.,2
+6,setting,36,6,1,0468.mp4,train,1,What is the main background feature behind the boat?,"A tree-lined, grassy shore.","A mountainous, rocky coastline.",1
+7,setting,36,6,1,1070.mp4,test,0,,,,0
+8,setting,36,6,1,0187.mp4,train,0,,,,0
+9,setting,36,6,1,1016.mp4,test,0,,,,0
+10,setting,36,6,1,0852.mp4,train,0,,,,0
+11,setting,36,6,1,0785.mp4,train,0,,,,0
+12,setting,36,6,1,1096.mp4,test,0,,,,0
+13,setting,36,6,1,0351.mp4,train,1,What is the physical position of the mailbox stand?,It is noticeably tilted to the left.,It is standing perfectly straight.,1
+14,setting,36,6,1,0602.mp4,train,0,,,,0
+15,setting,36,6,1,0205.mp4,train,0,,,,0
+16,setting,36,6,1,1008.mp4,test,0,,,,0
+17,setting,36,6,1,0555.mp4,train,0,,,,0
+18,setting,36,6,1,1069.mp4,test,0,,,,0
+19,setting,36,6,1,1019.mp4,test,1,What is depicted in the artwork behind the woman's left shoulder?,A forest with a river,A city street with buildings,2
+20,setting,36,6,1,0029.mp4,train,0,,,,0
+21,setting,36,6,1,1071.mp4,test,0,,,,0
+22,setting,36,6,1,0040.mp4,train,0,,,,0
+23,setting,36,6,1,0358.mp4,train,1,What large appliance is mounted above the stove?,Range hood,Microwave,2
+24,setting,36,6,1,0070.mp4,train,0,,,,0
+25,setting,36,6,1,1093.mp4,test,0,,,,0
+26,setting,36,6,1,0398.mp4,train,0,,,,0
+27,setting,36,6,1,0529.mp4,train,1,What material is the chair the boy is sitting on made of?,Wood,Metal,1
+28,setting,36,6,1,0463.mp4,train,0,,,,0
+29,setting,36,6,1,1021.mp4,test,0,,,,0
+30,setting,36,6,1,0545.mp4,train,0,,,,0
+31,setting,36,6,1,1102.mp4,test,0,,,,0
+32,setting,36,6,1,0110.mp4,train,0,,,,0
+33,setting,36,6,1,0913.mp4,train,0,,,,0
+34,setting,36,6,1,0749.mp4,train,1,What is visible behind the wooden fence?,A brick wall,A house roof,2
+35,setting,36,6,1,0735.mp4,train,0,,,,0
+36,setting,36,6,1,0474.mp4,train,0,,,,0
+37,setting,36,6,1,0268.mp4,train,0,,,,0
+38,setting,36,6,1,0186.mp4,train,1,What tall structure is visible in the background?,A light tower.,A scoreboard.,1
+39,setting,36,6,1,0851.mp4,train,0,,,,0
+40,setting,36,6,1,0452.mp4,train,0,,,,0
+41,setting,36,6,1,0344.mp4,train,0,,,,0
+42,setting,36,6,1,0880.mp4,train,1,What lies in the background behind the geyser?,City skyline,Mountain range,2
+43,setting,36,6,1,0856.mp4,train,1,What material is the workbench structure?,Metal,Wood,2
+44,setting,36,6,1,0892.mp4,train,0,,,,0
+1,setting,37,6,2,0928.mp4,train,0,,,,0
+2,setting,37,6,2,0592.mp4,train,1,What shape are the lit floor panels?,Squares,Circles,1
+3,setting,37,6,2,0116.mp4,train,0,,,,0
+4,setting,37,6,2,1025.mp4,test,1,What large object does the panda climb?,A tree trunk.,A large rock.,2
+5,setting,37,6,2,0643.mp4,train,0,,,,0
+6,setting,37,6,2,0232.mp4,train,0,,,,0
+7,setting,37,6,2,0239.mp4,train,1,What is the ground surface where they perform?,Grass field.,Paved street.,2
+8,setting,37,6,2,0812.mp4,train,1,What structure borders the back of the yard?,A stone wall.,A wooden fence.,1
+9,setting,37,6,2,0077.mp4,train,0,,,,0
+10,setting,37,6,2,0608.mp4,train,0,,,,0
+11,setting,37,6,2,0700.mp4,train,0,,,,0
+12,setting,37,6,2,0841.mp4,train,1,What structure is visible in the background?,Solid wooden wall,Metal wire rack,2
+13,setting,37,6,2,0300.mp4,train,1,What material covers the lower walls?,Blue tiles.,Blue padding.,2
+14,setting,37,6,2,0699.mp4,train,0,,,,0
+15,setting,37,6,2,0578.mp4,train,0,,,,0
+16,setting,37,6,2,0426.mp4,train,0,,,,0
+17,setting,37,6,2,0531.mp4,train,0,,,,0
+18,setting,37,6,2,0371.mp4,train,0,,,,0
+19,setting,37,6,2,1059.mp4,test,0,,,,0
+20,setting,37,6,2,0502.mp4,train,0,,,,0
+21,setting,37,6,2,0183.mp4,train,0,,,,0
+22,setting,37,6,2,0354.mp4,train,1,What is adjacent to the couch?,A window,A bookshelf,1
+23,setting,37,6,2,0895.mp4,train,0,,,,0
+24,setting,37,6,2,1003.mp4,test,0,,,,0
+25,setting,37,6,2,0523.mp4,train,0,,,,0
+26,setting,37,6,2,0522.mp4,train,0,,,,0
+27,setting,37,6,2,1060.mp4,test,0,,,,0
+28,setting,37,6,2,0036.mp4,train,0,,,,0
+29,setting,37,6,2,1024.mp4,test,0,,,,0
+30,setting,37,6,2,0270.mp4,train,0,,,,0
+31,setting,37,6,2,1098.mp4,test,0,,,,0
+32,setting,37,6,2,0791.mp4,train,0,,,,0
+33,setting,37,6,2,0692.mp4,train,0,,,,0
+34,setting,37,6,2,0177.mp4,train,1,What large storage structure is behind the child?,Wooden bookshelf,Black shelving unit,2
+35,setting,37,6,2,1081.mp4,test,0,,,,0
+36,setting,37,6,2,1036.mp4,test,0,,,,0
+37,setting,37,6,2,1027.mp4,test,0,,,,0
+38,setting,37,6,2,0273.mp4,train,1,What is the man sitting on?,A chair,A bed,2
+39,setting,37,6,2,1055.mp4,test,0,,,,0
+40,setting,37,6,2,0718.mp4,train,0,,,,0
+41,setting,37,6,2,1084.mp4,test,1,What is in the background?,A wall.,A fence.,1
+42,setting,37,6,2,0100.mp4,train,0,,,,0
+43,setting,37,6,2,0298.mp4,train,1,What is visible on the hill in the background?,Dense green trees,A sandy beach,1
+44,setting,37,6,2,0730.mp4,train,0,,,,0
+1,setting,38,6,3,0874.mp4,train,0,,,,0
+2,setting,38,6,3,1030.mp4,test,0,,,,0
+3,setting,38,6,3,0753.mp4,train,0,,,,0
+4,setting,38,6,3,0593.mp4,train,1,What is the scene scale of the video?,Close-up view of paper.,Wide-angle view of a room.,1
+5,setting,38,6,3,0122.mp4,train,1,What is mounted on the wall?,Towel rack,Soap dish,2
+6,setting,38,6,3,0189.mp4,train,0,,,,0
+7,setting,38,6,3,1057.mp4,test,0,,,,0
+8,setting,38,6,3,0617.mp4,train,1,What is the primary flooring material in this room?,Tile,Wood,1
+9,setting,38,6,3,0117.mp4,train,1,What type of flooring is visible in this large indoor space?,Light-colored tiles.,Wooden planks.,1
+10,setting,38,6,3,0562.mp4,train,0,,,,0
+11,setting,38,6,3,1083.mp4,test,0,,,,0
+12,setting,38,6,3,0542.mp4,train,0,,,,0
+13,setting,38,6,3,0795.mp4,train,0,,,,0
+14,setting,38,6,3,0965.mp4,train,1,What building is visible on the wooded shoreline?,A boathouse.,A lighthouse.,1
+15,setting,38,6,3,0114.mp4,train,0,,,,0
+16,setting,38,6,3,0254.mp4,train,0,,,,0
+17,setting,38,6,3,0746.mp4,train,1,What is on the floor near the red wall?,Two red cups,Two white bowls,2
+18,setting,38,6,3,1034.mp4,test,0,,,,0
+19,setting,38,6,3,0505.mp4,train,1,What large furniture is behind the child?,A sofa,A dining table,1
+20,setting,38,6,3,0099.mp4,train,0,,,,0
+21,setting,38,6,3,1022.mp4,test,1,What is the boy sitting on?,Bed,Sofa,1
+22,setting,38,6,3,0213.mp4,train,0,,,,0
+23,setting,38,6,3,0711.mp4,train,0,,,,0
+24,setting,38,6,3,1038.mp4,test,0,,,,0
+25,setting,38,6,3,0323.mp4,train,0,,,,0
+26,setting,38,6,3,1101.mp4,test,0,,,,0
+27,setting,38,6,3,0741.mp4,train,0,,,,0
+28,setting,38,6,3,0676.mp4,train,0,,,,0
+29,setting,38,6,3,0504.mp4,train,0,,,,0
+30,setting,38,6,3,1005.mp4,test,0,,,,0
+31,setting,38,6,3,1092.mp4,test,0,,,,0
+32,setting,38,6,3,0896.mp4,train,0,,,,0
+33,setting,38,6,3,0245.mp4,train,0,,,,0
+34,setting,38,6,3,0631.mp4,train,0,,,,0
+35,setting,38,6,3,0648.mp4,train,0,,,,0
+36,setting,38,6,3,1012.mp4,test,0,,,,0
+37,setting,38,6,3,0916.mp4,train,1,What large natural feature borders the water in this scene?,A sandy beach.,A rocky cliff.,2
+38,setting,38,6,3,1090.mp4,test,0,,,,0
+39,setting,38,6,3,1048.mp4,test,0,,,,0
+40,setting,38,6,3,0950.mp4,train,1,What large structure borders the field's background?,A chain fence.,A blue wall.,2
+41,setting,38,6,3,0069.mp4,train,0,,,,0
+42,setting,38,6,3,0261.mp4,train,1,What material is the vertical structure in the background?,Black metal,Light-colored wood,2
+43,setting,38,6,3,0039.mp4,train,0,,,,0
+44,setting,38,6,3,0053.mp4,train,0,,,,0
+1,setting,39,6,4,1042.mp4,test,0,,,,0
+2,setting,39,6,4,1037.mp4,test,0,,,,0
+3,setting,39,6,4,0262.mp4,train,0,,,,0
+4,setting,39,6,4,0005.mp4,train,0,,,,0
+5,setting,39,6,4,0499.mp4,train,0,,,,0
+6,setting,39,6,4,1061.mp4,test,0,,,,0
+7,setting,39,6,4,0702.mp4,train,1,What is on the wall behind the man?,A dartboard,A climbing wall,2
+8,setting,39,6,4,1020.mp4,test,0,,,,0
+9,setting,39,6,4,0329.mp4,train,0,,,,0
+10,setting,39,6,4,1047.mp4,test,0,,,,0
+11,setting,39,6,4,0079.mp4,train,0,,,,0
+12,setting,39,6,4,0119.mp4,train,0,,,,0
+13,setting,39,6,4,0269.mp4,train,0,,,,0
+14,setting,39,6,4,0280.mp4,train,1,What large object is visible behind the trees?,A white metal tower.,A tall brick building.,1
+15,setting,39,6,4,0094.mp4,train,1,What best describes the physical environment shown?,Enclosed narrow canal,Vast open water,2
+16,setting,39,6,4,0790.mp4,train,0,,,,0
+17,setting,39,6,4,1002.mp4,test,1,What musical instrument is partially visible in the background?,A violin,A guitar,2
+18,setting,39,6,4,0481.mp4,train,0,,,,0
+19,setting,39,6,4,0761.mp4,train,0,,,,0
+20,setting,39,6,4,0620.mp4,train,1,What boundary separates the paved area from the seating area?,A curved concrete edge.,A straight wooden fence.,1
+21,setting,39,6,4,0819.mp4,train,0,,,,0
+22,setting,39,6,4,0990.mp4,train,0,,,,0
+23,setting,39,6,4,0375.mp4,train,0,,,,0
+24,setting,39,6,4,1026.mp4,test,0,,,,0
+25,setting,39,6,4,1099.mp4,test,0,,,,0
+26,setting,39,6,4,0491.mp4,train,0,,,,0
+27,setting,39,6,4,0303.mp4,train,0,,,,0
+28,setting,39,6,4,1033.mp4,test,1,What is directly below the large Christmas tree?,A golden statue.,A large fountain.,1
+29,setting,39,6,4,0364.mp4,train,0,,,,0
+30,setting,39,6,4,0762.mp4,train,1,What is the appearance of the background surface?,"A dark, textured wooden tabletop.","A smooth, light-colored flat surface.",2
+31,setting,39,6,4,0547.mp4,train,0,,,,0
+32,setting,39,6,4,0325.mp4,train,0,,,,0
+33,setting,39,6,4,0234.mp4,train,1,What type of flooring is visible beneath the chair?,Hardwood flooring,A patterned rug,2
+34,setting,39,6,4,0221.mp4,train,0,,,,0
+35,setting,39,6,4,0342.mp4,train,0,,,,0
+36,setting,39,6,4,0166.mp4,train,1,What separates the swing area from the grass field?,A paved path.,A wooden fence.,1
+37,setting,39,6,4,0389.mp4,train,0,,,,0
+38,setting,39,6,4,1006.mp4,test,0,,,,0
+39,setting,39,6,4,0690.mp4,train,0,,,,0
+40,setting,39,6,4,0229.mp4,train,0,,,,0
+41,setting,39,6,4,1049.mp4,test,0,,,,0
+42,setting,39,6,4,1065.mp4,test,0,,,,0
+43,setting,39,6,4,0887.mp4,train,1,Is the venue open-sided or fully enclosed?,Open-sided pavilion,Fully enclosed indoor hall,1
+44,setting,39,6,4,0565.mp4,train,1,What type of ground surface is visible at the campsite?,Dirt and gravel.,Green grass.,1
+1,setting,40,6,5,0605.mp4,train,0,,,,0
+2,setting,40,6,5,0962.mp4,train,0,,,,0
+3,setting,40,6,5,0231.mp4,train,0,,,,0
+4,setting,40,6,5,0363.mp4,train,1,Is the ice skating rink indoors or outdoors?,Indoors,Outdoors,1
+5,setting,40,6,5,0108.mp4,train,0,,,,0
+6,setting,40,6,5,0853.mp4,train,1,How is the hiking path situated relative to the water?,High above on a cliff.,Directly alongside the shoreline.,1
+7,setting,40,6,5,0489.mp4,train,0,,,,0
+8,setting,40,6,5,1075.mp4,test,0,,,,0
+9,setting,40,6,5,0421.mp4,train,0,,,,0
+10,setting,40,6,5,0721.mp4,train,1,What sits behind the woman in the background?,A wooden chest of drawers,A wooden bookshelf,1
+11,setting,40,6,5,0625.mp4,train,0,,,,0
+12,setting,40,6,5,1068.mp4,test,0,,,,0
+13,setting,40,6,5,0497.mp4,train,0,,,,0
+14,setting,40,6,5,0470.mp4,train,1,What best describes the openness of the scene's physical environment?,Narrow and enclosed channel.,Vast and open water.,2
+15,setting,40,6,5,1079.mp4,test,0,,,,0
+16,setting,40,6,5,0350.mp4,train,0,,,,0
+17,setting,40,6,5,0137.mp4,train,1,What structure separates the water from the people?,A wooden boardwalk with metal railings.,A concrete pier with yellow barriers.,2
+18,setting,40,6,5,0002.mp4,train,0,,,,0
+19,setting,40,6,5,0193.mp4,train,1,What color are the walls in the room where the woman and child are playing?,Beige,Yellow,2
+20,setting,40,6,5,0701.mp4,train,0,,,,0
+21,setting,40,6,5,1082.mp4,test,0,,,,0
+22,setting,40,6,5,0399.mp4,train,0,,,,0
+23,setting,40,6,5,0942.mp4,train,0,,,,0
+24,setting,40,6,5,0038.mp4,train,0,,,,0
+25,setting,40,6,5,1067.mp4,test,1,What ground surface is the dog sitting on?,Concrete pavement,Wooden decking,1
+26,setting,40,6,5,1041.mp4,test,1,What structure is visible behind the outfield fence?,A large building,A metal grandstand,1
+27,setting,40,6,5,0591.mp4,train,0,,,,0
+28,setting,40,6,5,0054.mp4,train,1,What is in the background?,A large building.,A tall tower.,2
+29,setting,40,6,5,1046.mp4,test,0,,,,0
+30,setting,40,6,5,1017.mp4,test,0,,,,0
+31,setting,40,6,5,0802.mp4,train,1,What is standing in the background behind the dog?,A metal clothes drying rack,A wooden coat rack,1
+32,setting,40,6,5,0272.mp4,train,0,,,,0
+33,setting,40,6,5,0959.mp4,train,1,What is the structure of the waterfall's path?,A smooth vertical cliff,Stepped rock ledges,2
+34,setting,40,6,5,0833.mp4,train,0,,,,0
+35,setting,40,6,5,0829.mp4,train,0,,,,0
+36,setting,40,6,5,1044.mp4,test,0,,,,0
+37,setting,40,6,5,0107.mp4,train,0,,,,0
+38,setting,40,6,5,0073.mp4,train,0,,,,0
+39,setting,40,6,5,0553.mp4,train,0,,,,0
+40,setting,40,6,5,0609.mp4,train,0,,,,0
+41,setting,40,6,5,0235.mp4,train,0,,,,0
+42,setting,40,6,5,0194.mp4,train,0,,,,0
+43,setting,40,6,5,1011.mp4,test,0,,,,0
+44,setting,40,6,5,1056.mp4,test,0,,,,0
+1,setting,41,6,6,0534.mp4,train,0,,,,0
+2,setting,41,6,6,1078.mp4,test,0,,,,0
+3,setting,41,6,6,1073.mp4,test,0,,,,0
+4,setting,41,6,6,1063.mp4,test,0,,,,0
+5,setting,41,6,6,0947.mp4,train,1,What large feature is visible in the blurred background?,A mountain range.,An ocean horizon.,2
+6,setting,41,6,6,0586.mp4,train,1,What color are the walls in the room?,Green,Blue,1
+7,setting,41,6,6,0202.mp4,train,0,,,,0
+8,setting,41,6,6,0596.mp4,train,0,,,,0
+9,setting,41,6,6,0318.mp4,train,0,,,,0
+10,setting,41,6,6,1072.mp4,test,1,What large object is the boy sitting on?,A wooden bench.,A blue chair.,2
+11,setting,41,6,6,1054.mp4,test,0,,,,0
+12,setting,41,6,6,1031.mp4,test,0,,,,0
+13,setting,41,6,6,0520.mp4,train,0,,,,0
+14,setting,41,6,6,0102.mp4,train,0,,,,0
+15,setting,41,6,6,0848.mp4,train,0,,,,0
+16,setting,41,6,6,1077.mp4,test,0,,,,0
+17,setting,41,6,6,0045.mp4,train,0,,,,0
+18,setting,41,6,6,1058.mp4,test,0,,,,0
+19,setting,41,6,6,0732.mp4,train,0,,,,0
+20,setting,41,6,6,0526.mp4,train,1,What is the material of the table surface on the right?,Metal,Wood,2
+21,setting,41,6,6,0610.mp4,train,1,What large metallic structure is visible above the chefs?,Ventilation hoods,Ceiling fans,1
+22,setting,41,6,6,0561.mp4,train,1,What large object is mounted on the ceiling?,A chandelier,A ceiling fan,2
+23,setting,41,6,6,0674.mp4,train,0,,,,0
+24,setting,41,6,6,0768.mp4,train,1,What describes the road and surrounding environment?,Wide paved highway bordered by sparse trees.,Narrow dirt path enclosed by dense forest.,2
+25,setting,41,6,6,0677.mp4,train,1,What large piece of furniture is directly behind the child?,A blue couch.,A blue chair.,1
+26,setting,41,6,6,0337.mp4,train,0,,,,0
+27,setting,41,6,6,1001.mp4,test,0,,,,0
+28,setting,41,6,6,0091.mp4,train,0,,,,0
+29,setting,41,6,6,0494.mp4,train,0,,,,0
+30,setting,41,6,6,0490.mp4,train,0,,,,0
+31,setting,41,6,6,0068.mp4,train,0,,,,0
+32,setting,41,6,6,0862.mp4,train,1,What surrounds the concrete ramp area?,A black metal fence,A tall brick wall,1
+33,setting,41,6,6,0590.mp4,train,0,,,,0
+34,setting,41,6,6,0477.mp4,train,1,Where is the dish rack located?,To the left of the sink.,To the right of the sink.,2
+35,setting,41,6,6,1076.mp4,test,0,,,,0
+36,setting,41,6,6,0201.mp4,train,0,,,,0
+37,setting,41,6,6,0993.mp4,train,0,,,,0
+38,setting,41,6,6,0466.mp4,train,1,What material is the structure visible in the background behind the sewing machine made of?,Wood,Metal,1
+39,setting,41,6,6,0060.mp4,train,0,,,,0
+40,setting,41,6,6,1074.mp4,test,0,,,,0
+41,setting,41,6,6,0515.mp4,train,0,,,,0
+42,setting,41,6,6,0550.mp4,train,0,,,,0
+43,setting,41,6,6,0946.mp4,train,0,,,,0
+44,setting,41,6,6,0431.mp4,train,0,,,,0
+1,setting,42,6,7,1009.mp4,test,0,,,,0
+2,setting,42,6,7,0867.mp4,train,1,What pattern is on the tabletop in front of them?,Large colored circles,Solid wood grain,1
+3,setting,42,6,7,0355.mp4,train,0,,,,0
+4,setting,42,6,7,1100.mp4,test,0,,,,0
+5,setting,42,6,7,0622.mp4,train,0,,,,0
+6,setting,42,6,7,0805.mp4,train,0,,,,0
+7,setting,42,6,7,1085.mp4,test,0,,,,0
+8,setting,42,6,7,1066.mp4,test,0,,,,0
+9,setting,42,6,7,0698.mp4,train,1,What is the physical environment of this scene?,An indoor stage.,An outdoor courtyard.,1
+10,setting,42,6,7,0089.mp4,train,0,,,,0
+11,setting,42,6,7,0979.mp4,train,0,,,,0
+12,setting,42,6,7,0571.mp4,train,0,,,,0
+13,setting,42,6,7,0855.mp4,train,1,What decor is visible on the wall behind the child?,A wall clock,Framed pictures,2
+14,setting,42,6,7,0352.mp4,train,0,,,,0
+15,setting,42,6,7,0056.mp4,train,0,,,,0
+16,setting,42,6,7,1095.mp4,test,0,,,,0
+17,setting,42,6,7,0488.mp4,train,1,What covers the back wall of the gym?,Large windows.,Large mirrors.,2
+18,setting,42,6,7,0709.mp4,train,0,,,,0
+19,setting,42,6,7,0772.mp4,train,0,,,,0
+20,setting,42,6,7,1053.mp4,test,1,What is directly behind the children?,A brick wall.,A painted backdrop.,2
+21,setting,42,6,7,0047.mp4,train,0,,,,0
+22,setting,42,6,7,0424.mp4,train,0,,,,0
+23,setting,42,6,7,0725.mp4,train,0,,,,0
+24,setting,42,6,7,0184.mp4,train,1,What physical surface is the dough being rolled on?,Wooden table,Speckled countertop,2
+25,setting,42,6,7,0362.mp4,train,1,What is the physical setting of this event?,An indoor arena.,An outdoor street.,2
+26,setting,42,6,7,0031.mp4,train,0,,,,0
+27,setting,42,6,7,0196.mp4,train,0,,,,0
+28,setting,42,6,7,0744.mp4,train,1,What borders the grass in the upper-left corner?,A flowerbed,A stone path,1
+29,setting,42,6,7,1013.mp4,test,0,,,,0
+30,setting,42,6,7,0627.mp4,train,0,,,,0
+31,setting,42,6,7,0485.mp4,train,0,,,,0
+32,setting,42,6,7,1015.mp4,test,0,,,,0
+33,setting,42,6,7,1052.mp4,test,1,What structure is visible directly behind the dancers in the center background?,A white tent.,A white building.,1
+34,setting,42,6,7,0087.mp4,train,1,What stands to the left of the path as the girl slides down?,A park bench,A lamppost,2
+35,setting,42,6,7,0144.mp4,train,1,What surface is the whiteboard resting on?,A white textured blanket,A white wooden table,1
+36,setting,42,6,7,0148.mp4,train,0,,,,0
+37,setting,42,6,7,0650.mp4,train,0,,,,0
+38,setting,42,6,7,0584.mp4,train,0,,,,0
+39,setting,42,6,7,1035.mp4,test,0,,,,0
+40,setting,42,6,7,0957.mp4,train,0,,,,0
+41,setting,42,6,7,1064.mp4,test,0,,,,0
+42,setting,42,6,7,0302.mp4,train,0,,,,0
+43,setting,42,6,7,0804.mp4,train,0,,,,0
+44,setting,42,6,7,0900.mp4,train,0,,,,0

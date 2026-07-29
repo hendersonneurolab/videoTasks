@@ -1,0 +1,1849 @@
+trial_num,run_type,run_num,session_num,run_num_in_session,video_filename,pool,is_question,question_text,answer_left_text,answer_right_text,correct_resp
+1,events,1,1,1,1009.mp4,test,1,What is the standing soldier on the left doing?,Saluting,Filming the parade,2
+2,events,1,1,1,0632.mp4,train,0,,,,0
+3,events,1,1,1,1066.mp4,test,0,,,,0
+4,events,1,1,1,1074.mp4,test,0,,,,0
+5,events,1,1,1,0401.mp4,train,0,,,,0
+6,events,1,1,1,0262.mp4,train,0,,,,0
+7,events,1,1,1,0802.mp4,train,0,,,,0
+8,events,1,1,1,0629.mp4,train,0,,,,0
+9,events,1,1,1,1034.mp4,test,0,,,,0
+10,events,1,1,1,0087.mp4,train,0,,,,0
+11,events,1,1,1,0532.mp4,train,1,What action does the dancer in the green skirt perform?,Twirling,Jumping,1
+12,events,1,1,1,0852.mp4,train,1,In which direction is the red vehicle moving?,Downhill,Uphill,1
+13,events,1,1,1,0424.mp4,train,1,From which side does the hand pick up the food item before dipping it in the brown powder?,The left side,The right side,2
+14,events,1,1,1,0222.mp4,train,0,,,,0
+15,events,1,1,1,0134.mp4,train,0,,,,0
+16,events,1,1,1,0083.mp4,train,0,,,,0
+17,events,1,1,1,0691.mp4,train,0,,,,0
+18,events,1,1,1,0605.mp4,train,0,,,,0
+19,events,1,1,1,0834.mp4,train,0,,,,0
+20,events,1,1,1,0159.mp4,train,0,,,,0
+21,events,1,1,1,0609.mp4,train,0,,,,0
+22,events,1,1,1,0231.mp4,train,0,,,,0
+23,events,1,1,1,0406.mp4,train,0,,,,0
+24,events,1,1,1,0494.mp4,train,0,,,,0
+25,events,1,1,1,0356.mp4,train,1,How does the sewing machine needle move?,Up and down.,Side to side.,1
+26,events,1,1,1,1054.mp4,test,0,,,,0
+27,events,1,1,1,1063.mp4,test,0,,,,0
+28,events,1,1,1,1024.mp4,test,1,What does the man spray with the bottle?,The floor,The mop head,2
+29,events,1,1,1,1027.mp4,test,0,,,,0
+30,events,1,1,1,0912.mp4,train,0,,,,0
+31,events,1,1,1,0139.mp4,train,1,Which way is the man leaning while riding the board?,He is leaning backwards.,He is leaning forwards.,1
+32,events,1,1,1,1015.mp4,test,0,,,,0
+33,events,1,1,1,0410.mp4,train,0,,,,0
+34,events,1,1,1,1038.mp4,test,0,,,,0
+35,events,1,1,1,0031.mp4,train,0,,,,0
+36,events,1,1,1,0417.mp4,train,0,,,,0
+37,events,1,1,1,0966.mp4,train,1,Which vehicle creates the prominent white wake?,The jet ski.,The red boat.,1
+38,events,1,1,1,0768.mp4,train,0,,,,0
+39,events,1,1,1,0899.mp4,train,1,How does the man enter the water?,Head first,Feet first,2
+40,events,1,1,1,0383.mp4,train,1,Which part of the utensil does the baby put in her mouth?,The head,The handle,2
+41,events,1,1,1,0054.mp4,train,1,Does the central water jet's height increase or decrease?,Decrease,Increase,1
+42,events,1,1,1,1084.mp4,test,0,,,,0
+43,events,1,1,1,0855.mp4,train,0,,,,0
+44,events,1,1,1,0866.mp4,train,0,,,,0
+1,events,2,1,2,0364.mp4,train,0,,,,0
+2,events,2,1,2,0957.mp4,train,0,,,,0
+3,events,2,1,2,1078.mp4,test,0,,,,0
+4,events,2,1,2,0923.mp4,train,0,,,,0
+5,events,2,1,2,0063.mp4,train,0,,,,0
+6,events,2,1,2,1022.mp4,test,0,,,,0
+7,events,2,1,2,0207.mp4,train,0,,,,0
+8,events,2,1,2,0896.mp4,train,0,,,,0
+9,events,2,1,2,1056.mp4,test,1,What is the man cutting with the saw?,A metal bar.,A wooden plank.,1
+10,events,2,1,2,0239.mp4,train,1,How do the men move during their performance?,High in the air.,Low to the ground.,2
+11,events,2,1,2,0268.mp4,train,0,,,,0
+12,events,2,1,2,1073.mp4,test,0,,,,0
+13,events,2,1,2,0505.mp4,train,0,,,,0
+14,events,2,1,2,0907.mp4,train,0,,,,0
+15,events,2,1,2,1082.mp4,test,0,,,,0
+16,events,2,1,2,1021.mp4,test,0,,,,0
+17,events,2,1,2,0066.mp4,train,1,How do the woman's hands move during the clip?,Downward to her sides,Upward above her head,1
+18,events,2,1,2,0631.mp4,train,1,What does the girl do after balancing her bike?,Smiles at the camera,Pedals forward,1
+19,events,2,1,2,1044.mp4,test,0,,,,0
+20,events,2,1,2,1093.mp4,test,0,,,,0
+21,events,2,1,2,0255.mp4,train,0,,,,0
+22,events,2,1,2,1049.mp4,test,0,,,,0
+23,events,2,1,2,0202.mp4,train,1,What do the puppy's front paws do as it barks?,They lift into the air.,They slide forward.,2
+24,events,2,1,2,1052.mp4,test,0,,,,0
+25,events,2,1,2,0872.mp4,train,0,,,,0
+26,events,2,1,2,1092.mp4,test,0,,,,0
+27,events,2,1,2,0791.mp4,train,1,Which dog stands over the other at the start?,The reddish-brown dog.,The light-colored dog.,1
+28,events,2,1,2,0318.mp4,train,0,,,,0
+29,events,2,1,2,0927.mp4,train,0,,,,0
+30,events,2,1,2,0374.mp4,train,1,What does the batter do as the pitcher prepares to throw?,Lifts the bat.,Swings the bat.,1
+31,events,2,1,2,0586.mp4,train,0,,,,0
+32,events,2,1,2,0068.mp4,train,1,What does the man do after looking at the shelf?,Picks up a snack bag.,Turns to face the camera.,2
+33,events,2,1,2,0303.mp4,train,0,,,,0
+34,events,2,1,2,1025.mp4,test,0,,,,0
+35,events,2,1,2,0518.mp4,train,0,,,,0
+36,events,2,1,2,0187.mp4,train,0,,,,0
+37,events,2,1,2,0102.mp4,train,1,What is the baby doing with their legs?,Kicking and shaking them.,Holding them completely still.,1
+38,events,2,1,2,0913.mp4,train,1,Which hand pulls the shoelace loop to the left?,The hand on the right,The hand on the left,2
+39,events,2,1,2,0132.mp4,train,0,,,,0
+40,events,2,1,2,0229.mp4,train,0,,,,0
+41,events,2,1,2,0703.mp4,train,0,,,,0
+42,events,2,1,2,0245.mp4,train,0,,,,0
+43,events,2,1,2,0946.mp4,train,0,,,,0
+44,events,2,1,2,0398.mp4,train,1,What does the child do with her left hand?,Holds the mother,Raises it,2
+1,events,3,1,3,0967.mp4,train,0,,,,0
+2,events,3,1,3,0397.mp4,train,0,,,,0
+3,events,3,1,3,1002.mp4,test,0,,,,0
+4,events,3,1,3,0457.mp4,train,0,,,,0
+5,events,3,1,3,0650.mp4,train,0,,,,0
+6,events,3,1,3,0550.mp4,train,0,,,,0
+7,events,3,1,3,1030.mp4,test,0,,,,0
+8,events,3,1,3,0100.mp4,train,0,,,,0
+9,events,3,1,3,0534.mp4,train,0,,,,0
+10,events,3,1,3,0204.mp4,train,1,What action does the man in blue shorts take?,Punches,Kicks,1
+11,events,3,1,3,0429.mp4,train,0,,,,0
+12,events,3,1,3,0114.mp4,train,0,,,,0
+13,events,3,1,3,1099.mp4,test,0,,,,0
+14,events,3,1,3,1036.mp4,test,0,,,,0
+15,events,3,1,3,1047.mp4,test,0,,,,0
+16,events,3,1,3,0648.mp4,train,0,,,,0
+17,events,3,1,3,0348.mp4,train,1,What does the dog do after licking the knee?,Bites the toy.,Lies down.,2
+18,events,3,1,3,1016.mp4,test,1,What does the child do with the bottle?,Places it by the fence.,Throws it over the fence.,1
+19,events,3,1,3,0584.mp4,train,0,,,,0
+20,events,3,1,3,0711.mp4,train,0,,,,0
+21,events,3,1,3,0749.mp4,train,0,,,,0
+22,events,3,1,3,0389.mp4,train,1,How does the person operate the green peeling machine?,By pressing a button.,By turning a crank.,2
+23,events,3,1,3,0717.mp4,train,0,,,,0
+24,events,3,1,3,0465.mp4,train,0,,,,0
+25,events,3,1,3,0620.mp4,train,0,,,,0
+26,events,3,1,3,0476.mp4,train,0,,,,0
+27,events,3,1,3,0094.mp4,train,0,,,,0
+28,events,3,1,3,1064.mp4,test,0,,,,0
+29,events,3,1,3,0677.mp4,train,1,Which hand holds the utensil used to hit the hanging objects?,The left hand.,The right hand.,2
+30,events,3,1,3,1053.mp4,test,0,,,,0
+31,events,3,1,3,1012.mp4,test,0,,,,0
+32,events,3,1,3,0643.mp4,train,1,In which direction do the waves primarily move in the video?,Toward the foreground,Toward the background,1
+33,events,3,1,3,0451.mp4,train,1,What action follows stirring the mixture?,Lifting the pot.,Adding ingredients.,1
+34,events,3,1,3,1037.mp4,test,0,,,,0
+35,events,3,1,3,0746.mp4,train,1,How does the baby move the stool?,By pulling it while walking.,By pushing it while crawling.,2
+36,events,3,1,3,0979.mp4,train,0,,,,0
+37,events,3,1,3,0363.mp4,train,1,What action do both people perform towards the camera?,Pointing,Waving,2
+38,events,3,1,3,1026.mp4,test,0,,,,0
+39,events,3,1,3,0759.mp4,train,1,How does the kitten hit the rolling ball?,With its paw,With its mouth,1
+40,events,3,1,3,1057.mp4,test,0,,,,0
+41,events,3,1,3,0344.mp4,train,0,,,,0
+42,events,3,1,3,0489.mp4,train,0,,,,0
+43,events,3,1,3,0645.mp4,train,0,,,,0
+44,events,3,1,3,0601.mp4,train,1,What are the people at the bottom doing?,Throwing wood on it.,Watching the fire.,2
+1,events,4,1,4,0038.mp4,train,0,,,,0
+2,events,4,1,4,0520.mp4,train,0,,,,0
+3,events,4,1,4,0906.mp4,train,0,,,,0
+4,events,4,1,4,1095.mp4,test,0,,,,0
+5,events,4,1,4,1101.mp4,test,0,,,,0
+6,events,4,1,4,1055.mp4,test,0,,,,0
+7,events,4,1,4,0477.mp4,train,1,What tool is used to open the shell?,A knife with a wooden handle,A pair of scissors,1
+8,events,4,1,4,0431.mp4,train,1,How does the dark creature move near the ocean floor?,By wiggling its body.,By flapping fins.,1
+9,events,4,1,4,0354.mp4,train,0,,,,0
+10,events,4,1,4,0898.mp4,train,0,,,,0
+11,events,4,1,4,1071.mp4,test,0,,,,0
+12,events,4,1,4,0213.mp4,train,1,Which hand holds the fork during the flip?,Left,Right,1
+13,events,4,1,4,0929.mp4,train,0,,,,0
+14,events,4,1,4,1102.mp4,test,0,,,,0
+15,events,4,1,4,0011.mp4,train,0,,,,0
+16,events,4,1,4,0781.mp4,train,0,,,,0
+17,events,4,1,4,0467.mp4,train,0,,,,0
+18,events,4,1,4,1085.mp4,test,0,,,,0
+19,events,4,1,4,0254.mp4,train,0,,,,0
+20,events,4,1,4,1065.mp4,test,0,,,,0
+21,events,4,1,4,1017.mp4,test,0,,,,0
+22,events,4,1,4,0259.mp4,train,0,,,,0
+23,events,4,1,4,0905.mp4,train,1,In which direction does the skater in the purple sweater glide?,Backward,Forward,1
+24,events,4,1,4,0137.mp4,train,1,Which direction are the two people on the platform facing at the beginning of the video?,Away from the camera,Towards the camera,1
+25,events,4,1,4,0819.mp4,train,1,How are the cars moving?,In a straight line,Around a curve,2
+26,events,4,1,4,0117.mp4,train,0,,,,0
+27,events,4,1,4,0565.mp4,train,0,,,,0
+28,events,4,1,4,1100.mp4,test,0,,,,0
+29,events,4,1,4,0553.mp4,train,0,,,,0
+30,events,4,1,4,0290.mp4,train,0,,,,0
+31,events,4,1,4,0403.mp4,train,0,,,,0
+32,events,4,1,4,0555.mp4,train,0,,,,0
+33,events,4,1,4,0826.mp4,train,1,How does the central phone move?,It moves around.,It stays fixed.,2
+34,events,4,1,4,1076.mp4,test,0,,,,0
+35,events,4,1,4,1067.mp4,test,1,Is the dog sitting or standing while drinking?,Standing,Sitting,2
+36,events,4,1,4,0820.mp4,train,1,What does the man in the blue shirt put on his head?,A black cap,A striped hat,2
+37,events,4,1,4,0970.mp4,train,0,,,,0
+38,events,4,1,4,0460.mp4,train,0,,,,0
+39,events,4,1,4,0851.mp4,train,1,What is the person doing to the clear bag?,Sealing it.,Opening it.,2
+40,events,4,1,4,1068.mp4,test,0,,,,0
+41,events,4,1,4,0892.mp4,train,0,,,,0
+42,events,4,1,4,0497.mp4,train,0,,,,0
+43,events,4,1,4,0743.mp4,train,1,Which direction does the squirrel turn before jumping?,Left.,Right.,1
+44,events,4,1,4,0900.mp4,train,0,,,,0
+1,events,5,1,5,0874.mp4,train,0,,,,0
+2,events,5,1,5,0741.mp4,train,0,,,,0
+3,events,5,1,5,0483.mp4,train,1,How does the man move the baby?,Up and down,Side to side,1
+4,events,5,1,5,0627.mp4,train,0,,,,0
+5,events,5,1,5,1060.mp4,test,0,,,,0
+6,events,5,1,5,0535.mp4,train,0,,,,0
+7,events,5,1,5,1031.mp4,test,0,,,,0
+8,events,5,1,5,0194.mp4,train,0,,,,0
+9,events,5,1,5,0715.mp4,train,0,,,,0
+10,events,5,1,5,1081.mp4,test,0,,,,0
+11,events,5,1,5,1096.mp4,test,0,,,,0
+12,events,5,1,5,0661.mp4,train,0,,,,0
+13,events,5,1,5,0037.mp4,train,1,Where does the chef reach with his right hand?,Into a deep soup pot.,Into a flat metal tray.,2
+14,events,5,1,5,0107.mp4,train,0,,,,0
+15,events,5,1,5,0837.mp4,train,0,,,,0
+16,events,5,1,5,0531.mp4,train,0,,,,0
+17,events,5,1,5,1083.mp4,test,0,,,,0
+18,events,5,1,5,0530.mp4,train,0,,,,0
+19,events,5,1,5,0093.mp4,train,1,Where does the boy accidentally drop food before eating it?,On his face.,On his shirt.,1
+20,events,5,1,5,0670.mp4,train,0,,,,0
+21,events,5,1,5,0772.mp4,train,1,What does the girl do at the top of the green slide?,Turns to slide down.,Jumps off the side.,1
+22,events,5,1,5,0951.mp4,train,0,,,,0
+23,events,5,1,5,1006.mp4,test,0,,,,0
+24,events,5,1,5,0544.mp4,train,1,What is the woman holding as she jumps into the pool?,A small child,A swimming float,1
+25,events,5,1,5,0887.mp4,train,1,What prop are the performers holding in their hands?,Umbrellas,Canes,2
+26,events,5,1,5,0453.mp4,train,0,,,,0
+27,events,5,1,5,0371.mp4,train,1,Which side of the spoon is the lizard positioned on as it licks?,The right side,The left side,1
+28,events,5,1,5,1075.mp4,test,1,How do the two side-by-side escalators move?,Simultaneously in the same direction.,Simultaneously in opposite directions.,2
+29,events,5,1,5,0512.mp4,train,0,,,,0
+30,events,5,1,5,1072.mp4,test,0,,,,0
+31,events,5,1,5,1003.mp4,test,0,,,,0
+32,events,5,1,5,0270.mp4,train,0,,,,0
+33,events,5,1,5,1087.mp4,test,0,,,,0
+34,events,5,1,5,0884.mp4,train,0,,,,0
+35,events,5,1,5,1070.mp4,test,1,How does the blue sheet move during the slide?,It drags on the snow.,It flaps in the air.,2
+36,events,5,1,5,0097.mp4,train,1,What action are the women performing with their hips?,Spinning,Shaking,2
+37,events,5,1,5,0309.mp4,train,0,,,,0
+38,events,5,1,5,0924.mp4,train,0,,,,0
+39,events,5,1,5,0301.mp4,train,0,,,,0
+40,events,5,1,5,0234.mp4,train,0,,,,0
+41,events,5,1,5,0592.mp4,train,0,,,,0
+42,events,5,1,5,0504.mp4,train,1,How does the man cross the wooden bridge?,Walking his bike,Riding his bike,2
+43,events,5,1,5,0590.mp4,train,0,,,,0
+44,events,5,1,5,0395.mp4,train,0,,,,0
+1,events,6,1,6,0005.mp4,train,0,,,,0
+2,events,6,1,6,0333.mp4,train,0,,,,0
+3,events,6,1,6,0690.mp4,train,0,,,,0
+4,events,6,1,6,1019.mp4,test,1,How are the woman's palms oriented during her gestures?,Facing upward,Facing downward,1
+5,events,6,1,6,0193.mp4,train,0,,,,0
+6,events,6,1,6,0727.mp4,train,0,,,,0
+7,events,6,1,6,0936.mp4,train,1,What ingredient is already in the pan when the liquid is poured?,Chopped onions,Sliced mushrooms,1
+8,events,6,1,6,0480.mp4,train,1,What happens to the ribbon after the woman uses the giant scissors?,It is cut in half.,It is pulled from their hands.,1
+9,events,6,1,6,0442.mp4,train,0,,,,0
+10,events,6,1,6,0197.mp4,train,0,,,,0
+11,events,6,1,6,0445.mp4,train,1,What does the man use to fish in the trough?,A long pole.,A fishing net.,1
+12,events,6,1,6,0902.mp4,train,0,,,,0
+13,events,6,1,6,0251.mp4,train,0,,,,0
+14,events,6,1,6,0399.mp4,train,0,,,,0
+15,events,6,1,6,1090.mp4,test,0,,,,0
+16,events,6,1,6,1033.mp4,test,0,,,,0
+17,events,6,1,6,0119.mp4,train,0,,,,0
+18,events,6,1,6,1048.mp4,test,0,,,,0
+19,events,6,1,6,0692.mp4,train,0,,,,0
+20,events,6,1,6,1008.mp4,test,0,,,,0
+21,events,6,1,6,0619.mp4,train,0,,,,0
+22,events,6,1,6,0329.mp4,train,1,How do the girls move while chasing the light?,Walking.,Leaping.,2
+23,events,6,1,6,1098.mp4,test,0,,,,0
+24,events,6,1,6,0744.mp4,train,0,,,,0
+25,events,6,1,6,1061.mp4,test,0,,,,0
+26,events,6,1,6,0269.mp4,train,0,,,,0
+27,events,6,1,6,0756.mp4,train,1,In which direction is the blue seat spun?,Counter-clockwise,Clockwise,2
+28,events,6,1,6,0861.mp4,train,1,How are the black crates arranged that the child pushes?,Lined up side-by-side.,Stacked vertically.,2
+29,events,6,1,6,0960.mp4,train,0,,,,0
+30,events,6,1,6,0243.mp4,train,1,How are the hands manipulating the dough edges?,Pinching them together.,Rolling them flat.,1
+31,events,6,1,6,0122.mp4,train,0,,,,0
+32,events,6,1,6,1045.mp4,test,0,,,,0
+33,events,6,1,6,1005.mp4,test,1,What is the baby doing?,Bouncing and crying.,Rocking and laughing.,2
+34,events,6,1,6,0588.mp4,train,0,,,,0
+35,events,6,1,6,0804.mp4,train,0,,,,0
+36,events,6,1,6,0169.mp4,train,0,,,,0
+37,events,6,1,6,0571.mp4,train,0,,,,0
+38,events,6,1,6,1069.mp4,test,0,,,,0
+39,events,6,1,6,0515.mp4,train,0,,,,0
+40,events,6,1,6,1077.mp4,test,0,,,,0
+41,events,6,1,6,0297.mp4,train,0,,,,0
+42,events,6,1,6,0848.mp4,train,0,,,,0
+43,events,6,1,6,0073.mp4,train,1,How does the man move the snow?,Pushes it forward.,Throws it aside.,2
+44,events,6,1,6,0295.mp4,train,1,How does the red roller coaster move?,It climbs a steep vertical hill.,It curves around a bend.,2
+1,events,7,1,7,0060.mp4,train,0,,,,0
+2,events,7,1,7,1013.mp4,test,1,Which direction does he swing?,Sideways,Vertically,1
+3,events,7,1,7,1020.mp4,test,0,,,,0
+4,events,7,1,7,0386.mp4,train,0,,,,0
+5,events,7,1,7,0718.mp4,train,1,What does the batter do with the bat before running?,Drops it to the ground,Tosses it to the catcher,1
+6,events,7,1,7,0040.mp4,train,1,What tool applies the paint?,Palette knife,Paintbrush,1
+7,events,7,1,7,0330.mp4,train,1,What path does the silver arm follow?,A spiral path.,A circular path.,2
+8,events,7,1,7,0446.mp4,train,1,What is being pushed against the blade?,A metal rod,A block of patterned wood,2
+9,events,7,1,7,0578.mp4,train,1,Which hand does the person use to hold the scissors?,Left hand,Right hand,2
+10,events,7,1,7,1046.mp4,test,1,What action does the surfer take to balance?,Raises his arm.,Paddles the water.,1
+11,events,7,1,7,0519.mp4,train,0,,,,0
+12,events,7,1,7,0258.mp4,train,0,,,,0
+13,events,7,1,7,0281.mp4,train,0,,,,0
+14,events,7,1,7,0761.mp4,train,0,,,,0
+15,events,7,1,7,0947.mp4,train,0,,,,0
+16,events,7,1,7,0903.mp4,train,0,,,,0
+17,events,7,1,7,0916.mp4,train,1,Which side of the screen does the canoe exit?,Left,Right,2
+18,events,7,1,7,1001.mp4,test,0,,,,0
+19,events,7,1,7,0928.mp4,train,0,,,,0
+20,events,7,1,7,0473.mp4,train,0,,,,0
+21,events,7,1,7,1041.mp4,test,0,,,,0
+22,events,7,1,7,0833.mp4,train,0,,,,0
+23,events,7,1,7,0773.mp4,train,0,,,,0
+24,events,7,1,7,1042.mp4,test,0,,,,0
+25,events,7,1,7,0127.mp4,train,0,,,,0
+26,events,7,1,7,0608.mp4,train,0,,,,0
+27,events,7,1,7,1079.mp4,test,0,,,,0
+28,events,7,1,7,0537.mp4,train,0,,,,0
+29,events,7,1,7,0868.mp4,train,1,In which direction does the girl turn her tricycle?,To her left,To her right,2
+30,events,7,1,7,0421.mp4,train,0,,,,0
+31,events,7,1,7,0524.mp4,train,0,,,,0
+32,events,7,1,7,0103.mp4,train,0,,,,0
+33,events,7,1,7,0981.mp4,train,0,,,,0
+34,events,7,1,7,1058.mp4,test,0,,,,0
+35,events,7,1,7,1059.mp4,test,0,,,,0
+36,events,7,1,7,0189.mp4,train,0,,,,0
+37,events,7,1,7,0046.mp4,train,0,,,,0
+38,events,7,1,7,1011.mp4,test,0,,,,0
+39,events,7,1,7,0434.mp4,train,0,,,,0
+40,events,7,1,7,1035.mp4,test,0,,,,0
+41,events,7,1,7,0061.mp4,train,1,What action does the man perform with the book?,Flips the page.,Closes the book.,1
+42,events,7,1,7,0337.mp4,train,0,,,,0
+43,events,7,1,7,0576.mp4,train,1,What is placed over the pan?,A plate,A lid,2
+44,events,7,1,7,0762.mp4,train,0,,,,0
+1,events,8,2,1,0070.mp4,train,0,,,,0
+2,events,8,2,1,0481.mp4,train,1,What action sequence does the boy perform on the mat?,He stands up from crawling.,He crawls down from standing.,1
+3,events,8,2,1,0180.mp4,train,1,What action does the woman wearing the lanyard perform?,She rolls her eyes.,She waves her hand.,1
+4,events,8,2,1,0931.mp4,train,0,,,,0
+5,events,8,2,1,1081.mp4,test,0,,,,0
+6,events,8,2,1,1042.mp4,test,1,How does the player in white pass the ball?,With a low bounce pass.,With an overhead jump pass.,2
+7,events,8,2,1,0732.mp4,train,0,,,,0
+8,events,8,2,1,1060.mp4,test,0,,,,0
+9,events,8,2,1,0656.mp4,train,0,,,,0
+10,events,8,2,1,0591.mp4,train,1,What action does the waiting runner perform before sprinting?,Looks forward.,Looks back.,2
+11,events,8,2,1,1012.mp4,test,1,What does the gray cat do to the orange cat?,Swats at its head.,Licks its fur.,1
+12,events,8,2,1,0735.mp4,train,0,,,,0
+13,events,8,2,1,0325.mp4,train,0,,,,0
+14,events,8,2,1,0986.mp4,train,0,,,,0
+15,events,8,2,1,1085.mp4,test,0,,,,0
+16,events,8,2,1,0995.mp4,train,0,,,,0
+17,events,8,2,1,0249.mp4,train,0,,,,0
+18,events,8,2,1,0716.mp4,train,0,,,,0
+19,events,8,2,1,0867.mp4,train,0,,,,0
+20,events,8,2,1,1024.mp4,test,0,,,,0
+21,events,8,2,1,0466.mp4,train,0,,,,0
+22,events,8,2,1,1099.mp4,test,0,,,,0
+23,events,8,2,1,0099.mp4,train,0,,,,0
+24,events,8,2,1,0280.mp4,train,1,In which direction is the primate moving along the wires?,Towards the metal tower on the right.,"Towards the left, away from the tower.",1
+25,events,8,2,1,0468.mp4,train,0,,,,0
+26,events,8,2,1,0084.mp4,train,1,What action does the hand perform on the metal rod?,Sliding it out.,Twisting it in.,1
+27,events,8,2,1,0033.mp4,train,0,,,,0
+28,events,8,2,1,1079.mp4,test,0,,,,0
+29,events,8,2,1,0300.mp4,train,1,How do the children move their arms?,Up and down,In circles,1
+30,events,8,2,1,0116.mp4,train,0,,,,0
+31,events,8,2,1,1049.mp4,test,0,,,,0
+32,events,8,2,1,1073.mp4,test,0,,,,0
+33,events,8,2,1,0965.mp4,train,0,,,,0
+34,events,8,2,1,0075.mp4,train,1,How is the girl in green moving her arms?,Side to side,Up and down,2
+35,events,8,2,1,1065.mp4,test,0,,,,0
+36,events,8,2,1,0263.mp4,train,1,Where are the tongs placed?,In the teacup,On the sugar cubes,2
+37,events,8,2,1,0760.mp4,train,0,,,,0
+38,events,8,2,1,1061.mp4,test,0,,,,0
+39,events,8,2,1,0522.mp4,train,1,What rapidly expands upward from the field?,A massive shower of blue sparks.,A large white smoke cloud.,2
+40,events,8,2,1,0108.mp4,train,0,,,,0
+41,events,8,2,1,0089.mp4,train,0,,,,0
+42,events,8,2,1,0764.mp4,train,0,,,,0
+43,events,8,2,1,0346.mp4,train,0,,,,0
+44,events,8,2,1,0185.mp4,train,0,,,,0
+1,events,9,2,2,1058.mp4,test,0,,,,0
+2,events,9,2,2,1074.mp4,test,1,How does the girl move her head?,Side to side.,Up and down.,1
+3,events,9,2,2,1026.mp4,test,1,How does the yellow vehicle move on the track?,Up then down a hill.,Down then up a hill.,2
+4,events,9,2,2,1056.mp4,test,0,,,,0
+5,events,9,2,2,0430.mp4,train,0,,,,0
+6,events,9,2,2,0999.mp4,train,0,,,,0
+7,events,9,2,2,1017.mp4,test,0,,,,0
+8,events,9,2,2,0500.mp4,train,1,Who does the performer hand an object to?,A man in a cowboy hat.,A crouching man.,1
+9,events,9,2,2,0753.mp4,train,0,,,,0
+10,events,9,2,2,0806.mp4,train,0,,,,0
+11,events,9,2,2,0567.mp4,train,0,,,,0
+12,events,9,2,2,0077.mp4,train,0,,,,0
+13,events,9,2,2,1057.mp4,test,0,,,,0
+14,events,9,2,2,0914.mp4,train,1,What does the man do after hitting the ramp?,He flies through the air.,He sinks into the water.,1
+15,events,9,2,2,1015.mp4,test,0,,,,0
+16,events,9,2,2,0575.mp4,train,0,,,,0
+17,events,9,2,2,0009.mp4,train,0,,,,0
+18,events,9,2,2,0110.mp4,train,0,,,,0
+19,events,9,2,2,0182.mp4,train,0,,,,0
+20,events,9,2,2,0461.mp4,train,0,,,,0
+21,events,9,2,2,1046.mp4,test,0,,,,0
+22,events,9,2,2,0998.mp4,train,0,,,,0
+23,events,9,2,2,0740.mp4,train,1,What are the cyclists doing as they pass the red tent?,Turning a corner.,Riding straight.,1
+24,events,9,2,2,0593.mp4,train,1,What does the hand draw inside the triangle?,A star,Inner lines,2
+25,events,9,2,2,0876.mp4,train,0,,,,0
+26,events,9,2,2,0702.mp4,train,1,What happens to the boy after being hit by the pool noodle?,He falls off the inflatable structure.,He remains standing on it.,1
+27,events,9,2,2,0751.mp4,train,0,,,,0
+28,events,9,2,2,0616.mp4,train,0,,,,0
+29,events,9,2,2,0730.mp4,train,0,,,,0
+30,events,9,2,2,0130.mp4,train,0,,,,0
+31,events,9,2,2,0342.mp4,train,1,Which phone does the baby reach towards?,The white phone,The pink phone,2
+32,events,9,2,2,1078.mp4,test,0,,,,0
+33,events,9,2,2,0994.mp4,train,0,,,,0
+34,events,9,2,2,0314.mp4,train,0,,,,0
+35,events,9,2,2,0036.mp4,train,1,What part of the cat does the person pet at the start of the video?,The tail and lower back,The neck and upper back,2
+36,events,9,2,2,0937.mp4,train,1,What does the man do after getting off the horse?,Grooms the horse's mane.,Walks forward and smiles.,2
+37,events,9,2,2,0209.mp4,train,1,What does she adjust immediately after buttoning the blazer?,the blazer front,her necklace,1
+38,events,9,2,2,0078.mp4,train,0,,,,0
+39,events,9,2,2,1006.mp4,test,0,,,,0
+40,events,9,2,2,0506.mp4,train,0,,,,0
+41,events,9,2,2,0573.mp4,train,0,,,,0
+42,events,9,2,2,0971.mp4,train,0,,,,0
+43,events,9,2,2,1009.mp4,test,0,,,,0
+44,events,9,2,2,0148.mp4,train,0,,,,0
+1,events,10,2,3,0813.mp4,train,1,What does the baby do while playing with the toy?,Throws it onto the floor,Hits herself in the face,2
+2,events,10,2,3,0557.mp4,train,0,,,,0
+3,events,10,2,3,0765.mp4,train,0,,,,0
+4,events,10,2,3,0812.mp4,train,1,How are the people splashing the water?,Kicking with feet,Throwing with hands,1
+5,events,10,2,3,0491.mp4,train,1,Which hand does the child use to hold the blue handle of the toy?,His right hand,His left hand,1
+6,events,10,2,3,0261.mp4,train,0,,,,0
+7,events,10,2,3,0375.mp4,train,0,,,,0
+8,events,10,2,3,0242.mp4,train,0,,,,0
+9,events,10,2,3,1100.mp4,test,0,,,,0
+10,events,10,2,3,1045.mp4,test,1,Which hand holds the cheetah's leash?,The woman's right hand,The woman's left hand,1
+11,events,10,2,3,0695.mp4,train,0,,,,0
+12,events,10,2,3,1036.mp4,test,0,,,,0
+13,events,10,2,3,0785.mp4,train,0,,,,0
+14,events,10,2,3,0201.mp4,train,0,,,,0
+15,events,10,2,3,1038.mp4,test,0,,,,0
+16,events,10,2,3,1067.mp4,test,0,,,,0
+17,events,10,2,3,0622.mp4,train,1,How many thumbs up does the man give after landing?,One,Two,2
+18,events,10,2,3,0856.mp4,train,1,What tool is lowered into the wooden block?,A screwdriver.,A drill.,2
+19,events,10,2,3,0339.mp4,train,0,,,,0
+20,events,10,2,3,0039.mp4,train,0,,,,0
+21,events,10,2,3,0962.mp4,train,0,,,,0
+22,events,10,2,3,0895.mp4,train,0,,,,0
+23,events,10,2,3,0610.mp4,train,0,,,,0
+24,events,10,2,3,1082.mp4,test,1,How does the girl move her hand on the guitar?,Strumming across the strings.,Tapping the red body.,1
+25,events,10,2,3,1083.mp4,test,0,,,,0
+26,events,10,2,3,1055.mp4,test,0,,,,0
+27,events,10,2,3,0880.mp4,train,0,,,,0
+28,events,10,2,3,1072.mp4,test,0,,,,0
+29,events,10,2,3,0841.mp4,train,0,,,,0
+30,events,10,2,3,0196.mp4,train,0,,,,0
+31,events,10,2,3,1054.mp4,test,0,,,,0
+32,events,10,2,3,1034.mp4,test,0,,,,0
+33,events,10,2,3,0495.mp4,train,0,,,,0
+34,events,10,2,3,0029.mp4,train,0,,,,0
+35,events,10,2,3,0463.mp4,train,0,,,,0
+36,events,10,2,3,0523.mp4,train,1,What does the child do with the food item?,Drops it on the tray.,Brings it to their mouth.,2
+37,events,10,2,3,0602.mp4,train,1,Who takes the spoon from the baby?,Another child,An adult,2
+38,events,10,2,3,1011.mp4,test,0,,,,0
+39,events,10,2,3,0561.mp4,train,0,,,,0
+40,events,10,2,3,0186.mp4,train,1,What action are fans performing with the sticks?,Banging them together.,Waving them around.,1
+41,events,10,2,3,0211.mp4,train,1,What is the man's posture while using the laptop?,Sitting,Squatting,2
+42,events,10,2,3,0360.mp4,train,0,,,,0
+43,events,10,2,3,0990.mp4,train,0,,,,0
+44,events,10,2,3,0144.mp4,train,0,,,,0
+1,events,11,2,4,0638.mp4,train,0,,,,0
+2,events,11,2,4,1064.mp4,test,0,,,,0
+3,events,11,2,4,0542.mp4,train,0,,,,0
+4,events,11,2,4,0685.mp4,train,1,What action is the dog performing on the glass?,Chewing,Licking,2
+5,events,11,2,4,0674.mp4,train,1,How is the bird positioned?,Standing.,Sitting.,2
+6,events,11,2,4,0675.mp4,train,0,,,,0
+7,events,11,2,4,0181.mp4,train,0,,,,0
+8,events,11,2,4,0411.mp4,train,0,,,,0
+9,events,11,2,4,1095.mp4,test,0,,,,0
+10,events,11,2,4,0950.mp4,train,0,,,,0
+11,events,11,2,4,1070.mp4,test,0,,,,0
+12,events,11,2,4,0053.mp4,train,0,,,,0
+13,events,11,2,4,0940.mp4,train,1,What does the batter do?,He holds back his swing.,He swings and misses.,1
+14,events,11,2,4,0136.mp4,train,0,,,,0
+15,events,11,2,4,0069.mp4,train,0,,,,0
+16,events,11,2,4,0217.mp4,train,1,Which way did the girl jump into the water?,Forwards,Backwards,2
+17,events,11,2,4,0367.mp4,train,0,,,,0
+18,events,11,2,4,1022.mp4,test,0,,,,0
+19,events,11,2,4,0942.mp4,train,0,,,,0
+20,events,11,2,4,0047.mp4,train,1,How does the jet move relative to the camera?,From foreground to background,From background to foreground,2
+21,events,11,2,4,0699.mp4,train,0,,,,0
+22,events,11,2,4,0079.mp4,train,0,,,,0
+23,events,11,2,4,0700.mp4,train,1,What action is the rabbit performing with its mouth?,Chewing quickly.,Yawning slowly.,1
+24,events,11,2,4,1041.mp4,test,0,,,,0
+25,events,11,2,4,0106.mp4,train,0,,,,0
+26,events,11,2,4,0355.mp4,train,0,,,,0
+27,events,11,2,4,0904.mp4,train,0,,,,0
+28,events,11,2,4,0470.mp4,train,0,,,,0
+29,events,11,2,4,1033.mp4,test,0,,,,0
+30,events,11,2,4,0183.mp4,train,0,,,,0
+31,events,11,2,4,1003.mp4,test,0,,,,0
+32,events,11,2,4,0332.mp4,train,1,How are the photographers positioned while taking pictures?,Crouching,Standing,1
+33,events,11,2,4,0499.mp4,train,0,,,,0
+34,events,11,2,4,0452.mp4,train,1,How is the mechanical toy being activated?,Pushing a top button.,Turning a side handle.,2
+35,events,11,2,4,0617.mp4,train,0,,,,0
+36,events,11,2,4,1096.mp4,test,1,Which object does the ring-wearing hand hold?,Cheese,Grater,1
+37,events,11,2,4,1102.mp4,test,0,,,,0
+38,events,11,2,4,1084.mp4,test,1,Which foot does the bird use to hold the grain?,Its left foot,Its right foot,1
+39,events,11,2,4,0853.mp4,train,0,,,,0
+40,events,11,2,4,0687.mp4,train,0,,,,0
+41,events,11,2,4,0721.mp4,train,1,What does the woman in the background do?,Claps her hands.,Rubs her hands.,1
+42,events,11,2,4,0786.mp4,train,0,,,,0
+43,events,11,2,4,1075.mp4,test,0,,,,0
+44,events,11,2,4,0373.mp4,train,0,,,,0
+1,events,12,2,5,0528.mp4,train,1,What is the child following on the beach?,The water's edge,A line drawn in the sand,2
+2,events,12,2,5,0225.mp4,train,1,How do the birds move their heads?,They shake them rapidly.,They keep them completely still.,1
+3,events,12,2,5,0626.mp4,train,0,,,,0
+4,events,12,2,5,0205.mp4,train,1,How does the child move the toy?,Spins it around.,Flips it over.,1
+5,events,12,2,5,0625.mp4,train,1,Which arm does the woman in pink extend forward?,Her right arm,Her left arm,2
+6,events,12,2,5,1069.mp4,test,0,,,,0
+7,events,12,2,5,0334.mp4,train,0,,,,0
+8,events,12,2,5,0074.mp4,train,1,Which hand does the woman use to hold the mallet?,Right hand,Left hand,1
+9,events,12,2,5,0158.mp4,train,1,What is the umpire in the white shirt doing?,Walking across the field.,Standing near the fence.,1
+10,events,12,2,5,1020.mp4,test,0,,,,0
+11,events,12,2,5,0817.mp4,train,0,,,,0
+12,events,12,2,5,0064.mp4,train,0,,,,0
+13,events,12,2,5,0958.mp4,train,0,,,,0
+14,events,12,2,5,1071.mp4,test,0,,,,0
+15,events,12,2,5,0232.mp4,train,1,How do the boys move?,Swimming in a pool.,Sliding on a raft.,2
+16,events,12,2,5,0162.mp4,train,0,,,,0
+17,events,12,2,5,0547.mp4,train,0,,,,0
+18,events,12,2,5,0413.mp4,train,0,,,,0
+19,events,12,2,5,0299.mp4,train,0,,,,0
+20,events,12,2,5,0298.mp4,train,0,,,,0
+21,events,12,2,5,0829.mp4,train,0,,,,0
+22,events,12,2,5,1093.mp4,test,0,,,,0
+23,events,12,2,5,0161.mp4,train,0,,,,0
+24,events,12,2,5,0302.mp4,train,1,In which direction is the final line drawn?,Right to left,Left to right,2
+25,events,12,2,5,0352.mp4,train,0,,,,0
+26,events,12,2,5,1044.mp4,test,0,,,,0
+27,events,12,2,5,0725.mp4,train,0,,,,0
+28,events,12,2,5,1019.mp4,test,0,,,,0
+29,events,12,2,5,0319.mp4,train,1,How does the animal hold the food?,With its back paws.,With its front paws.,2
+30,events,12,2,5,1092.mp4,test,0,,,,0
+31,events,12,2,5,0317.mp4,train,0,,,,0
+32,events,12,2,5,0701.mp4,train,0,,,,0
+33,events,12,2,5,1059.mp4,test,1,What gesture does the girl make with her empty hand?,Pointing.,Waving.,2
+34,events,12,2,5,1000.mp4,train,0,,,,0
+35,events,12,2,5,0338.mp4,train,0,,,,0
+36,events,12,2,5,1002.mp4,test,1,What happens to the baby's eyes while taking a bite?,They close.,They widen.,1
+37,events,12,2,5,0184.mp4,train,0,,,,0
+38,events,12,2,5,0490.mp4,train,0,,,,0
+39,events,12,2,5,0478.mp4,train,0,,,,0
+40,events,12,2,5,0488.mp4,train,0,,,,0
+41,events,12,2,5,1005.mp4,test,0,,,,0
+42,events,12,2,5,0799.mp4,train,0,,,,0
+43,events,12,2,5,0510.mp4,train,0,,,,0
+44,events,12,2,5,1101.mp4,test,0,,,,0
+1,events,13,2,6,0939.mp4,train,0,,,,0
+2,events,13,2,6,0502.mp4,train,0,,,,0
+3,events,13,2,6,0679.mp4,train,1,What does the toddler do as the dog runs past?,Runs towards the water,Turns to watch the dog,2
+4,events,13,2,6,0426.mp4,train,0,,,,0
+5,events,13,2,6,0362.mp4,train,0,,,,0
+6,events,13,2,6,0536.mp4,train,1,What does the man in the white shirt check?,His phone,His watch,2
+7,events,13,2,6,1037.mp4,test,0,,,,0
+8,events,13,2,6,0572.mp4,train,0,,,,0
+9,events,13,2,6,0235.mp4,train,0,,,,0
+10,events,13,2,6,1035.mp4,test,0,,,,0
+11,events,13,2,6,1016.mp4,test,0,,,,0
+12,events,13,2,6,1047.mp4,test,0,,,,0
+13,events,13,2,6,0485.mp4,train,0,,,,0
+14,events,13,2,6,0805.mp4,train,0,,,,0
+15,events,13,2,6,0862.mp4,train,0,,,,0
+16,events,13,2,6,0284.mp4,train,1,How many dolphins are seen leaping out of the water simultaneously?,Two,Three,1
+17,events,13,2,6,0178.mp4,train,0,,,,0
+18,events,13,2,6,0221.mp4,train,0,,,,0
+19,events,13,2,6,0390.mp4,train,1,How do the fingers interact with the device?,They swipe slowly.,They tap rapidly.,2
+20,events,13,2,6,1077.mp4,test,0,,,,0
+21,events,13,2,6,1001.mp4,test,0,,,,0
+22,events,13,2,6,1030.mp4,test,0,,,,0
+23,events,13,2,6,0358.mp4,train,1,How does the person move the flaming pan?,Up and down.,Side to side.,2
+24,events,13,2,6,0698.mp4,train,0,,,,0
+25,events,13,2,6,0676.mp4,train,1,What does the baby do while clapping at the start?,Yawns,Sticks out his tongue,2
+26,events,13,2,6,1048.mp4,test,1,What action are the boys performing with their arms?,Punching the air,Clapping their hands,1
+27,events,13,2,6,0889.mp4,train,0,,,,0
+28,events,13,2,6,0273.mp4,train,0,,,,0
+29,events,13,2,6,0987.mp4,train,1,How does the tire move after the man lifts it?,It flips over.,It rolls forward.,1
+30,events,13,2,6,0733.mp4,train,0,,,,0
+31,events,13,2,6,1013.mp4,test,0,,,,0
+32,events,13,2,6,0993.mp4,train,1,What does the man in the black shirt do while the boxer punches?,Holds yellow pads.,Throws counter punches.,1
+33,events,13,2,6,0400.mp4,train,0,,,,0
+34,events,13,2,6,0847.mp4,train,0,,,,0
+35,events,13,2,6,0056.mp4,train,0,,,,0
+36,events,13,2,6,0312.mp4,train,1,What are the red cars doing?,Racing down the street.,Stationed in place.,2
+37,events,13,2,6,0597.mp4,train,0,,,,0
+38,events,13,2,6,1063.mp4,test,0,,,,0
+39,events,13,2,6,0849.mp4,train,0,,,,0
+40,events,13,2,6,1021.mp4,test,0,,,,0
+41,events,13,2,6,0091.mp4,train,1,Which competitor stands up first from the mat?,The competitor in the white gi,The competitor in the black gi,1
+42,events,13,2,6,0002.mp4,train,0,,,,0
+43,events,13,2,6,0526.mp4,train,0,,,,0
+44,events,13,2,6,0166.mp4,train,0,,,,0
+1,events,14,2,7,1098.mp4,test,0,,,,0
+2,events,14,2,7,0545.mp4,train,1,Which direction does the large red float move?,Left to right.,Right to left.,1
+3,events,14,2,7,1052.mp4,test,0,,,,0
+4,events,14,2,7,0878.mp4,train,0,,,,0
+5,events,14,2,7,0350.mp4,train,0,,,,0
+6,events,14,2,7,0959.mp4,train,0,,,,0
+7,events,14,2,7,0709.mp4,train,0,,,,0
+8,events,14,2,7,1008.mp4,test,0,,,,0
+9,events,14,2,7,0474.mp4,train,1,Which hand does the man use to solve the cube?,His left hand,His right hand,1
+10,events,14,2,7,0680.mp4,train,0,,,,0
+11,events,14,2,7,0758.mp4,train,0,,,,0
+12,events,14,2,7,0562.mp4,train,0,,,,0
+13,events,14,2,7,0988.mp4,train,1,What are the fingers doing to the paper flaps?,Pulling them apart.,Pressing them inward.,2
+14,events,14,2,7,0351.mp4,train,0,,,,0
+15,events,14,2,7,1068.mp4,test,1,How does the hand move the record?,Continuously clockwise.,Rapidly back and forth.,2
+16,events,14,2,7,0917.mp4,train,0,,,,0
+17,events,14,2,7,0596.mp4,train,1,What shape is the dough being formed into?,A spiral.,A square.,1
+18,events,14,2,7,1031.mp4,test,0,,,,0
+19,events,14,2,7,1053.mp4,test,0,,,,0
+20,events,14,2,7,0323.mp4,train,0,,,,0
+21,events,14,2,7,0989.mp4,train,0,,,,0
+22,events,14,2,7,0045.mp4,train,0,,,,0
+23,events,14,2,7,1066.mp4,test,0,,,,0
+24,events,14,2,7,0216.mp4,train,0,,,,0
+25,events,14,2,7,0885.mp4,train,0,,,,0
+26,events,14,2,7,1087.mp4,test,0,,,,0
+27,events,14,2,7,0529.mp4,train,0,,,,0
+28,events,14,2,7,0991.mp4,train,0,,,,0
+29,events,14,2,7,0752.mp4,train,1,What does the girl do after extending her arms?,Wraps her arms around his neck.,Places her hands on the man's head.,2
+30,events,14,2,7,1025.mp4,test,0,,,,0
+31,events,14,2,7,0533.mp4,train,0,,,,0
+32,events,14,2,7,0272.mp4,train,0,,,,0
+33,events,14,2,7,0552.mp4,train,1,How does the raft move through the water?,It glides smoothly on calm water.,It bounces over rough water.,2
+34,events,14,2,7,1090.mp4,test,0,,,,0
+35,events,14,2,7,1027.mp4,test,0,,,,0
+36,events,14,2,7,0343.mp4,train,1,Which part of its body does the floating otter rub with its paws?,Its belly and chest,Its head and face,2
+37,events,14,2,7,0795.mp4,train,1,How does the man move after the girl touches his head?,Lifts his head.,Rolls over.,1
+38,events,14,2,7,0816.mp4,train,1,Is the child swimming independently or being supported?,Being supported by an adult,Swimming independently,1
+39,events,14,2,7,0888.mp4,train,0,,,,0
+40,events,14,2,7,0984.mp4,train,1,What action reveals the blue paper from the pink paper?,Unfolding.,Tearing.,1
+41,events,14,2,7,0790.mp4,train,0,,,,0
+42,events,14,2,7,0288.mp4,train,0,,,,0
+43,events,14,2,7,0177.mp4,train,0,,,,0
+44,events,14,2,7,1076.mp4,test,0,,,,0
+1,events,15,3,1,0849.mp4,train,1,How is the yellow loader interacting with the large tank?,By pushing against it with its bucket,By pulling it with a metal chain,1
+2,events,15,3,1,0495.mp4,train,0,,,,0
+3,events,15,3,1,1056.mp4,test,0,,,,0
+4,events,15,3,1,0005.mp4,train,1,How does the kneeling woman move the boy's arms?,Side to side,Up and down,2
+5,events,15,3,1,1000.mp4,train,0,,,,0
+6,events,15,3,1,0235.mp4,train,1,What does the skateboarder do immediately after landing?,Touches ground with hand,Grabs the skateboard,1
+7,events,15,3,1,1100.mp4,test,0,,,,0
+8,events,15,3,1,1082.mp4,test,0,,,,0
+9,events,15,3,1,0679.mp4,train,0,,,,0
+10,events,15,3,1,0344.mp4,train,0,,,,0
+11,events,15,3,1,0567.mp4,train,0,,,,0
+12,events,15,3,1,1077.mp4,test,1,Where is the baby goat positioned while eating?,Next to the bowl.,Inside the bowl.,2
+13,events,15,3,1,0937.mp4,train,0,,,,0
+14,events,15,3,1,0480.mp4,train,0,,,,0
+15,events,15,3,1,0346.mp4,train,0,,,,0
+16,events,15,3,1,0119.mp4,train,1,What object is handed to the girl in the blue dress?,A nutcracker doll,A wrapped gift,1
+17,events,15,3,1,0942.mp4,train,0,,,,0
+18,events,15,3,1,0852.mp4,train,0,,,,0
+19,events,15,3,1,1060.mp4,test,0,,,,0
+20,events,15,3,1,1093.mp4,test,0,,,,0
+21,events,15,3,1,0132.mp4,train,1,Which piece of food is picked up?,The rightmost piece,The leftmost piece,2
+22,events,15,3,1,0375.mp4,train,0,,,,0
+23,events,15,3,1,0758.mp4,train,0,,,,0
+24,events,15,3,1,0201.mp4,train,1,How does the man hold his hands while speaking?,Clasped together in front of his waist,Placed inside his pants pockets,1
+25,events,15,3,1,0795.mp4,train,0,,,,0
+26,events,15,3,1,0261.mp4,train,0,,,,0
+27,events,15,3,1,0249.mp4,train,1,What is the dog's direction of movement relative to the camera?,Running towards.,Running away.,2
+28,events,15,3,1,0397.mp4,train,0,,,,0
+29,events,15,3,1,0725.mp4,train,0,,,,0
+30,events,15,3,1,1098.mp4,test,1,How do the white cubes light up?,"Sequentially, one by one.","Simultaneously, all at once.",1
+31,events,15,3,1,0169.mp4,train,1,Which direction do the foreground fish swim?,Right,Left,2
+32,events,15,3,1,0251.mp4,train,0,,,,0
+33,events,15,3,1,1101.mp4,test,0,,,,0
+34,events,15,3,1,1034.mp4,test,0,,,,0
+35,events,15,3,1,1076.mp4,test,0,,,,0
+36,events,15,3,1,1031.mp4,test,0,,,,0
+37,events,15,3,1,0262.mp4,train,1,What is the person in the background doing?,Sitting,Standing,2
+38,events,15,3,1,0716.mp4,train,0,,,,0
+39,events,15,3,1,0467.mp4,train,0,,,,0
+40,events,15,3,1,0924.mp4,train,0,,,,0
+41,events,15,3,1,1075.mp4,test,0,,,,0
+42,events,15,3,1,0299.mp4,train,0,,,,0
+43,events,15,3,1,0917.mp4,train,0,,,,0
+44,events,15,3,1,0899.mp4,train,0,,,,0
+1,events,16,3,2,0876.mp4,train,1,Which way is the left bird's head facing initially?,Left,Right,1
+2,events,16,3,2,0033.mp4,train,1,Which direction does the airplane travel while landing on the runway?,Right to left.,Left to right.,2
+3,events,16,3,2,1041.mp4,test,1,Which way does the batter walk?,To the left,To the right,1
+4,events,16,3,2,0781.mp4,train,1,Which hand kneads the dough?,Left hand,Right hand,2
+5,events,16,3,2,0959.mp4,train,0,,,,0
+6,events,16,3,2,1042.mp4,test,0,,,,0
+7,events,16,3,2,0367.mp4,train,0,,,,0
+8,events,16,3,2,0229.mp4,train,1,What tool is used to slide the meat from the pan into the bowl?,Chopsticks,A spatula,1
+9,events,16,3,2,0602.mp4,train,0,,,,0
+10,events,16,3,2,0936.mp4,train,0,,,,0
+11,events,16,3,2,1057.mp4,test,0,,,,0
+12,events,16,3,2,0038.mp4,train,1,In which direction is the hiker moving?,To the left,To the right,1
+13,events,16,3,2,0866.mp4,train,0,,,,0
+14,events,16,3,2,1002.mp4,test,0,,,,0
+15,events,16,3,2,0530.mp4,train,0,,,,0
+16,events,16,3,2,0966.mp4,train,0,,,,0
+17,events,16,3,2,1059.mp4,test,0,,,,0
+18,events,16,3,2,0887.mp4,train,0,,,,0
+19,events,16,3,2,0629.mp4,train,0,,,,0
+20,events,16,3,2,0350.mp4,train,0,,,,0
+21,events,16,3,2,1017.mp4,test,0,,,,0
+22,events,16,3,2,0632.mp4,train,0,,,,0
+23,events,16,3,2,0505.mp4,train,0,,,,0
+24,events,16,3,2,0537.mp4,train,1,What animal is riding at the back of the bicycle train?,A monkey,A dog,2
+25,events,16,3,2,0477.mp4,train,0,,,,0
+26,events,16,3,2,0356.mp4,train,0,,,,0
+27,events,16,3,2,1079.mp4,test,0,,,,0
+28,events,16,3,2,1087.mp4,test,0,,,,0
+29,events,16,3,2,0874.mp4,train,1,What follows slicing the butter?,Dropping it in a bowl.,Stirring it in a bowl.,1
+30,events,16,3,2,0761.mp4,train,1,What are the hikers doing when shown?,Setting up a tent,Taking a break,2
+31,events,16,3,2,1009.mp4,test,0,,,,0
+32,events,16,3,2,1102.mp4,test,0,,,,0
+33,events,16,3,2,0695.mp4,train,1,Does the person push the bottle forward or pull it away from the fence?,Pushes it forward,Pulls it away,2
+34,events,16,3,2,0211.mp4,train,0,,,,0
+35,events,16,3,2,1096.mp4,test,0,,,,0
+36,events,16,3,2,0070.mp4,train,0,,,,0
+37,events,16,3,2,0656.mp4,train,1,In which direction does the motorcyclist turn inside the circle of cones?,To the left (counterclockwise),To the right (clockwise),1
+38,events,16,3,2,0399.mp4,train,0,,,,0
+39,events,16,3,2,0610.mp4,train,0,,,,0
+40,events,16,3,2,0302.mp4,train,0,,,,0
+41,events,16,3,2,0622.mp4,train,0,,,,0
+42,events,16,3,2,0643.mp4,train,0,,,,0
+43,events,16,3,2,1003.mp4,test,0,,,,0
+44,events,16,3,2,0077.mp4,train,0,,,,0
+1,events,17,3,3,0957.mp4,train,0,,,,0
+2,events,17,3,3,1048.mp4,test,0,,,,0
+3,events,17,3,3,1055.mp4,test,0,,,,0
+4,events,17,3,3,0259.mp4,train,1,Where is the hand holding the spoon visible?,Top-left,Bottom-right,2
+5,events,17,3,3,0068.mp4,train,0,,,,0
+6,events,17,3,3,0727.mp4,train,1,How does the dog catch the frisbee?,Waiting on the ground,Jumping in the air,2
+7,events,17,3,3,0756.mp4,train,0,,,,0
+8,events,17,3,3,0295.mp4,train,0,,,,0
+9,events,17,3,3,0813.mp4,train,0,,,,0
+10,events,17,3,3,0490.mp4,train,0,,,,0
+11,events,17,3,3,0386.mp4,train,0,,,,0
+12,events,17,3,3,0148.mp4,train,0,,,,0
+13,events,17,3,3,0303.mp4,train,0,,,,0
+14,events,17,3,3,0820.mp4,train,0,,,,0
+15,events,17,3,3,0284.mp4,train,0,,,,0
+16,events,17,3,3,0180.mp4,train,0,,,,0
+17,events,17,3,3,1092.mp4,test,0,,,,0
+18,events,17,3,3,1085.mp4,test,1,Which direction does the small grey rodent run at the beginning?,Left to right,Right to left,2
+19,events,17,3,3,0786.mp4,train,0,,,,0
+20,events,17,3,3,0334.mp4,train,0,,,,0
+21,events,17,3,3,0339.mp4,train,0,,,,0
+22,events,17,3,3,0744.mp4,train,1,What is the black cat chasing on the lawn?,A swinging toy.,A stream of water.,2
+23,events,17,3,3,0245.mp4,train,1,What does the dog do with its mouth while rolling?,Keeps it closed,Opens it wide,2
+24,events,17,3,3,0638.mp4,train,1,What does the boy do with the stethoscope?,Lifts it up.,Drops it down.,1
+25,events,17,3,3,1046.mp4,test,0,,,,0
+26,events,17,3,3,1064.mp4,test,1,What does the dog do after rolling over?,Shakes its head,Licks its paw,1
+27,events,17,3,3,0906.mp4,train,1,What is the person holding while sliding down the snowy hill?,Ski poles,A selfie stick,1
+28,events,17,3,3,0225.mp4,train,0,,,,0
+29,events,17,3,3,0243.mp4,train,0,,,,0
+30,events,17,3,3,1065.mp4,test,0,,,,0
+31,events,17,3,3,0848.mp4,train,0,,,,0
+32,events,17,3,3,0186.mp4,train,0,,,,0
+33,events,17,3,3,1022.mp4,test,0,,,,0
+34,events,17,3,3,0799.mp4,train,1,What does the boy do with the pink paper?,Lowers it.,Tears it.,1
+35,events,17,3,3,0037.mp4,train,0,,,,0
+36,events,17,3,3,1038.mp4,test,0,,,,0
+37,events,17,3,3,0965.mp4,train,0,,,,0
+38,events,17,3,3,1013.mp4,test,0,,,,0
+39,events,17,3,3,0209.mp4,train,0,,,,0
+40,events,17,3,3,0485.mp4,train,1,How does the rider steer through the curves?,By leaning the bike.,By dragging his feet.,1
+41,events,17,3,3,0592.mp4,train,0,,,,0
+42,events,17,3,3,0329.mp4,train,0,,,,0
+43,events,17,3,3,0519.mp4,train,1,How does the dog exit the pool?,Climbing the stairs.,Using a metal ladder.,1
+44,events,17,3,3,1070.mp4,test,0,,,,0
+1,events,18,3,4,0929.mp4,train,0,,,,0
+2,events,18,3,4,0626.mp4,train,0,,,,0
+3,events,18,3,4,0812.mp4,train,0,,,,0
+4,events,18,3,4,1021.mp4,test,0,,,,0
+5,events,18,3,4,1069.mp4,test,0,,,,0
+6,events,18,3,4,0916.mp4,train,0,,,,0
+7,events,18,3,4,0701.mp4,train,1,What object mixes the vegetables?,Wooden spoon,Metal fork,1
+8,events,18,3,4,1026.mp4,test,0,,,,0
+9,events,18,3,4,0196.mp4,train,0,,,,0
+10,events,18,3,4,0700.mp4,train,0,,,,0
+11,events,18,3,4,1033.mp4,test,1,What activity are people performing on the white surface?,Sledding,Ice skating,2
+12,events,18,3,4,0535.mp4,train,0,,,,0
+13,events,18,3,4,1099.mp4,test,0,,,,0
+14,events,18,3,4,0093.mp4,train,0,,,,0
+15,events,18,3,4,1019.mp4,test,0,,,,0
+16,events,18,3,4,0103.mp4,train,1,In which direction does the steam plume drift as it rises?,To the right,To the left,1
+17,events,18,3,4,0764.mp4,train,0,,,,0
+18,events,18,3,4,1044.mp4,test,0,,,,0
+19,events,18,3,4,0670.mp4,train,0,,,,0
+20,events,18,3,4,0446.mp4,train,0,,,,0
+21,events,18,3,4,0718.mp4,train,0,,,,0
+22,events,18,3,4,0885.mp4,train,0,,,,0
+23,events,18,3,4,1083.mp4,test,0,,,,0
+24,events,18,3,4,0990.mp4,train,1,How many people are holding the lines beneath the floating car?,Four,Three,2
+25,events,18,3,4,0588.mp4,train,0,,,,0
+26,events,18,3,4,0590.mp4,train,1,What body part catches the water stream?,Muzzle,Paws,1
+27,events,18,3,4,0337.mp4,train,0,,,,0
+28,events,18,3,4,0039.mp4,train,1,Which way does the large ship's bow shift?,Right,Left,2
+29,events,18,3,4,0898.mp4,train,1,What does the dog do on the floor?,Spins and jumps,Sits and barks,1
+30,events,18,3,4,0483.mp4,train,0,,,,0
+31,events,18,3,4,0360.mp4,train,1,Where does the camera pan?,Left to a snowy cliff.,Right to a green forest.,1
+32,events,18,3,4,0193.mp4,train,0,,,,0
+33,events,18,3,4,0571.mp4,train,0,,,,0
+34,events,18,3,4,0504.mp4,train,0,,,,0
+35,events,18,3,4,0383.mp4,train,0,,,,0
+36,events,18,3,4,0363.mp4,train,0,,,,0
+37,events,18,3,4,0127.mp4,train,0,,,,0
+38,events,18,3,4,0946.mp4,train,0,,,,0
+39,events,18,3,4,0572.mp4,train,1,In which direction does the cake rotate when spun by the hand?,Counter-clockwise,Clockwise,2
+40,events,18,3,4,1011.mp4,test,0,,,,0
+41,events,18,3,4,0986.mp4,train,1,What type of flip does the gymnast perform repeatedly down the blue track?,Backflips,Frontflips,1
+42,events,18,3,4,0189.mp4,train,0,,,,0
+43,events,18,3,4,1054.mp4,test,0,,,,0
+44,events,18,3,4,1052.mp4,test,1,How are the dancers holding their arms?,Raised above their heads.,Straight down at their sides.,2
+1,events,19,3,5,0213.mp4,train,0,,,,0
+2,events,19,3,5,1058.mp4,test,0,,,,0
+3,events,19,3,5,0523.mp4,train,0,,,,0
+4,events,19,3,5,0499.mp4,train,0,,,,0
+5,events,19,3,5,1095.mp4,test,0,,,,0
+6,events,19,3,5,1024.mp4,test,0,,,,0
+7,events,19,3,5,0552.mp4,train,0,,,,0
+8,events,19,3,5,1073.mp4,test,0,,,,0
+9,events,19,3,5,0928.mp4,train,0,,,,0
+10,events,19,3,5,0740.mp4,train,0,,,,0
+11,events,19,3,5,0288.mp4,train,0,,,,0
+12,events,19,3,5,0268.mp4,train,0,,,,0
+13,events,19,3,5,0144.mp4,train,1,How does the hand move the sponge across the board?,In circles,Up and down,2
+14,events,19,3,5,1008.mp4,test,0,,,,0
+15,events,19,3,5,0312.mp4,train,0,,,,0
+16,events,19,3,5,1027.mp4,test,1,How does the girl change the card's orientation?,From landscape to portrait.,From portrait to landscape.,1
+17,events,19,3,5,0323.mp4,train,1,How does the wire sphere move while held?,It swings like a pendulum.,It spins on its axis.,2
+18,events,19,3,5,0489.mp4,train,1,Does the puppy lift its head?,"No, it keeps it down.","Yes, it looks up.",1
+19,events,19,3,5,0867.mp4,train,0,,,,0
+20,events,19,3,5,0083.mp4,train,0,,,,0
+21,events,19,3,5,1081.mp4,test,0,,,,0
+22,events,19,3,5,0931.mp4,train,1,Which vehicle pulls ahead as they race down the track?,The silver vehicle.,The red vehicle.,1
+23,events,19,3,5,0139.mp4,train,0,,,,0
+24,events,19,3,5,1061.mp4,test,0,,,,0
+25,events,19,3,5,1016.mp4,test,0,,,,0
+26,events,19,3,5,0047.mp4,train,0,,,,0
+27,events,19,3,5,1063.mp4,test,1,How is the fabric repositioned?,It is flipped over.,It is rotated.,2
+28,events,19,3,5,0281.mp4,train,0,,,,0
+29,events,19,3,5,0494.mp4,train,1,Which hand is the baby holding the yellow toy with?,His left hand,His right hand,2
+30,events,19,3,5,0343.mp4,train,0,,,,0
+31,events,19,3,5,0122.mp4,train,0,,,,0
+32,events,19,3,5,0097.mp4,train,0,,,,0
+33,events,19,3,5,1012.mp4,test,0,,,,0
+34,events,19,3,5,0790.mp4,train,1,Which paw does the panda raise to bend the bamboo?,Its right paw,Its left paw,2
+35,events,19,3,5,0040.mp4,train,0,,,,0
+36,events,19,3,5,0470.mp4,train,1,How does the surfer position his arms while riding the wave?,Extended outwards.,Crossed over his chest.,1
+37,events,19,3,5,0889.mp4,train,1,What is the baby putting in her mouth?,Her fingers,A spoon,1
+38,events,19,3,5,0102.mp4,train,0,,,,0
+39,events,19,3,5,0591.mp4,train,0,,,,0
+40,events,19,3,5,0528.mp4,train,0,,,,0
+41,events,19,3,5,0491.mp4,train,0,,,,0
+42,events,19,3,5,0222.mp4,train,1,Which boy punches first towards the seated man?,The boy in the camo shirt,The boy in the blue shirt,2
+43,events,19,3,5,0536.mp4,train,0,,,,0
+44,events,19,3,5,0862.mp4,train,0,,,,0
+1,events,20,3,6,0429.mp4,train,1,Which hand is the man using to hold the spray wand?,His left hand,His right hand,2
+2,events,20,3,6,1015.mp4,test,0,,,,0
+3,events,20,3,6,1072.mp4,test,0,,,,0
+4,events,20,3,6,0063.mp4,train,0,,,,0
+5,events,20,3,6,1005.mp4,test,0,,,,0
+6,events,20,3,6,0300.mp4,train,0,,,,0
+7,events,20,3,6,1053.mp4,test,1,Which way does the center girl in the white dress turn her head?,To her left,To her right,1
+8,events,20,3,6,1030.mp4,test,0,,,,0
+9,events,20,3,6,0460.mp4,train,1,What does the man do immediately before falling off the board?,Paddles forward.,Spins around.,2
+10,events,20,3,6,0107.mp4,train,0,,,,0
+11,events,20,3,6,1025.mp4,test,0,,,,0
+12,events,20,3,6,1001.mp4,test,0,,,,0
+13,events,20,3,6,0562.mp4,train,1,Which hand holds the small round object?,Left hand,Right hand,1
+14,events,20,3,6,0400.mp4,train,0,,,,0
+15,events,20,3,6,0465.mp4,train,0,,,,0
+16,events,20,3,6,0134.mp4,train,0,,,,0
+17,events,20,3,6,0474.mp4,train,0,,,,0
+18,events,20,3,6,0242.mp4,train,0,,,,0
+19,events,20,3,6,0856.mp4,train,0,,,,0
+20,events,20,3,6,0161.mp4,train,1,What does the boy in the yellow shirt do with the blue bottle?,He drops it on the floor.,He raises it to his nose.,2
+21,events,20,3,6,1036.mp4,test,0,,,,0
+22,events,20,3,6,0880.mp4,train,0,,,,0
+23,events,20,3,6,0690.mp4,train,0,,,,0
+24,events,20,3,6,0325.mp4,train,0,,,,0
+25,events,20,3,6,0805.mp4,train,0,,,,0
+26,events,20,3,6,1068.mp4,test,0,,,,0
+27,events,20,3,6,1074.mp4,test,0,,,,0
+28,events,20,3,6,0872.mp4,train,1,How fast are the hockey players skating?,At a full sprint.,At a moderate pace.,2
+29,events,20,3,6,0524.mp4,train,0,,,,0
+30,events,20,3,6,0053.mp4,train,0,,,,0
+31,events,20,3,6,0981.mp4,train,0,,,,0
+32,events,20,3,6,0421.mp4,train,0,,,,0
+33,events,20,3,6,1045.mp4,test,0,,,,0
+34,events,20,3,6,0958.mp4,train,1,What does the lifter do right before lifting the barbell?,Lowers his hips into a squat.,Stands up straight.,1
+35,events,20,3,6,0502.mp4,train,0,,,,0
+36,events,20,3,6,0351.mp4,train,0,,,,0
+37,events,20,3,6,0561.mp4,train,1,What action are the men in the background performing?,Playing drums.,Clapping hands.,1
+38,events,20,3,6,0900.mp4,train,0,,,,0
+39,events,20,3,6,0100.mp4,train,0,,,,0
+40,events,20,3,6,0187.mp4,train,1,What does the woman do when the boy reaches out?,She gives him a knife.,She holds his hand.,2
+41,events,20,3,6,0194.mp4,train,1,Which leg does the boy use to perform the kick?,His left leg,His right leg,2
+42,events,20,3,6,0905.mp4,train,0,,,,0
+43,events,20,3,6,0117.mp4,train,1,What does the man do to the large balloons?,He pushes them upward.,He pulls them downward.,1
+44,events,20,3,6,1020.mp4,test,0,,,,0
+1,events,21,3,7,0699.mp4,train,0,,,,0
+2,events,21,3,7,1090.mp4,test,0,,,,0
+3,events,21,3,7,0269.mp4,train,1,What does the umpire adjust with both hands?,His belt.,His helmet.,2
+4,events,21,3,7,1049.mp4,test,0,,,,0
+5,events,21,3,7,0553.mp4,train,0,,,,0
+6,events,21,3,7,0075.mp4,train,0,,,,0
+7,events,21,3,7,1071.mp4,test,1,Is the jumping girl wearing shoes?,"Yes, she is wearing shoes.","No, she is barefoot.",2
+8,events,21,3,7,0426.mp4,train,1,What action does the thumb perform on the held object?,Presses a button,Pulls a lever,1
+9,events,21,3,7,0159.mp4,train,0,,,,0
+10,events,21,3,7,0732.mp4,train,0,,,,0
+11,events,21,3,7,0749.mp4,train,1,What does the boy on the left do after lying down?,Stands up and runs left.,Rolls to the right.,1
+12,events,21,3,7,1066.mp4,test,0,,,,0
+13,events,21,3,7,0768.mp4,train,1,Which way is the lead vehicle moving?,Away from the camera.,Toward the camera.,1
+14,events,21,3,7,0650.mp4,train,1,How is the inner bucket moved to release the water?,Lifted upward.,Tilted sideways.,1
+15,events,21,3,7,1084.mp4,test,0,,,,0
+16,events,21,3,7,1037.mp4,test,0,,,,0
+17,events,21,3,7,0597.mp4,train,1,How does the person enter the water?,Head first.,Feet first.,2
+18,events,21,3,7,0547.mp4,train,0,,,,0
+19,events,21,3,7,0061.mp4,train,0,,,,0
+20,events,21,3,7,0804.mp4,train,0,,,,0
+21,events,21,3,7,0895.mp4,train,1,What does the horse do at the blue barrel?,Jumps over it.,Turns around it.,2
+22,events,21,3,7,0676.mp4,train,0,,,,0
+23,events,21,3,7,1067.mp4,test,0,,,,0
+24,events,21,3,7,0158.mp4,train,0,,,,0
+25,events,21,3,7,0371.mp4,train,0,,,,0
+26,events,21,3,7,0765.mp4,train,0,,,,0
+27,events,21,3,7,1078.mp4,test,1,How many people are floating in the water?,Six,Seven,1
+28,events,21,3,7,0137.mp4,train,0,,,,0
+29,events,21,3,7,0358.mp4,train,0,,,,0
+30,events,21,3,7,0759.mp4,train,0,,,,0
+31,events,21,3,7,1006.mp4,test,0,,,,0
+32,events,21,3,7,0036.mp4,train,0,,,,0
+33,events,21,3,7,0184.mp4,train,0,,,,0
+34,events,21,3,7,1047.mp4,test,0,,,,0
+35,events,21,3,7,1035.mp4,test,0,,,,0
+36,events,21,3,7,0526.mp4,train,0,,,,0
+37,events,21,3,7,0403.mp4,train,1,In which direction does the girl fall off her surfboard?,Backward into the water,Forward over the front of the board,1
+38,events,21,3,7,0078.mp4,train,0,,,,0
+39,events,21,3,7,0410.mp4,train,0,,,,0
+40,events,21,3,7,0424.mp4,train,0,,,,0
+41,events,21,3,7,0094.mp4,train,1,Which hand does the man use to steer the motor?,His right hand,His left hand,2
+42,events,21,3,7,0330.mp4,train,0,,,,0
+43,events,21,3,7,0074.mp4,train,0,,,,0
+44,events,21,3,7,0457.mp4,train,0,,,,0
+1,events,22,4,1,0584.mp4,train,1,Which hand is the man using to hold the handle of the saw?,His left hand,His right hand,2
+2,events,22,4,1,0617.mp4,train,0,,,,0
+3,events,22,4,1,0297.mp4,train,0,,,,0
+4,events,22,4,1,0106.mp4,train,1,What action is the go-kart performing?,Turning a corner.,Driving straight.,1
+5,events,22,4,1,0593.mp4,train,0,,,,0
+6,events,22,4,1,1090.mp4,test,0,,,,0
+7,events,22,4,1,1096.mp4,test,0,,,,0
+8,events,22,4,1,0389.mp4,train,0,,,,0
+9,events,22,4,1,0002.mp4,train,0,,,,0
+10,events,22,4,1,0373.mp4,train,1,What are spectators doing as the elephant walks by?,Petting,Waving,2
+11,events,22,4,1,0596.mp4,train,0,,,,0
+12,events,22,4,1,0578.mp4,train,0,,,,0
+13,events,22,4,1,1057.mp4,test,0,,,,0
+14,events,22,4,1,0056.mp4,train,0,,,,0
+15,events,22,4,1,0510.mp4,train,0,,,,0
+16,events,22,4,1,0069.mp4,train,0,,,,0
+17,events,22,4,1,0998.mp4,train,1,Which hand does the weatherman use to point at the map?,His right hand,His left hand,1
+18,events,22,4,1,1013.mp4,test,0,,,,0
+19,events,22,4,1,0601.mp4,train,0,,,,0
+20,events,22,4,1,1022.mp4,test,1,What type of fastener is the boy manipulating on his pajamas?,A zipper,A button,2
+21,events,22,4,1,0054.mp4,train,0,,,,0
+22,events,22,4,1,0544.mp4,train,0,,,,0
+23,events,22,4,1,0951.mp4,train,0,,,,0
+24,events,22,4,1,1095.mp4,test,0,,,,0
+25,events,22,4,1,0136.mp4,train,0,,,,0
+26,events,22,4,1,1068.mp4,test,0,,,,0
+27,events,22,4,1,0743.mp4,train,0,,,,0
+28,events,22,4,1,0631.mp4,train,0,,,,0
+29,events,22,4,1,0512.mp4,train,1,How does the baby move toward the toy?,Rocking on their stomach.,Crawling on hands and knees.,1
+30,events,22,4,1,1085.mp4,test,0,,,,0
+31,events,22,4,1,0868.mp4,train,0,,,,0
+32,events,22,4,1,1026.mp4,test,0,,,,0
+33,events,22,4,1,1008.mp4,test,0,,,,0
+34,events,22,4,1,0452.mp4,train,0,,,,0
+35,events,22,4,1,0258.mp4,train,1,Where does the child move after the surface view?,Underwater.,Out of the pool.,1
+36,events,22,4,1,0453.mp4,train,1,Where does the baby alpaca appear?,Behind the adult's back,Below the adult's head,2
+37,events,22,4,1,0478.mp4,train,1,What does the woman do with the straw at the end?,Stirs her drink with it,Removes it from her mouth,2
+38,events,22,4,1,0837.mp4,train,0,,,,0
+39,events,22,4,1,0318.mp4,train,0,,,,0
+40,events,22,4,1,0661.mp4,train,0,,,,0
+41,events,22,4,1,1061.mp4,test,1,How does the skier hold the poles?,Planting them forward,Pointing backwards,2
+42,events,22,4,1,0847.mp4,train,0,,,,0
+43,events,22,4,1,0463.mp4,train,0,,,,0
+44,events,22,4,1,0565.mp4,train,1,Which hand does the man use to point?,Right hand,Left hand,1
+1,events,23,4,2,0912.mp4,train,1,What is the initial position of the dancers' hands?,Placed on their hips,Raised above their heads,2
+2,events,23,4,2,0625.mp4,train,0,,,,0
+3,events,23,4,2,0907.mp4,train,1,What does the toddler hold while running?,A blue cup,A toy car,1
+4,events,23,4,2,1024.mp4,test,0,,,,0
+5,events,23,4,2,0855.mp4,train,0,,,,0
+6,events,23,4,2,0741.mp4,train,0,,,,0
+7,events,23,4,2,0534.mp4,train,0,,,,0
+8,events,23,4,2,0431.mp4,train,0,,,,0
+9,events,23,4,2,0442.mp4,train,0,,,,0
+10,events,23,4,2,1035.mp4,test,0,,,,0
+11,events,23,4,2,1066.mp4,test,0,,,,0
+12,events,23,4,2,0411.mp4,train,0,,,,0
+13,events,23,4,2,0401.mp4,train,0,,,,0
+14,events,23,4,2,1046.mp4,test,0,,,,0
+15,events,23,4,2,0817.mp4,train,0,,,,0
+16,events,23,4,2,0802.mp4,train,1,What does the dog do near the floor object?,Hops and barks.,Sniffs and eats.,1
+17,events,23,4,2,0970.mp4,train,0,,,,0
+18,events,23,4,2,0806.mp4,train,0,,,,0
+19,events,23,4,2,0177.mp4,train,1,What does the child hold in her hands while speaking?,A small ball,A marker,2
+20,events,23,4,2,0451.mp4,train,0,,,,0
+21,events,23,4,2,1076.mp4,test,0,,,,0
+22,events,23,4,2,0205.mp4,train,0,,,,0
+23,events,23,4,2,1099.mp4,test,1,What maneuver does the red boat execute?,A sharp turn,A straight acceleration,1
+24,events,23,4,2,0481.mp4,train,0,,,,0
+25,events,23,4,2,0298.mp4,train,0,,,,0
+26,events,23,4,2,0280.mp4,train,0,,,,0
+27,events,23,4,2,0902.mp4,train,1,Which of the person's hands holds the wooden-handled chisel?,The right hand,The left hand,2
+28,events,23,4,2,1064.mp4,test,0,,,,0
+29,events,23,4,2,0270.mp4,train,0,,,,0
+30,events,23,4,2,1074.mp4,test,0,,,,0
+31,events,23,4,2,0046.mp4,train,0,,,,0
+32,events,23,4,2,0445.mp4,train,0,,,,0
+33,events,23,4,2,0542.mp4,train,1,What posture does the dog maintain while eating?,Sitting up,Lying down,2
+34,events,23,4,2,0087.mp4,train,0,,,,0
+35,events,23,4,2,1041.mp4,test,0,,,,0
+36,events,23,4,2,0089.mp4,train,1,What is the person on the rocky slope doing?,Climbing up the rocks,Sliding down into the water,2
+37,events,23,4,2,0962.mp4,train,1,How does the straw object move?,It contracts and vibrates.,It spreads and rotates.,2
+38,events,23,4,2,0557.mp4,train,1,How does the girl move the marker?,In curved paths.,In straight lines.,1
+39,events,23,4,2,0609.mp4,train,0,,,,0
+40,events,23,4,2,1012.mp4,test,0,,,,0
+41,events,23,4,2,0430.mp4,train,1,What is the black utensil doing to the broccoli?,Stirring it around.,Lifting it out.,1
+42,events,23,4,2,1101.mp4,test,0,,,,0
+43,events,23,4,2,0715.mp4,train,0,,,,0
+44,events,23,4,2,0573.mp4,train,0,,,,0
+1,events,24,4,3,0202.mp4,train,0,,,,0
+2,events,24,4,3,0185.mp4,train,0,,,,0
+3,events,24,4,3,0207.mp4,train,0,,,,0
+4,events,24,4,3,0272.mp4,train,1,What body part rubs the carpet?,Belly,Back,2
+5,events,24,4,3,1054.mp4,test,0,,,,0
+6,events,24,4,3,0204.mp4,train,0,,,,0
+7,events,24,4,3,1098.mp4,test,0,,,,0
+8,events,24,4,3,0785.mp4,train,0,,,,0
+9,events,24,4,3,0753.mp4,train,1,Which front paw does the cat use to swipe at the floor?,Its left front paw,Its right front paw,1
+10,events,24,4,3,1005.mp4,test,0,,,,0
+11,events,24,4,3,0108.mp4,train,1,Where is the red boat heading?,Toward the rocks.,Away from the rocks.,1
+12,events,24,4,3,0999.mp4,train,0,,,,0
+13,events,24,4,3,0333.mp4,train,0,,,,0
+14,events,24,4,3,1017.mp4,test,0,,,,0
+15,events,24,4,3,0903.mp4,train,0,,,,0
+16,events,24,4,3,1100.mp4,test,0,,,,0
+17,events,24,4,3,0677.mp4,train,0,,,,0
+18,events,24,4,3,0254.mp4,train,0,,,,0
+19,events,24,4,3,1049.mp4,test,1,Do the dancers cross paths?,"No, they remain on their original sides.","Yes, they switch sides.",2
+20,events,24,4,3,1037.mp4,test,0,,,,0
+21,events,24,4,3,0995.mp4,train,1,How many times does the fox bark?,Twice,Once,2
+22,events,24,4,3,0031.mp4,train,0,,,,0
+23,events,24,4,3,0834.mp4,train,0,,,,0
+24,events,24,4,3,0691.mp4,train,0,,,,0
+25,events,24,4,3,0709.mp4,train,1,What does the puppy do to the raw meat?,Buries it.,Chews it.,2
+26,events,24,4,3,1027.mp4,test,0,,,,0
+27,events,24,4,3,0773.mp4,train,0,,,,0
+28,events,24,4,3,0084.mp4,train,0,,,,0
+29,events,24,4,3,1045.mp4,test,0,,,,0
+30,events,24,4,3,0967.mp4,train,1,What happens to the pot at the end?,It is lifted and tilted.,It is filled with water.,1
+31,events,24,4,3,0364.mp4,train,0,,,,0
+32,events,24,4,3,0506.mp4,train,1,Where does the bird move relative to the sink?,Out of it.,Into it.,1
+33,events,24,4,3,1015.mp4,test,0,,,,0
+34,events,24,4,3,0531.mp4,train,0,,,,0
+35,events,24,4,3,0234.mp4,train,1,How does the baby's mouth move?,Moves side to side.,Opens wide.,2
+36,events,24,4,3,1081.mp4,test,0,,,,0
+37,events,24,4,3,0290.mp4,train,0,,,,0
+38,events,24,4,3,0413.mp4,train,0,,,,0
+39,events,24,4,3,0354.mp4,train,0,,,,0
+40,events,24,4,3,0884.mp4,train,1,What does the cat do while spinning?,Falls onto its side,Leaps into the air,1
+41,events,24,4,3,0752.mp4,train,0,,,,0
+42,events,24,4,3,0627.mp4,train,0,,,,0
+43,events,24,4,3,0029.mp4,train,1,What does the child use to play the drum?,Wooden drumsticks,Their bare hands,2
+44,events,24,4,3,0735.mp4,train,0,,,,0
+1,events,25,4,4,0698.mp4,train,1,What does the woman grab after falling?,The man's leg,The man's arm,1
+2,events,25,4,4,1083.mp4,test,0,,,,0
+3,events,25,4,4,1033.mp4,test,0,,,,0
+4,events,25,4,4,0338.mp4,train,0,,,,0
+5,events,25,4,4,1056.mp4,test,0,,,,0
+6,events,25,4,4,0466.mp4,train,0,,,,0
+7,events,25,4,4,0342.mp4,train,0,,,,0
+8,events,25,4,4,0620.mp4,train,1,In which hand does the man hold the spraying wand?,Left hand,Right hand,2
+9,events,25,4,4,1073.mp4,test,0,,,,0
+10,events,25,4,4,1009.mp4,test,0,,,,0
+11,events,25,4,4,0762.mp4,train,1,What is the blue thread doing to the needle?,Wrapping around it.,Tying a knot on it.,1
+12,events,25,4,4,0984.mp4,train,0,,,,0
+13,events,25,4,4,0079.mp4,train,0,,,,0
+14,events,25,4,4,0239.mp4,train,0,,,,0
+15,events,25,4,4,0833.mp4,train,1,How many hands does the man use to spin the woman?,One hand.,Both hands.,1
+16,events,25,4,4,0529.mp4,train,0,,,,0
+17,events,25,4,4,0826.mp4,train,0,,,,0
+18,events,25,4,4,0927.mp4,train,0,,,,0
+19,events,25,4,4,1093.mp4,test,1,What is poured from the metal cup?,Flaming liquid.,Blue frosting.,1
+20,events,25,4,4,0518.mp4,train,0,,,,0
+21,events,25,4,4,1071.mp4,test,0,,,,0
+22,events,25,4,4,0979.mp4,train,0,,,,0
+23,events,25,4,4,0232.mp4,train,0,,,,0
+24,events,25,4,4,0645.mp4,train,0,,,,0
+25,events,25,4,4,0760.mp4,train,0,,,,0
+26,events,25,4,4,0703.mp4,train,1,What is the baby doing with their hand?,Holding a spoon.,Sucking their thumb.,2
+27,events,25,4,4,0197.mp4,train,0,,,,0
+28,events,25,4,4,1070.mp4,test,0,,,,0
+29,events,25,4,4,0675.mp4,train,0,,,,0
+30,events,25,4,4,0116.mp4,train,0,,,,0
+31,events,25,4,4,0011.mp4,train,1,What do the performers on the stage clap on?,Their laps,Their chests,1
+32,events,25,4,4,1030.mp4,test,0,,,,0
+33,events,25,4,4,0923.mp4,train,0,,,,0
+34,events,25,4,4,0878.mp4,train,1,How does the skier move past the red pole?,Jumping over it.,Zigzagging around it.,2
+35,events,25,4,4,0362.mp4,train,1,How does the large snail move?,It moves in a straight line.,It rotates in a circle.,2
+36,events,25,4,4,0255.mp4,train,0,,,,0
+37,events,25,4,4,1084.mp4,test,0,,,,0
+38,events,25,4,4,1102.mp4,test,1,What does the hand disconnect from the top of the RC car?,The antenna,A wire,2
+39,events,25,4,4,0216.mp4,train,0,,,,0
+40,events,25,4,4,0791.mp4,train,0,,,,0
+41,events,25,4,4,0991.mp4,train,1,In what direction does the dog move its head after sniffing up?,Downwards and forward.,Further upwards.,1
+42,events,25,4,4,0183.mp4,train,0,,,,0
+43,events,25,4,4,0717.mp4,train,0,,,,0
+44,events,25,4,4,1053.mp4,test,0,,,,0
+1,events,26,4,5,1001.mp4,test,0,,,,0
+2,events,26,4,5,1069.mp4,test,0,,,,0
+3,events,26,4,5,1059.mp4,test,0,,,,0
+4,events,26,4,5,0914.mp4,train,0,,,,0
+5,events,26,4,5,0515.mp4,train,0,,,,0
+6,events,26,4,5,0406.mp4,train,1,How does the finger interact with the tablet screen?,Swiping slowly,Tapping rapidly,2
+7,events,26,4,5,1052.mp4,test,0,,,,0
+8,events,26,4,5,1075.mp4,test,0,,,,0
+9,events,26,4,5,0130.mp4,train,0,,,,0
+10,events,26,4,5,1079.mp4,test,1,Which arm does the baby extend upward first to reach the next step?,Right arm,Left arm,1
+11,events,26,4,5,0045.mp4,train,1,What utensil is the child licking?,Spoon,Spatula,2
+12,events,26,4,5,0064.mp4,train,0,,,,0
+13,events,26,4,5,0522.mp4,train,0,,,,0
+14,events,26,4,5,0550.mp4,train,0,,,,0
+15,events,26,4,5,0060.mp4,train,0,,,,0
+16,events,26,4,5,0940.mp4,train,0,,,,0
+17,events,26,4,5,0586.mp4,train,1,What does the woman raise in her right hand?,A book,A plate,1
+18,events,26,4,5,0892.mp4,train,0,,,,0
+19,events,26,4,5,1003.mp4,test,0,,,,0
+20,events,26,4,5,0904.mp4,train,1,How does the person enter the water?,Sliding feet first.,Diving head first.,1
+21,events,26,4,5,0555.mp4,train,0,,,,0
+22,events,26,4,5,1021.mp4,test,0,,,,0
+23,events,26,4,5,0434.mp4,train,1,How do the girls move across the blue floor?,Skipping,Sliding,1
+24,events,26,4,5,0533.mp4,train,0,,,,0
+25,events,26,4,5,0182.mp4,train,1,Which person is wearing a watch while petting the dog?,The person wearing a blue hat.,The person wearing a red shirt.,1
+26,events,26,4,5,0608.mp4,train,1,In which direction does the jellyfish float?,Upward,Downward,2
+27,events,26,4,5,0913.mp4,train,0,,,,0
+28,events,26,4,5,0841.mp4,train,1,How does the stuffed dog move?,Rolling,Sliding,1
+29,events,26,4,5,0829.mp4,train,0,,,,0
+30,events,26,4,5,0301.mp4,train,0,,,,0
+31,events,26,4,5,0730.mp4,train,1,What does the bird do after turning its head left?,Flies away.,Bends down to peck.,2
+32,events,26,4,5,1006.mp4,test,0,,,,0
+33,events,26,4,5,0332.mp4,train,0,,,,0
+34,events,26,4,5,1036.mp4,test,0,,,,0
+35,events,26,4,5,0819.mp4,train,0,,,,0
+36,events,26,4,5,0099.mp4,train,0,,,,0
+37,events,26,4,5,0398.mp4,train,0,,,,0
+38,events,26,4,5,0114.mp4,train,1,Which hand is used to hold the pan's handle?,The right hand,The left hand,2
+39,events,26,4,5,1025.mp4,test,0,,,,0
+40,events,26,4,5,1058.mp4,test,0,,,,0
+41,events,26,4,5,0605.mp4,train,0,,,,0
+42,events,26,4,5,0488.mp4,train,0,,,,0
+43,events,26,4,5,0772.mp4,train,0,,,,0
+44,events,26,4,5,0221.mp4,train,0,,,,0
+1,events,27,4,6,0680.mp4,train,0,,,,0
+2,events,27,4,6,0950.mp4,train,0,,,,0
+3,events,27,4,6,1072.mp4,test,0,,,,0
+4,events,27,4,6,0545.mp4,train,0,,,,0
+5,events,27,4,6,0319.mp4,train,0,,,,0
+6,events,27,4,6,1077.mp4,test,0,,,,0
+7,events,27,4,6,0374.mp4,train,0,,,,0
+8,events,27,4,6,0317.mp4,train,0,,,,0
+9,events,27,4,6,1092.mp4,test,1,What does the boy in red pants do?,Slides down the blue slope,Climbs up the blue slope,2
+10,events,27,4,6,1016.mp4,test,0,,,,0
+11,events,27,4,6,0648.mp4,train,0,,,,0
+12,events,27,4,6,0348.mp4,train,0,,,,0
+13,events,27,4,6,1082.mp4,test,0,,,,0
+14,events,27,4,6,0619.mp4,train,0,,,,0
+15,events,27,4,6,0939.mp4,train,0,,,,0
+16,events,27,4,6,0971.mp4,train,0,,,,0
+17,events,27,4,6,0687.mp4,train,1,Where is the dog petted first?,On top of its head,On its cheek and neck,2
+18,events,27,4,6,0993.mp4,train,0,,,,0
+19,events,27,4,6,0685.mp4,train,0,,,,0
+20,events,27,4,6,0896.mp4,train,1,How does the calf move its mouth while resting?,Side to side.,Up and down.,1
+21,events,27,4,6,1047.mp4,test,0,,,,0
+22,events,27,4,6,0733.mp4,train,1,What does the second person do as the first surfer leaves?,Enters holding a surfboard.,Jumps into the water.,1
+23,events,27,4,6,0390.mp4,train,0,,,,0
+24,events,27,4,6,1042.mp4,test,0,,,,0
+25,events,27,4,6,0263.mp4,train,0,,,,0
+26,events,27,4,6,0751.mp4,train,0,,,,0
+27,events,27,4,6,1031.mp4,test,1,What is the woman holding onto?,A metal bar,A knotted rope,2
+28,events,27,4,6,1060.mp4,test,0,,,,0
+29,events,27,4,6,0110.mp4,train,0,,,,0
+30,events,27,4,6,0178.mp4,train,1,What is the person in the red shirt doing?,Walking down the aisle.,Standing and reading a sign.,1
+31,events,27,4,6,0994.mp4,train,1,How is the person positioned while sliding down the stairs?,On their back.,Belly down.,2
+32,events,27,4,6,0851.mp4,train,0,,,,0
+33,events,27,4,6,0520.mp4,train,1,Where are the fish eating the food?,Water surface,Water bottom,1
+34,events,27,4,6,1048.mp4,test,0,,,,0
+35,events,27,4,6,0468.mp4,train,0,,,,0
+36,events,27,4,6,0500.mp4,train,0,,,,0
+37,events,27,4,6,0947.mp4,train,1,From where does the sand primarily fall?,The top of the closed fist.,The bottom edge of the hand.,2
+38,events,27,4,6,0497.mp4,train,0,,,,0
+39,events,27,4,6,0009.mp4,train,0,,,,0
+40,events,27,4,6,1055.mp4,test,0,,,,0
+41,events,27,4,6,0166.mp4,train,1,How does the adult propel the child?,Pushing with hands.,Kicking with feet.,1
+42,events,27,4,6,1002.mp4,test,0,,,,0
+43,events,27,4,6,0692.mp4,train,1,Does the cyclist pedal while descending?,"Yes, he pedals.","No, he coasts.",2
+44,events,27,4,6,0576.mp4,train,0,,,,0
+1,events,28,4,7,0888.mp4,train,0,,,,0
+2,events,28,4,7,1065.mp4,test,0,,,,0
+3,events,28,4,7,0476.mp4,train,0,,,,0
+4,events,28,4,7,0231.mp4,train,1,How do the riders leave the sled?,They fall off the side.,They jump off the front.,1
+5,events,28,4,7,1011.mp4,test,0,,,,0
+6,events,28,4,7,0702.mp4,train,0,,,,0
+7,events,28,4,7,0073.mp4,train,0,,,,0
+8,events,28,4,7,1087.mp4,test,1,What are the children holding onto while jumping?,Each other's hands,The crib railing,2
+9,events,28,4,7,0355.mp4,train,0,,,,0
+10,events,28,4,7,0989.mp4,train,0,,,,0
+11,events,28,4,7,0314.mp4,train,1,How does the dog clear the obstacle?,By jumping over it.,By running under it.,1
+12,events,28,4,7,0616.mp4,train,1,What are the people in the middle of the water doing?,Floating on a raft.,Rowing a boat.,1
+13,events,28,4,7,0674.mp4,train,0,,,,0
+14,events,28,4,7,0091.mp4,train,0,,,,0
+15,events,28,4,7,0417.mp4,train,0,,,,0
+16,events,28,4,7,1020.mp4,test,0,,,,0
+17,events,28,4,7,1067.mp4,test,0,,,,0
+18,events,28,4,7,0861.mp4,train,0,,,,0
+19,events,28,4,7,0309.mp4,train,0,,,,0
+20,events,28,4,7,0066.mp4,train,0,,,,0
+21,events,28,4,7,0746.mp4,train,0,,,,0
+22,events,28,4,7,0853.mp4,train,0,,,,0
+23,events,28,4,7,0273.mp4,train,1,Which hand strums the guitar?,Right hand.,Left hand.,1
+24,events,28,4,7,0816.mp4,train,0,,,,0
+25,events,28,4,7,0461.mp4,train,0,,,,0
+26,events,28,4,7,0181.mp4,train,1,Who walks down the aisle from the left?,A woman in red,A man in black,2
+27,events,28,4,7,0532.mp4,train,0,,,,0
+28,events,28,4,7,0575.mp4,train,1,Is the liquid in the pot being stirred?,Yes,No,2
+29,events,28,4,7,0217.mp4,train,0,,,,0
+30,events,28,4,7,0960.mp4,train,0,,,,0
+31,events,28,4,7,1044.mp4,test,0,,,,0
+32,events,28,4,7,1019.mp4,test,0,,,,0
+33,events,28,4,7,0988.mp4,train,0,,,,0
+34,events,28,4,7,0395.mp4,train,1,What does the player use to control the puck while skating?,A hockey stick.,His gloved hands.,1
+35,events,28,4,7,1063.mp4,test,0,,,,0
+36,events,28,4,7,0711.mp4,train,0,,,,0
+37,events,28,4,7,0721.mp4,train,0,,,,0
+38,events,28,4,7,0352.mp4,train,1,What action do the students perform after clapping?,Shaking their heads,Raising their hands,2
+39,events,28,4,7,0987.mp4,train,0,,,,0
+40,events,28,4,7,1078.mp4,test,0,,,,0
+41,events,28,4,7,0162.mp4,train,1,What does the girl do after standing up?,Claps hands,Stomps feet,1
+42,events,28,4,7,0473.mp4,train,0,,,,0
+43,events,28,4,7,1038.mp4,test,0,,,,0
+44,events,28,4,7,1034.mp4,test,1,Where does the ball roll after being dropped?,To the right,To the left,2
+1,events,29,5,1,0499.mp4,train,1,From which side of the screen does the spoon approach the baby?,The left side,The right side,2
+2,events,29,5,1,0036.mp4,train,0,,,,0
+3,events,29,5,1,0512.mp4,train,0,,,,0
+4,events,29,5,1,0851.mp4,train,0,,,,0
+5,events,29,5,1,0258.mp4,train,0,,,,0
+6,events,29,5,1,0068.mp4,train,0,,,,0
+7,events,29,5,1,0239.mp4,train,0,,,,0
+8,events,29,5,1,0610.mp4,train,1,What do the chefs do with the black bowls after plating?,Slide them forward.,Stack them together.,1
+9,events,29,5,1,0620.mp4,train,0,,,,0
+10,events,29,5,1,1046.mp4,test,0,,,,0
+11,events,29,5,1,1079.mp4,test,0,,,,0
+12,events,29,5,1,1063.mp4,test,0,,,,0
+13,events,29,5,1,0758.mp4,train,1,What direction are the balloons moving?,Downward toward the ground.,Upward into the sky.,2
+14,events,29,5,1,1038.mp4,test,1,What does the woman do to the boy?,Lifts him up,Sets him down,1
+15,events,29,5,1,0474.mp4,train,0,,,,0
+16,events,29,5,1,0942.mp4,train,1,What do the people do right after sliding off the lift?,Ski away.,Stand up.,2
+17,events,29,5,1,0687.mp4,train,0,,,,0
+18,events,29,5,1,1037.mp4,test,0,,,,0
+19,events,29,5,1,0855.mp4,train,1,How does the baby tilt his head while laughing?,Forward,Backward,2
+20,events,29,5,1,0700.mp4,train,0,,,,0
+21,events,29,5,1,1084.mp4,test,0,,,,0
+22,events,29,5,1,1066.mp4,test,0,,,,0
+23,events,29,5,1,0148.mp4,train,0,,,,0
+24,events,29,5,1,0906.mp4,train,0,,,,0
+25,events,29,5,1,0355.mp4,train,0,,,,0
+26,events,29,5,1,0718.mp4,train,0,,,,0
+27,events,29,5,1,0602.mp4,train,0,,,,0
+28,events,29,5,1,0207.mp4,train,0,,,,0
+29,events,29,5,1,0735.mp4,train,1,Which hand does the man use to feed the first sheet into the machine?,His right hand,His left hand,1
+30,events,29,5,1,1056.mp4,test,0,,,,0
+31,events,29,5,1,0946.mp4,train,0,,,,0
+32,events,29,5,1,1015.mp4,test,1,What direction does the scuba diver move after reaching towards the rocks?,Backwards,Forwards,1
+33,events,29,5,1,0429.mp4,train,0,,,,0
+34,events,29,5,1,0263.mp4,train,0,,,,0
+35,events,29,5,1,0110.mp4,train,1,How is the white sailboat moving in the water?,It is sailing forward.,It is stationary.,2
+36,events,29,5,1,1019.mp4,test,0,,,,0
+37,events,29,5,1,0037.mp4,train,0,,,,0
+38,events,29,5,1,1026.mp4,test,0,,,,0
+39,events,29,5,1,0350.mp4,train,1,What action does the mascot perform with his right arm?,Clapping his hands.,Raises it in the air.,2
+40,events,29,5,1,0211.mp4,train,0,,,,0
+41,events,29,5,1,1057.mp4,test,0,,,,0
+42,events,29,5,1,0318.mp4,train,0,,,,0
+43,events,29,5,1,0259.mp4,train,0,,,,0
+44,events,29,5,1,0867.mp4,train,1,How are the woman's hands positioned at the very start of the clip?,Pressed together vertically,Placed flat on the table,1
+1,events,30,5,2,0201.mp4,train,0,,,,0
+2,events,30,5,2,1000.mp4,train,1,In which direction does the cable jack move?,Into the phone.,Away from the phone.,2
+3,events,30,5,2,0588.mp4,train,1,Does the man dive headfirst or jump feet-first off the cliff?,He jumps feet-first.,He dives headfirst.,2
+4,events,30,5,2,0847.mp4,train,1,What are the woman and child doing at the table?,Talking to each other.,Eating food together.,1
+5,events,30,5,2,1073.mp4,test,0,,,,0
+6,events,30,5,2,1076.mp4,test,0,,,,0
+7,events,30,5,2,1009.mp4,test,0,,,,0
+8,events,30,5,2,1001.mp4,test,1,Which direction is the monster truck moving?,Backward,Forward,1
+9,events,30,5,2,0550.mp4,train,0,,,,0
+10,events,30,5,2,1052.mp4,test,0,,,,0
+11,events,30,5,2,0989.mp4,train,1,What motion is applied to the towel's bottom edge?,Rolling it inward.,Flipping it over.,1
+12,events,30,5,2,1085.mp4,test,0,,,,0
+13,events,30,5,2,0916.mp4,train,0,,,,0
+14,events,30,5,2,0616.mp4,train,0,,,,0
+15,events,30,5,2,0421.mp4,train,0,,,,0
+16,events,30,5,2,0273.mp4,train,0,,,,0
+17,events,30,5,2,0561.mp4,train,0,,,,0
+18,events,30,5,2,1059.mp4,test,0,,,,0
+19,events,30,5,2,0064.mp4,train,0,,,,0
+20,events,30,5,2,1042.mp4,test,0,,,,0
+21,events,30,5,2,1002.mp4,test,0,,,,0
+22,events,30,5,2,0905.mp4,train,0,,,,0
+23,events,30,5,2,1005.mp4,test,0,,,,0
+24,events,30,5,2,0356.mp4,train,0,,,,0
+25,events,30,5,2,0979.mp4,train,0,,,,0
+26,events,30,5,2,0269.mp4,train,0,,,,0
+27,events,30,5,2,0677.mp4,train,0,,,,0
+28,events,30,5,2,1081.mp4,test,0,,,,0
+29,events,30,5,2,0817.mp4,train,1,What does the baby do with its raised hand?,Grabs a cheerio,Taps it on the tray,2
+30,events,30,5,2,0752.mp4,train,0,,,,0
+31,events,30,5,2,0528.mp4,train,0,,,,0
+32,events,30,5,2,0716.mp4,train,1,In what direction does the train move along the tracks?,Left to right.,Right to left.,1
+33,events,30,5,2,0325.mp4,train,0,,,,0
+34,events,30,5,2,0334.mp4,train,1,Where is the blue floatation device worn by the boy?,Around his waist.,Around his neck.,1
+35,events,30,5,2,0477.mp4,train,0,,,,0
+36,events,30,5,2,0622.mp4,train,0,,,,0
+37,events,30,5,2,0506.mp4,train,0,,,,0
+38,events,30,5,2,0820.mp4,train,0,,,,0
+39,events,30,5,2,0626.mp4,train,1,What does the guitarist do with his left arm initially?,Plays the guitar.,Raises it.,2
+40,events,30,5,2,0531.mp4,train,1,What pattern does the girl's movement follow while dancing?,Swaying from side to side,Spinning in circles,1
+41,events,30,5,2,0586.mp4,train,0,,,,0
+42,events,30,5,2,0995.mp4,train,0,,,,0
+43,events,30,5,2,0476.mp4,train,1,Which hand throws the first apple?,Her left hand,Her right hand,2
+44,events,30,5,2,1096.mp4,test,0,,,,0
+1,events,31,5,3,0990.mp4,train,0,,,,0
+2,events,31,5,3,1055.mp4,test,0,,,,0
+3,events,31,5,3,0047.mp4,train,0,,,,0
+4,events,31,5,3,1030.mp4,test,1,From where does the man drop the barbell?,From his chest.,Above his head.,2
+5,events,31,5,3,0352.mp4,train,0,,,,0
+6,events,31,5,3,1041.mp4,test,0,,,,0
+7,events,31,5,3,0193.mp4,train,1,Where does the woman place her hands after letting go of the toy?,On the floor,On her knees,2
+8,events,31,5,3,0242.mp4,train,1,What does the man do with the large book?,Turns the pages.,Closes the cover.,1
+9,events,31,5,3,1072.mp4,test,0,,,,0
+10,events,31,5,3,0715.mp4,train,0,,,,0
+11,events,31,5,3,1064.mp4,test,0,,,,0
+12,events,31,5,3,0578.mp4,train,0,,,,0
+13,events,31,5,3,1021.mp4,test,0,,,,0
+14,events,31,5,3,0358.mp4,train,0,,,,0
+15,events,31,5,3,0091.mp4,train,0,,,,0
+16,events,31,5,3,0103.mp4,train,0,,,,0
+17,events,31,5,3,0786.mp4,train,0,,,,0
+18,events,31,5,3,1031.mp4,test,0,,,,0
+19,events,31,5,3,1020.mp4,test,1,What is the dog doing while the second man approaches?,Running towards the approaching man.,Jumping at the man in blue.,2
+20,events,31,5,3,1012.mp4,test,0,,,,0
+21,events,31,5,3,0542.mp4,train,0,,,,0
+22,events,31,5,3,0119.mp4,train,0,,,,0
+23,events,31,5,3,0216.mp4,train,1,What direction is the vehicle ahead traveling?,Same direction as the camera,Opposite direction of the camera,1
+24,events,31,5,3,0400.mp4,train,1,How does the bird move its head to toss the bug?,Upward,Sideways,1
+25,events,31,5,3,0544.mp4,train,0,,,,0
+26,events,31,5,3,0363.mp4,train,0,,,,0
+27,events,31,5,3,0903.mp4,train,0,,,,0
+28,events,31,5,3,0234.mp4,train,0,,,,0
+29,events,31,5,3,0114.mp4,train,0,,,,0
+30,events,31,5,3,0495.mp4,train,1,Where do the women place their hands while dancing?,On their hips.,Above their heads.,1
+31,events,31,5,3,0467.mp4,train,1,What hand gesture does the speaker make at the start?,Points with his index finger.,Clasps his hands together.,2
+32,events,31,5,3,0351.mp4,train,1,Which direction does the man throw the snow?,To his left,To his right,2
+33,events,31,5,3,0971.mp4,train,1,How is the boat moving?,"Slowly, with no visible water disturbance.","Fast, creating a large white wake.",2
+34,events,31,5,3,0446.mp4,train,0,,,,0
+35,events,31,5,3,0374.mp4,train,0,,,,0
+36,events,31,5,3,0371.mp4,train,0,,,,0
+37,events,31,5,3,0107.mp4,train,1,What does the white car do?,Drives past the workers.,Parks in front of the workers.,1
+38,events,31,5,3,1075.mp4,test,0,,,,0
+39,events,31,5,3,1013.mp4,test,0,,,,0
+40,events,31,5,3,0608.mp4,train,0,,,,0
+41,events,31,5,3,0593.mp4,train,0,,,,0
+42,events,31,5,3,0741.mp4,train,0,,,,0
+43,events,31,5,3,0084.mp4,train,0,,,,0
+44,events,31,5,3,1011.mp4,test,0,,,,0
+1,events,32,5,4,1044.mp4,test,0,,,,0
+2,events,32,5,4,0765.mp4,train,1,How is the child holding the yellow food?,With both hands.,With one hand.,1
+3,events,32,5,4,0290.mp4,train,1,What happens to the red kayak?,It flips completely upside down.,It tips sideways but stays afloat.,1
+4,events,32,5,4,0029.mp4,train,0,,,,0
+5,events,32,5,4,0837.mp4,train,1,What motion does the squirrel make with its front paws?,Rapid downward patting.,Slow upward scratching.,1
+6,events,32,5,4,0483.mp4,train,0,,,,0
+7,events,32,5,4,0674.mp4,train,0,,,,0
+8,events,32,5,4,0494.mp4,train,0,,,,0
+9,events,32,5,4,0144.mp4,train,0,,,,0
+10,events,32,5,4,0397.mp4,train,0,,,,0
+11,events,32,5,4,0619.mp4,train,1,How does the man move his hands?,He points upwards repeatedly.,"He brings them together, gesturing.",2
+12,events,32,5,4,0896.mp4,train,0,,,,0
+13,events,32,5,4,0547.mp4,train,0,,,,0
+14,events,32,5,4,0194.mp4,train,0,,,,0
+15,events,32,5,4,0481.mp4,train,0,,,,0
+16,events,32,5,4,0605.mp4,train,0,,,,0
+17,events,32,5,4,0217.mp4,train,0,,,,0
+18,events,32,5,4,0413.mp4,train,0,,,,0
+19,events,32,5,4,0991.mp4,train,0,,,,0
+20,events,32,5,4,1083.mp4,test,1,In which direction does the water channel as it flows down?,To the left,To the right,2
+21,events,32,5,4,0254.mp4,train,1,Which key is pressed last in the video?,The A key,The D key,2
+22,events,32,5,4,0100.mp4,train,0,,,,0
+23,events,32,5,4,0819.mp4,train,0,,,,0
+24,events,32,5,4,1054.mp4,test,0,,,,0
+25,events,32,5,4,0519.mp4,train,0,,,,0
+26,events,32,5,4,0986.mp4,train,0,,,,0
+27,events,32,5,4,1035.mp4,test,0,,,,0
+28,events,32,5,4,1101.mp4,test,0,,,,0
+29,events,32,5,4,1008.mp4,test,1,What is the person doing with the lizards?,Feeding them.,Catching them.,1
+30,events,32,5,4,0717.mp4,train,0,,,,0
+31,events,32,5,4,0965.mp4,train,1,Which direction is the boat traveling across the water?,From left to right,From right to left,1
+32,events,32,5,4,0529.mp4,train,1,Which hand does the boy use to touch his mouth?,His left hand,His right hand,2
+33,events,32,5,4,1061.mp4,test,0,,,,0
+34,events,32,5,4,0950.mp4,train,1,How is the umpire moving?,Walking.,Running.,1
+35,events,32,5,4,1100.mp4,test,0,,,,0
+36,events,32,5,4,1093.mp4,test,0,,,,0
+37,events,32,5,4,0799.mp4,train,0,,,,0
+38,events,32,5,4,0892.mp4,train,1,How is the man's body positioned while being pulled across the water?,Standing upright.,Leaning backward.,2
+39,events,32,5,4,1058.mp4,test,0,,,,0
+40,events,32,5,4,0225.mp4,train,0,,,,0
+41,events,32,5,4,0888.mp4,train,0,,,,0
+42,events,32,5,4,0177.mp4,train,0,,,,0
+43,events,32,5,4,1049.mp4,test,0,,,,0
+44,events,32,5,4,0872.mp4,train,0,,,,0
+1,events,33,5,5,0360.mp4,train,0,,,,0
+2,events,33,5,5,0768.mp4,train,0,,,,0
+3,events,33,5,5,1017.mp4,test,1,Which direction does the man in the purple shirt walk?,To the right,To the left,1
+4,events,33,5,5,0575.mp4,train,0,,,,0
+5,events,33,5,5,1047.mp4,test,0,,,,0
+6,events,33,5,5,0848.mp4,train,1,What does the boy do with the shovel after scooping snow?,Lifts it up.,Throws it aside.,1
+7,events,33,5,5,0333.mp4,train,1,How does the girl land after falling?,On her feet,On her bottom,2
+8,events,33,5,5,0981.mp4,train,1,What do the cows do as the toy rolls by?,Run away,Approach it,2
+9,events,33,5,5,1060.mp4,test,1,How does the helper assist the skateboarder?,By offering their hands for support.,By pushing them from behind.,1
+10,events,33,5,5,0721.mp4,train,0,,,,0
+11,events,33,5,5,0545.mp4,train,0,,,,0
+12,events,33,5,5,0122.mp4,train,1,What does the baby do after smiling?,Splashes the water.,Smacks the tub.,2
+13,events,33,5,5,0332.mp4,train,0,,,,0
+14,events,33,5,5,1016.mp4,test,0,,,,0
+15,events,33,5,5,0243.mp4,train,0,,,,0
+16,events,33,5,5,0533.mp4,train,1,Which hand does the diver wave with?,Their right hand,Their left hand,1
+17,events,33,5,5,0895.mp4,train,0,,,,0
+18,events,33,5,5,0998.mp4,train,0,,,,0
+19,events,33,5,5,0231.mp4,train,0,,,,0
+20,events,33,5,5,0902.mp4,train,0,,,,0
+21,events,33,5,5,0312.mp4,train,0,,,,0
+22,events,33,5,5,0213.mp4,train,0,,,,0
+23,events,33,5,5,0591.mp4,train,0,,,,0
+24,events,33,5,5,0073.mp4,train,0,,,,0
+25,events,33,5,5,0281.mp4,train,1,How does the woman navigate the narrow rocks?,Pushing off walls.,Pulling a rope.,1
+26,events,33,5,5,0417.mp4,train,0,,,,0
+27,events,33,5,5,1036.mp4,test,0,,,,0
+28,events,33,5,5,0692.mp4,train,0,,,,0
+29,events,33,5,5,0066.mp4,train,0,,,,0
+30,events,33,5,5,0403.mp4,train,0,,,,0
+31,events,33,5,5,0557.mp4,train,0,,,,0
+32,events,33,5,5,1022.mp4,test,0,,,,0
+33,events,33,5,5,0399.mp4,train,1,In which direction is the hockey player skating?,Forwards,Backwards,2
+34,events,33,5,5,1087.mp4,test,0,,,,0
+35,events,33,5,5,1070.mp4,test,0,,,,0
+36,events,33,5,5,1003.mp4,test,0,,,,0
+37,events,33,5,5,0802.mp4,train,0,,,,0
+38,events,33,5,5,1024.mp4,test,0,,,,0
+39,events,33,5,5,0009.mp4,train,0,,,,0
+40,events,33,5,5,1077.mp4,test,0,,,,0
+41,events,33,5,5,0648.mp4,train,1,Is the train moving toward or away from the camera?,Away from the camera,Toward the camera,1
+42,events,33,5,5,0262.mp4,train,0,,,,0
+43,events,33,5,5,0251.mp4,train,0,,,,0
+44,events,33,5,5,0505.mp4,train,1,What does the baby do to the bubble wrap?,Pulls it apart,Presses it with both hands,2
+1,events,34,5,6,0625.mp4,train,0,,,,0
+2,events,34,5,6,1053.mp4,test,0,,,,0
+3,events,34,5,6,0297.mp4,train,1,Which child raises their mallet high at the video's start?,The child on the left,The child on the right,1
+4,events,34,5,6,0480.mp4,train,0,,,,0
+5,events,34,5,6,0510.mp4,train,1,What does the dog do after spinning?,Sits down.,Paws its face.,2
+6,events,34,5,6,0339.mp4,train,0,,,,0
+7,events,34,5,6,0424.mp4,train,0,,,,0
+8,events,34,5,6,0987.mp4,train,0,,,,0
+9,events,34,5,6,0746.mp4,train,0,,,,0
+10,events,34,5,6,0054.mp4,train,0,,,,0
+11,events,34,5,6,0488.mp4,train,1,Did the man's kick hit the red punching bag?,"No, he kicked the air.","Yes, he hit it.",1
+12,events,34,5,6,0159.mp4,train,1,What does the boy do after reaching for the water?,Runs away,Turns around,2
+13,events,34,5,6,1095.mp4,test,0,,,,0
+14,events,34,5,6,0466.mp4,train,1,Which hand wears a ring while guiding the floral fabric?,Right hand,Left hand,2
+15,events,34,5,6,1074.mp4,test,0,,,,0
+16,events,34,5,6,0535.mp4,train,1,Which direction does the left spotlight beam sweep during the clip?,Downwards,Upwards,1
+17,events,34,5,6,1078.mp4,test,0,,,,0
+18,events,34,5,6,1092.mp4,test,0,,,,0
+19,events,34,5,6,1067.mp4,test,0,,,,0
+20,events,34,5,6,0590.mp4,train,0,,,,0
+21,events,34,5,6,0202.mp4,train,0,,,,0
+22,events,34,5,6,0178.mp4,train,0,,,,0
+23,events,34,5,6,0939.mp4,train,0,,,,0
+24,events,34,5,6,0730.mp4,train,0,,,,0
+25,events,34,5,6,1068.mp4,test,0,,,,0
+26,events,34,5,6,1033.mp4,test,0,,,,0
+27,events,34,5,6,0139.mp4,train,0,,,,0
+28,events,34,5,6,1098.mp4,test,0,,,,0
+29,events,34,5,6,0319.mp4,train,0,,,,0
+30,events,34,5,6,0924.mp4,train,1,What is the white vehicle towing?,A person on rollerblades,A bicycle,1
+31,events,34,5,6,1027.mp4,test,0,,,,0
+32,events,34,5,6,0759.mp4,train,0,,,,0
+33,events,34,5,6,0209.mp4,train,0,,,,0
+34,events,34,5,6,0631.mp4,train,0,,,,0
+35,events,34,5,6,0856.mp4,train,0,,,,0
+36,events,34,5,6,0530.mp4,train,1,How are the dancers connected?,Linking arms.,Holding hands.,2
+37,events,34,5,6,0362.mp4,train,0,,,,0
+38,events,34,5,6,0070.mp4,train,1,What action is the dog performing in the grass?,Digging a hole.,Chewing on something.,2
+39,events,34,5,6,0617.mp4,train,1,What does the kneeling child do with their hands?,Waves them,Claps them,2
+40,events,34,5,6,1006.mp4,test,1,How is the person moving down the snowy hill?,Sliding on their stomach.,Sitting upright on a sled.,1
+41,events,34,5,6,0627.mp4,train,0,,,,0
+42,events,34,5,6,0491.mp4,train,0,,,,0
+43,events,34,5,6,0229.mp4,train,0,,,,0
+44,events,34,5,6,0957.mp4,train,0,,,,0
+1,events,35,5,7,0762.mp4,train,0,,,,0
+2,events,35,5,7,0069.mp4,train,1,What is the woman in the dark dress doing?,Stretching,Walking,2
+3,events,35,5,7,1048.mp4,test,0,,,,0
+4,events,35,5,7,1034.mp4,test,0,,,,0
+5,events,35,5,7,0670.mp4,train,1,Which direction is the helicopter moving?,Right,Left,2
+6,events,35,5,7,0442.mp4,train,1,How does the bird move?,Walks and turns head.,Bends and lifts head.,2
+7,events,35,5,7,1045.mp4,test,0,,,,0
+8,events,35,5,7,0338.mp4,train,1,Which direction does the long black vehicle turn at the intersection?,It turns right.,It turns left.,1
+9,events,35,5,7,1025.mp4,test,0,,,,0
+10,events,35,5,7,0189.mp4,train,0,,,,0
+11,events,35,5,7,0367.mp4,train,0,,,,0
+12,events,35,5,7,1071.mp4,test,0,,,,0
+13,events,35,5,7,1069.mp4,test,0,,,,0
+14,events,35,5,7,1099.mp4,test,0,,,,0
+15,events,35,5,7,0868.mp4,train,0,,,,0
+16,events,35,5,7,0373.mp4,train,0,,,,0
+17,events,35,5,7,0695.mp4,train,0,,,,0
+18,events,35,5,7,0410.mp4,train,1,What are the children doing with the balls?,Bouncing them on the floor.,Throwing them at a wall.,1
+19,events,35,5,7,0182.mp4,train,0,,,,0
+20,events,35,5,7,0457.mp4,train,1,What specific foot movement characterizes the dance performance?,Fast shuffling.,High kicking.,1
+21,events,35,5,7,0584.mp4,train,0,,,,0
+22,events,35,5,7,0609.mp4,train,1,Which dog is chasing the other across the yard?,The smaller black dog.,The larger yellow dog.,2
+23,events,35,5,7,0703.mp4,train,0,,,,0
+24,events,35,5,7,0947.mp4,train,0,,,,0
+25,events,35,5,7,1082.mp4,test,0,,,,0
+26,events,35,5,7,0562.mp4,train,0,,,,0
+27,events,35,5,7,0532.mp4,train,0,,,,0
+28,events,35,5,7,0680.mp4,train,0,,,,0
+29,events,35,5,7,0536.mp4,train,0,,,,0
+30,events,35,5,7,0899.mp4,train,0,,,,0
+31,events,35,5,7,0314.mp4,train,0,,,,0
+32,events,35,5,7,0650.mp4,train,0,,,,0
+33,events,35,5,7,0643.mp4,train,0,,,,0
+34,events,35,5,7,0108.mp4,train,0,,,,0
+35,events,35,5,7,1090.mp4,test,0,,,,0
+36,events,35,5,7,0764.mp4,train,1,How do the bikers turn around the markers?,Leaning their bikes.,Stopping completely.,1
+37,events,35,5,7,0917.mp4,train,1,In which direction does the bird fly?,Right to left,Left to right,1
+38,events,35,5,7,0166.mp4,train,0,,,,0
+39,events,35,5,7,0931.mp4,train,0,,,,0
+40,events,35,5,7,1065.mp4,test,1,What does the blue boat do after going over the waterfall?,Flips upside down.,Plunges into the water.,2
+41,events,35,5,7,0134.mp4,train,0,,,,0
+42,events,35,5,7,0317.mp4,train,0,,,,0
+43,events,35,5,7,1102.mp4,test,0,,,,0
+44,events,35,5,7,0592.mp4,train,1,What does the man do to his dance partner?,Lifts her,Twirls her,2
+1,events,36,6,1,0485.mp4,train,0,,,,0
+2,events,36,6,1,0185.mp4,train,0,,,,0
+3,events,36,6,1,0760.mp4,train,1,How does the girl position her arms as she glides?,Tucked at her sides,Extended straight forward,2
+4,events,36,6,1,0876.mp4,train,0,,,,0
+5,events,36,6,1,0329.mp4,train,0,,,,0
+6,events,36,6,1,0761.mp4,train,0,,,,0
+7,events,36,6,1,0116.mp4,train,0,,,,0
+8,events,36,6,1,0515.mp4,train,1,What action does the snowboarder take after standing at the cliff's edge?,Climbs back up the slope.,Drops down the steep slope.,2
+9,events,36,6,1,0791.mp4,train,0,,,,0
+10,events,36,6,1,0927.mp4,train,1,What happens to the button when pressed?,It turns red.,It glows brighter.,2
+11,events,36,6,1,1100.mp4,test,1,What does the person in the white coat do to the box?,Applies a sticker to it,Scans it with a handheld device,2
+12,events,36,6,1,0087.mp4,train,1,Who pushes the snowboarder?,Someone wearing a blue jacket,Someone wearing a grey coat,1
+13,events,36,6,1,1031.mp4,test,0,,,,0
+14,events,36,6,1,1003.mp4,test,0,,,,0
+15,events,36,6,1,1053.mp4,test,0,,,,0
+16,events,36,6,1,1055.mp4,test,0,,,,0
+17,events,36,6,1,1013.mp4,test,0,,,,0
+18,events,36,6,1,0268.mp4,train,1,What posture does the foreground surfer maintain while riding the wave?,Crouched,Standing upright,1
+19,events,36,6,1,0951.mp4,train,1,What hand pose does the girl hold?,Thumbs and index fingers touching.,Palms pressed together.,1
+20,events,36,6,1,0790.mp4,train,0,,,,0
+21,events,36,6,1,1002.mp4,test,0,,,,0
+22,events,36,6,1,0962.mp4,train,0,,,,0
+23,events,36,6,1,0555.mp4,train,0,,,,0
+24,events,36,6,1,0936.mp4,train,0,,,,0
+25,events,36,6,1,1074.mp4,test,0,,,,0
+26,events,36,6,1,0077.mp4,train,1,What object is the child holding?,A blue bowl,A yellow pad,2
+27,events,36,6,1,0470.mp4,train,0,,,,0
+28,events,36,6,1,0079.mp4,train,1,Which motorcycle is in the lead position?,The green motorcycle.,The silver motorcycle.,1
+29,events,36,6,1,1061.mp4,test,0,,,,0
+30,events,36,6,1,0751.mp4,train,0,,,,0
+31,events,36,6,1,0937.mp4,train,0,,,,0
+32,events,36,6,1,0431.mp4,train,0,,,,0
+33,events,36,6,1,0222.mp4,train,0,,,,0
+34,events,36,6,1,0553.mp4,train,0,,,,0
+35,events,36,6,1,0478.mp4,train,0,,,,0
+36,events,36,6,1,1036.mp4,test,1,What is the cat chasing inside the basket?,A small toy.,Its own tail.,2
+37,events,36,6,1,0676.mp4,train,0,,,,0
+38,events,36,6,1,1093.mp4,test,0,,,,0
+39,events,36,6,1,0887.mp4,train,0,,,,0
+40,events,36,6,1,0299.mp4,train,0,,,,0
+41,events,36,6,1,0661.mp4,train,1,What is the water gushing out of?,A manhole.,A fire hydrant.,1
+42,events,36,6,1,0841.mp4,train,0,,,,0
+43,events,36,6,1,0914.mp4,train,0,,,,0
+44,events,36,6,1,1049.mp4,test,0,,,,0
+1,events,37,6,2,0061.mp4,train,0,,,,0
+2,events,37,6,2,1052.mp4,test,0,,,,0
+3,events,37,6,2,0183.mp4,train,1,Which hand is the boy using to hold the scissors?,His left hand,His right hand,2
+4,events,37,6,2,1092.mp4,test,0,,,,0
+5,events,37,6,2,1102.mp4,test,0,,,,0
+6,events,37,6,2,1037.mp4,test,0,,,,0
+7,events,37,6,2,0900.mp4,train,1,Which hand is the man holding the stick in?,His right hand,His left hand,1
+8,events,37,6,2,0500.mp4,train,0,,,,0
+9,events,37,6,2,0701.mp4,train,0,,,,0
+10,events,37,6,2,0970.mp4,train,1,In which direction does the roaring lion tilt its head?,Downward,Upward,2
+11,events,37,6,2,0629.mp4,train,1,Where does the baby place their hands?,On the yellow toy,On the green frog,1
+12,events,37,6,2,0002.mp4,train,0,,,,0
+13,events,37,6,2,0853.mp4,train,1,Which way does the hiker walk?,Towards the camera,Away from the camera,2
+14,events,37,6,2,1073.mp4,test,1,How does the baby interact with the yellow toy bus?,Crawls beside it.,Pushes it forward.,1
+15,events,37,6,2,1096.mp4,test,0,,,,0
+16,events,37,6,2,1060.mp4,test,0,,,,0
+17,events,37,6,2,1069.mp4,test,0,,,,0
+18,events,37,6,2,0343.mp4,train,0,,,,0
+19,events,37,6,2,1056.mp4,test,0,,,,0
+20,events,37,6,2,0102.mp4,train,0,,,,0
+21,events,37,6,2,1034.mp4,test,0,,,,0
+22,events,37,6,2,0309.mp4,train,1,What does the dancer in the green skirt do?,"Spins, flaring her skirt.",Leaps and does a split.,1
+23,events,37,6,2,0725.mp4,train,0,,,,0
+24,events,37,6,2,1066.mp4,test,1,What action does the teammate perform on the rising player?,Pulls his arm.,Pats his back.,2
+25,events,37,6,2,0884.mp4,train,0,,,,0
+26,events,37,6,2,0184.mp4,train,1,What does the person do to the dough triangle just before rolling it?,Stretches its tip,Folds it in half,1
+27,events,37,6,2,0053.mp4,train,1,How does the player in yellow pass the ball?,By throwing it.,By handing it off.,2
+28,events,37,6,2,0597.mp4,train,0,,,,0
+29,events,37,6,2,0038.mp4,train,0,,,,0
+30,events,37,6,2,0852.mp4,train,0,,,,0
+31,events,37,6,2,1079.mp4,test,0,,,,0
+32,events,37,6,2,0912.mp4,train,0,,,,0
+33,events,37,6,2,0816.mp4,train,0,,,,0
+34,events,37,6,2,0205.mp4,train,0,,,,0
+35,events,37,6,2,0039.mp4,train,0,,,,0
+36,events,37,6,2,0302.mp4,train,0,,,,0
+37,events,37,6,2,0280.mp4,train,0,,,,0
+38,events,37,6,2,0204.mp4,train,0,,,,0
+39,events,37,6,2,0874.mp4,train,0,,,,0
+40,events,37,6,2,0907.mp4,train,0,,,,0
+41,events,37,6,2,0033.mp4,train,0,,,,0
+42,events,37,6,2,0300.mp4,train,0,,,,0
+43,events,37,6,2,0571.mp4,train,1,What do the skaters do as they round the corner?,They collide and check each other.,They stop and wave to the crowd.,1
+44,events,37,6,2,0249.mp4,train,0,,,,0
+1,events,38,6,3,0473.mp4,train,1,What does the dog do after stepping off the skateboard?,Barks at a passing car,Bites the front end of it,2
+2,events,38,6,3,1098.mp4,test,0,,,,0
+3,events,38,6,3,1071.mp4,test,0,,,,0
+4,events,38,6,3,0180.mp4,train,0,,,,0
+5,events,38,6,3,1021.mp4,test,1,What utensil is used to stir the noodles?,Wooden chopsticks,Wooden tongs,1
+6,events,38,6,3,0074.mp4,train,0,,,,0
+7,events,38,6,3,0132.mp4,train,0,,,,0
+8,events,38,6,3,0928.mp4,train,0,,,,0
+9,events,38,6,3,1070.mp4,test,0,,,,0
+10,events,38,6,3,0885.mp4,train,1,What does the boy do while the girl stands up?,Taps his head.,Claps his hands.,1
+11,events,38,6,3,0337.mp4,train,0,,,,0
+12,events,38,6,3,0354.mp4,train,1,In which direction is the red vacuum tool moved along the cat's body?,From tail to head,From head to tail,2
+13,events,38,6,3,0520.mp4,train,0,,,,0
+14,events,38,6,3,0638.mp4,train,0,,,,0
+15,events,38,6,3,0698.mp4,train,0,,,,0
+16,events,38,6,3,1065.mp4,test,0,,,,0
+17,events,38,6,3,0346.mp4,train,1,Does the lava flow smoothly downward or erupt upward in bursts?,Flow smoothly downward,Erupt upward in bursts,2
+18,events,38,6,3,0702.mp4,train,0,,,,0
+19,events,38,6,3,0463.mp4,train,0,,,,0
+20,events,38,6,3,0255.mp4,train,1,What is the cat chasing?,A red laser dot.,A red toy mouse.,1
+21,events,38,6,3,0744.mp4,train,0,,,,0
+22,events,38,6,3,0743.mp4,train,0,,,,0
+23,events,38,6,3,1038.mp4,test,0,,,,0
+24,events,38,6,3,0685.mp4,train,0,,,,0
+25,events,38,6,3,1001.mp4,test,0,,,,0
+26,events,38,6,3,0834.mp4,train,1,What does the boy use to grab the marbles?,A metal spoon,A toy scoop,2
+27,events,38,6,3,1045.mp4,test,0,,,,0
+28,events,38,6,3,0426.mp4,train,0,,,,0
+29,events,38,6,3,0364.mp4,train,1,How does the man initially raise the top hat?,On the tip of his cane.,With his bare hands.,1
+30,events,38,6,3,0958.mp4,train,0,,,,0
+31,events,38,6,3,0826.mp4,train,0,,,,0
+32,events,38,6,3,1047.mp4,test,1,What is the child doing?,Standing and splashing in water.,Sitting and digging in sand.,2
+33,events,38,6,3,0862.mp4,train,1,Which body part does the skater use to tag the person at the ramp's peak?,Foot,Hand,1
+34,events,38,6,3,0576.mp4,train,0,,,,0
+35,events,38,6,3,0465.mp4,train,1,In which direction do the two young animals run while playing?,From left to right,From right to left,1
+36,events,38,6,3,0993.mp4,train,0,,,,0
+37,events,38,6,3,0453.mp4,train,0,,,,0
+38,events,38,6,3,0284.mp4,train,0,,,,0
+39,events,38,6,3,1015.mp4,test,0,,,,0
+40,events,38,6,3,0093.mp4,train,0,,,,0
+41,events,38,6,3,1009.mp4,test,0,,,,0
+42,events,38,6,3,0966.mp4,train,0,,,,0
+43,events,38,6,3,0656.mp4,train,0,,,,0
+44,events,38,6,3,0829.mp4,train,0,,,,0
+1,events,39,6,4,0984.mp4,train,0,,,,0
+2,events,39,6,4,1075.mp4,test,0,,,,0
+3,events,39,6,4,0880.mp4,train,1,How does the geyser spray?,Vertically upward,Horizontally outward,1
+4,events,39,6,4,0406.mp4,train,0,,,,0
+5,events,39,6,4,0518.mp4,train,1,What does the dancer do on the ground?,Balances on his hands.,Rolls on his back.,1
+6,events,39,6,4,0452.mp4,train,0,,,,0
+7,events,39,6,4,0445.mp4,train,0,,,,0
+8,events,39,6,4,0923.mp4,train,1,How does the baby swing?,Up and down,Back and forth,2
+9,events,39,6,4,1020.mp4,test,0,,,,0
+10,events,39,6,4,0097.mp4,train,0,,,,0
+11,events,39,6,4,0162.mp4,train,0,,,,0
+12,events,39,6,4,0461.mp4,train,1,Where does the lifter catch the barbell?,Overhead,On his shoulders,2
+13,events,39,6,4,0567.mp4,train,1,Which direction are the dancers facing?,Away from the camera.,Toward the camera.,1
+14,events,39,6,4,0434.mp4,train,0,,,,0
+15,events,39,6,4,0348.mp4,train,0,,,,0
+16,events,39,6,4,0645.mp4,train,1,How does the woman in grey react when the baby reaches her?,She rolls him over.,She lifts him up.,2
+17,events,39,6,4,0060.mp4,train,0,,,,0
+18,events,39,6,4,1054.mp4,test,0,,,,0
+19,events,39,6,4,0187.mp4,train,0,,,,0
+20,events,39,6,4,0301.mp4,train,0,,,,0
+21,events,39,6,4,1046.mp4,test,0,,,,0
+22,events,39,6,4,0812.mp4,train,0,,,,0
+23,events,39,6,4,1012.mp4,test,0,,,,0
+24,events,39,6,4,0596.mp4,train,0,,,,0
+25,events,39,6,4,0753.mp4,train,0,,,,0
+26,events,39,6,4,1017.mp4,test,0,,,,0
+27,events,39,6,4,0398.mp4,train,0,,,,0
+28,events,39,6,4,1076.mp4,test,0,,,,0
+29,events,39,6,4,0288.mp4,train,1,How does the dog drink?,Licking a stream.,Biting the bottle.,1
+30,events,39,6,4,1084.mp4,test,0,,,,0
+31,events,39,6,4,1044.mp4,test,1,Where does the hand pet the dog?,Back and tail.,Head and chin.,2
+32,events,39,6,4,1026.mp4,test,0,,,,0
+33,events,39,6,4,0083.mp4,train,1,What happens to the espresso level in the glasses?,It decreases.,It rises.,2
+34,events,39,6,4,0390.mp4,train,0,,,,0
+35,events,39,6,4,0565.mp4,train,0,,,,0
+36,events,39,6,4,1059.mp4,test,0,,,,0
+37,events,39,6,4,0303.mp4,train,1,How does the machine head move over the blue sheet?,Back and forth.,In circles.,1
+38,events,39,6,4,0740.mp4,train,0,,,,0
+39,events,39,6,4,0011.mp4,train,0,,,,0
+40,events,39,6,4,0959.mp4,train,1,How does the water flow?,Falling in a single straight drop.,Cascading over multiple rock tiers.,2
+41,events,39,6,4,0929.mp4,train,0,,,,0
+42,events,39,6,4,0675.mp4,train,0,,,,0
+43,events,39,6,4,0572.mp4,train,0,,,,0
+44,events,39,6,4,1027.mp4,test,0,,,,0
+1,events,40,6,5,0523.mp4,train,0,,,,0
+2,events,40,6,5,0099.mp4,train,1,What do the dancers do after bending down?,Stand up and turn.,Kneel on the ground.,1
+3,events,40,6,5,0534.mp4,train,1,Which paws is the dog using to hold the bone?,Hind paws,Front paws,2
+4,events,40,6,5,0773.mp4,train,1,Which direction does the dog face while standing on the skateboard?,Right,Left,1
+5,events,40,6,5,0005.mp4,train,0,,,,0
+6,events,40,6,5,1058.mp4,test,0,,,,0
+7,events,40,6,5,0601.mp4,train,0,,,,0
+8,events,40,6,5,1048.mp4,test,0,,,,0
+9,events,40,6,5,0727.mp4,train,0,,,,0
+10,events,40,6,5,0411.mp4,train,0,,,,0
+11,events,40,6,5,1085.mp4,test,0,,,,0
+12,events,40,6,5,0040.mp4,train,0,,,,0
+13,events,40,6,5,0342.mp4,train,0,,,,0
+14,events,40,6,5,1041.mp4,test,0,,,,0
+15,events,40,6,5,0056.mp4,train,1,In which direction does the camera pan to reveal more of the coastline?,Right,Left,2
+16,events,40,6,5,1033.mp4,test,0,,,,0
+17,events,40,6,5,0490.mp4,train,1,Which direction does the surfer travel across the screen?,Right to left,Left to right,1
+18,events,40,6,5,1025.mp4,test,1,What does the panda do to the large rock?,Walks around it.,Climbs it.,2
+19,events,40,6,5,0497.mp4,train,0,,,,0
+20,events,40,6,5,0232.mp4,train,0,,,,0
+21,events,40,6,5,0298.mp4,train,1,What action does the man in the blue shirt take?,He pumps up the raft.,He steps out of the raft.,2
+22,events,40,6,5,0795.mp4,train,0,,,,0
+23,events,40,6,5,0196.mp4,train,1,Does the man turn any pages of the book?,Yes,No,2
+24,events,40,6,5,1064.mp4,test,0,,,,0
+25,events,40,6,5,1082.mp4,test,0,,,,0
+26,events,40,6,5,0075.mp4,train,0,,,,0
+27,events,40,6,5,1022.mp4,test,0,,,,0
+28,events,40,6,5,1042.mp4,test,0,,,,0
+29,events,40,6,5,0690.mp4,train,1,What does the boy hold onto while spinning?,The swing's metal chain,The blue support pole,1
+30,events,40,6,5,0749.mp4,train,0,,,,0
+31,events,40,6,5,0898.mp4,train,0,,,,0
+32,events,40,6,5,0732.mp4,train,0,,,,0
+33,events,40,6,5,0094.mp4,train,0,,,,0
+34,events,40,6,5,0772.mp4,train,0,,,,0
+35,events,40,6,5,1087.mp4,test,0,,,,0
+36,events,40,6,5,0130.mp4,train,0,,,,0
+37,events,40,6,5,0785.mp4,train,0,,,,0
+38,events,40,6,5,0866.mp4,train,1,On which side of its body does the horse roll to stand up?,Its left side,Its right side,1
+39,events,40,6,5,0031.mp4,train,0,,,,0
+40,events,40,6,5,0401.mp4,train,1,How does the dog drink from the bottle?,Biting the bottle.,Licking the water.,2
+41,events,40,6,5,0813.mp4,train,0,,,,0
+42,events,40,6,5,0295.mp4,train,0,,,,0
+43,events,40,6,5,0805.mp4,train,0,,,,0
+44,events,40,6,5,0430.mp4,train,0,,,,0
+1,events,41,6,6,0849.mp4,train,0,,,,0
+2,events,41,6,6,0522.mp4,train,0,,,,0
+3,events,41,6,6,0106.mp4,train,0,,,,0
+4,events,41,6,6,0460.mp4,train,0,,,,0
+5,events,41,6,6,1083.mp4,test,0,,,,0
+6,events,41,6,6,0699.mp4,train,0,,,,0
+7,events,41,6,6,0089.mp4,train,0,,,,0
+8,events,41,6,6,0526.mp4,train,1,What does the person do with the metal lever?,Pulls it out.,Adjusts its position.,2
+9,events,41,6,6,0781.mp4,train,0,,,,0
+10,events,41,6,6,0270.mp4,train,1,What sequence of postures does the surfer perform?,Standing then crouching,Crouching then standing,2
+11,events,41,6,6,0078.mp4,train,0,,,,0
+12,events,41,6,6,0913.mp4,train,0,,,,0
+13,events,41,6,6,1078.mp4,test,0,,,,0
+14,events,41,6,6,0395.mp4,train,0,,,,0
+15,events,41,6,6,0323.mp4,train,0,,,,0
+16,events,41,6,6,1035.mp4,test,1,How does the dog hold the stick?,With its front paws.,With its hind legs.,1
+17,events,41,6,6,0046.mp4,train,1,How does the person enter the water?,Jumping from the cliff.,Sliding down the waterfall.,1
+18,events,41,6,6,0136.mp4,train,1,What motion does the chef use on the pan?,Rapid back-and-forth shaking.,Slow circular stirring.,1
+19,events,41,6,6,1006.mp4,test,0,,,,0
+20,events,41,6,6,0502.mp4,train,1,What does the man do with the fishing pole?,Reels it in.,Casts it out.,2
+21,events,41,6,6,1005.mp4,test,0,,,,0
+22,events,41,6,6,1019.mp4,test,0,,,,0
+23,events,41,6,6,0537.mp4,train,0,,,,0
+24,events,41,6,6,0386.mp4,train,0,,,,0
+25,events,41,6,6,0960.mp4,train,1,What are the hands doing with the green plastic pieces?,Assembling them.,Disassembling them.,1
+26,events,41,6,6,1101.mp4,test,0,,,,0
+27,events,41,6,6,0261.mp4,train,1,What parts of the rabbit's face move while it chews?,Its nose and mouth,Its ears,1
+28,events,41,6,6,0169.mp4,train,0,,,,0
+29,events,41,6,6,0756.mp4,train,0,,,,0
+30,events,41,6,6,1067.mp4,test,0,,,,0
+31,events,41,6,6,0994.mp4,train,0,,,,0
+32,events,41,6,6,0504.mp4,train,0,,,,0
+33,events,41,6,6,0330.mp4,train,0,,,,0
+34,events,41,6,6,0245.mp4,train,0,,,,0
+35,events,41,6,6,0117.mp4,train,0,,,,0
+36,events,41,6,6,1057.mp4,test,0,,,,0
+37,events,41,6,6,0711.mp4,train,1,What is the dog doing with the cone?,Chewing on it.,Dragging it on the floor.,2
+38,events,41,6,6,0137.mp4,train,0,,,,0
+39,events,41,6,6,0833.mp4,train,0,,,,0
+40,events,41,6,6,0389.mp4,train,0,,,,0
+41,events,41,6,6,0161.mp4,train,0,,,,0
+42,events,41,6,6,1008.mp4,test,0,,,,0
+43,events,41,6,6,1011.mp4,test,1,Who is the man in the suit walking beside?,The man in traditional garb.,The woman in the white sari.,1
+44,events,41,6,6,0375.mp4,train,1,How does the jumping cheerleader position her legs mid-air?,Crossed,Spread apart,2
+1,events,42,6,7,0573.mp4,train,0,,,,0
+2,events,42,6,7,0063.mp4,train,1,What movement is occurring in the pan?,Stirring,Bubbling,2
+3,events,42,6,7,0878.mp4,train,0,,,,0
+4,events,42,6,7,0045.mp4,train,0,,,,0
+5,events,42,6,7,1077.mp4,test,0,,,,0
+6,events,42,6,7,0999.mp4,train,1,How does she move the displayed image?,Touching it with her finger.,Waving her hand near it.,1
+7,events,42,6,7,0804.mp4,train,0,,,,0
+8,events,42,6,7,0451.mp4,train,0,,,,0
+9,events,42,6,7,0632.mp4,train,0,,,,0
+10,events,42,6,7,0988.mp4,train,0,,,,0
+11,events,42,6,7,0272.mp4,train,0,,,,0
+12,events,42,6,7,0889.mp4,train,0,,,,0
+13,events,42,6,7,0383.mp4,train,0,,,,0
+14,events,42,6,7,0679.mp4,train,0,,,,0
+15,events,42,6,7,0181.mp4,train,0,,,,0
+16,events,42,6,7,0221.mp4,train,1,Which arm does the child raise while eating?,Left arm,Right arm,1
+17,events,42,6,7,0709.mp4,train,0,,,,0
+18,events,42,6,7,1072.mp4,test,1,What is the boy's facial expression while reading?,Smiling happily,Frowning in confusion,1
+19,events,42,6,7,0691.mp4,train,1,What happens to the ball?,It is thrown up.,It is dribbled.,1
+20,events,42,6,7,0197.mp4,train,1,What limb movement does the man perform while planking?,Alternating leg lifts,Alternating arm lifts,2
+21,events,42,6,7,0344.mp4,train,0,,,,0
+22,events,42,6,7,0904.mp4,train,0,,,,0
+23,events,42,6,7,1024.mp4,test,0,,,,0
+24,events,42,6,7,1063.mp4,test,0,,,,0
+25,events,42,6,7,1016.mp4,test,0,,,,0
+26,events,42,6,7,0733.mp4,train,0,,,,0
+27,events,42,6,7,0552.mp4,train,0,,,,0
+28,events,42,6,7,1081.mp4,test,0,,,,0
+29,events,42,6,7,0524.mp4,train,1,Which leg does the girl use to kick and break the board?,Her left leg,Her right leg,2
+30,events,42,6,7,1030.mp4,test,0,,,,0
+31,events,42,6,7,1099.mp4,test,0,,,,0
+32,events,42,6,7,0806.mp4,train,1,How does the cyclist interact with the pedestrian on the forest trail?,Zooms past them,Stops to talk,1
+33,events,42,6,7,0127.mp4,train,1,What hand gesture appears in the foreground at the end of the clip?,Thumbs up,Peace sign,2
+34,events,42,6,7,0468.mp4,train,1,What is the person's posture in the sailboat?,Standing,Sitting,2
+35,events,42,6,7,1090.mp4,test,1,How does the central musician strike the drums?,With bare hands.,With drumsticks.,1
+36,events,42,6,7,0186.mp4,train,0,,,,0
+37,events,42,6,7,1095.mp4,test,0,,,,0
+38,events,42,6,7,0235.mp4,train,0,,,,0
+39,events,42,6,7,1068.mp4,test,0,,,,0
+40,events,42,6,7,0158.mp4,train,0,,,,0
+41,events,42,6,7,0940.mp4,train,0,,,,0
+42,events,42,6,7,0861.mp4,train,0,,,,0
+43,events,42,6,7,0489.mp4,train,0,,,,0
+44,events,42,6,7,0967.mp4,train,0,,,,0
