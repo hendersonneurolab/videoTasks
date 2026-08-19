@@ -53,14 +53,17 @@ try
     % p is the structure that will hold everything we want to save
     % set this to 1 once this is running on the actual scanner computer.
     % for now, developing/testing on a regular macOS machine.
-    p.scanner_computer = 0;
+%     p.scanner_computer = 0;
+    p.scanner_computer = 1;
+
 
     % set this to 1 when testing on a Mac with an external monitor plugged
     % in, to open the window fullscreen on that external display instead
     % of the built-in one. leave as 0 for the eventual real setup (single
     % display, e.g. the Linux presentation computer), where screen 0 at a
     % fixed resolution is expected to work correctly as-is.
-    p.mac_use_external_display = 1;
+%     p.mac_use_external_display = 1;
+    p.mac_use_external_display = 0;
 
     % skipping sync tests for debugging (set to 0 when running real)
     Screen('Preference','SyncTestSettings' ,0.01); %maxStddev in sec
