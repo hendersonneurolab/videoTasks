@@ -563,7 +563,10 @@ try
     % sum, p.iti_total (and therefore total run length) is identical on
     % every run, regardless of shuffle order or random seed.
 %     itis = my_logspace(p.iti_range_sec(1),p.iti_range_sec(2),10.01,p.num_trials);
-    itis = my_logspace_new(p.iti_range_sec(1),p.iti_range_sec(2),60,p.num_trials);
+%     itis = my_logspace_new(p.iti_range_sec(1),p.iti_range_sec(2),60,p.num_trials);
+    itis = my_logspace_new(p.iti_range_sec(1),p.iti_range_sec(2),49,p.num_trials);
+    % Round the ITI to nearest 0.50 second increment.
+    itis = round(itis*2) / 2;
     p.iti_sec = itis(randperm(length(itis)))';
     p.iti_total = sum(itis);
 
