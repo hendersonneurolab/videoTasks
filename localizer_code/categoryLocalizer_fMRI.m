@@ -81,7 +81,7 @@ try
         'Run Number (1-5)','Eyetracking? (0 or 1)'};
     dlgtitle = 'Enter Run Parameters';
     dims = [1 35];
-    definput = {'0','XX','99','1','0'};
+    definput = {'0','XX','99','1','1'};
     answer = inputdlg(prompt,dlgtitle,dims,definput);
     p.debug = str2double(answer{1});
     p.sub_init = answer{2};
@@ -646,8 +646,7 @@ try
 
     FlushEvents('keyDown');
 
-    instr_text = sprintf(['Prepare for localizer task.\n\n' ...
-        'Press the button whenever a clip repeats.\n\n' ...
+    instr_text = sprintf(['\nPress the button whenever a clip repeats.\n\n' ...
         'Maintain fixation on white dot.']);
     DrawFormattedText(w, instr_text, 'center', ...
         p.center_pix(2)-p.instr_text_height_pix, p.text_color, 60);

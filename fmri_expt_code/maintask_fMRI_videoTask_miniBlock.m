@@ -79,7 +79,7 @@ try
         'Eyetracking? (0 or 1)'};
     dlgtitle = 'Enter Run Parameters';
     dims = [1 35];
-    definput = {'0','XX','99','1','1','0'};
+    definput = {'0','XX','99','1','1','1'};
     answer = inputdlg(prompt,dlgtitle,dims,definput);
     p.debug = str2double(answer{1});
     p.sub_init = answer{2};
